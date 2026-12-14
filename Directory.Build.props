@@ -1,0 +1,51 @@
+<Project>
+  <!-- 全プロジェクト共通の設定 -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- NuGet の脆弱性監査の警告（NU1901–NU1904）はエラーにしない（警告としては表示される）。
+         使っているパッケージに後から脆弱性が公表されただけで、コードを変えていないのにビルドが止まるのを避けるため。
+         脆弱性のデータを取得できなかったときの警告（NU1900）も同じ扱いにする。オフラインのときや取得元の障害のときに、
+         パッケージが手元のキャッシュにあっても、新しい復元（clone の直後や obj を消した後）が失敗するのを避けるため -->
+    <WarningsNotAsErrors>$(WarningsNotAsErrors);NU1900;NU1901;NU1902;NU1903;NU1904</WarningsNotAsErrors>
+    <Deterministic>true</Deterministic>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Version>1.0.0</Version>
+    <Product>Deadtime Defenders 日本語化パッチ</Product>
+    <Company>歌うＬＩＮＥ彼氏</Company>
+    <Authors>歌うＬＩＮＥ彼氏</Authors>
+    <Copyright>Copyright (c) 2026 歌うＬＩＮＥ彼氏. Unofficial; not affiliated with Arcane Embers.</Copyright>
+
+    <!-- バージョン表記に git のコミット ID を付けない（表示を「1.0.0」のような版番号だけにする） -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+
+    <!--
+      同梱する BepInEx（Windows x64 版）のバージョンと、公式リリース zip の SHA-256。
+      tools\fetch-deps.ps1 はこの値で zip を取得・検証し、パッチャーも起動時に同じ値で同梱データを自己検証する。
+      バージョンを上げるときは 2 つをセットで更新すること。
+    -->
+    <BepInExVersion>5.4.23.6</BepInExVersion>
+    <BepInExZipSha256>6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755</BepInExZipSha256>
+    <BepInExZipName>BepInEx_win_x64_$(BepInExVersion).zip</BepInExZipName>
+    <ThirdPartyDir>$(MSBuildThisFileDirectory)third_party\</ThirdPartyDir>
+    <BepInExZipPath>$(ThirdPartyDir)bepinex\$(BepInExZipName)</BepInExZipPath>
+    <BepInExDir>$(ThirdPartyDir)bepinex\BepInEx_win_x64_$(BepInExVersion)</BepInExDir>
+    <BepInExCoreDir>$(BepInExDir)\BepInEx\core</BepInExCoreDir>
+    <FontsDir>$(ThirdPartyDir)fonts</FontsDir>
+    <TranslationsDir>$(MSBuildThisFileDirectory)translations</TranslationsDir>
+  </PropertyGroup>
+
+  <!--
+    開発者ごとのローカル設定。tools\build.ps1 が自動生成する（コミットしない）。
+    GameDir: Deadtime Defenders のインストール先（プラグインのビルド時に、ゲームの DLL を「参照するだけ」に使う）
+  -->
+  <Import Project="$(MSBuildThisFileDirectory)local.props" Condition="Exists('$(MSBuildThisFileDirectory)local.props')" />
+
+  <PropertyGroup>
+    <!-- local.props が無い場合は環境変数 DDJP_GAME_DIR を使う -->
+    <GameDir Condition="'$(GameDir)' == '' and '$(DDJP_GAME_DIR)' != ''">$(DDJP_GAME_DIR)</GameDir>
+    <!-- ゲーム同梱のマネージド DLL（コンパイル時の参照専用。成果物にはコピーしない） -->
+    <GameManagedDir>$(GameDir)\DeadtimeDefenders_Data\Managed</GameManagedDir>
+  </PropertyGroup>
+</Project>

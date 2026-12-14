@@ -1,0 +1,86 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    利用者が実行するパッチャー本体（画面 + コマンドライン）。
+
+    配布を「exe 1 つ」にするための工夫:
+      - Core のソースをこのプロジェクトにも取り込み、別 DLL を不要にする
+      - BepInEx の公式 zip と、日本語化プラグイン一式（DLL・翻訳データ・フォント）の zip を exe に埋め込む
+      - exe.config を生成させない
+    実行に必要な .NET Framework 4.8 は Windows 10/11 に標準搭載されている。
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>DeadtimeDefendersJP-Patcher</AssemblyName>
+    <RootNamespace>DeadtimeDefendersJP.PatcherApp</RootNamespace>
+    <AssemblyTitle>Deadtime Defenders 日本語化パッチャー（非公式）</AssemblyTitle>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <DebugType>none</DebugType>
+    <!-- どちらも有効だと DeadtimeDefendersJP-Patcher.exe.config が出力され、配布物が 2 ファイルになってしまう -->
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <!-- 日本語化プラグイン一式の zip（プラグインのプロジェクトがビルド時に作る） -->
+    <PluginProjectPath>$(MSBuildThisFileDirectory)..\DeadtimeDefendersJP.Plugin\DeadtimeDefendersJP.Plugin.csproj</PluginProjectPath>
+    <PluginPayloadZip>$(MSBuildThisFileDirectory)..\DeadtimeDefendersJP.Plugin\bin\$(Configuration)\DeadtimeDefendersJP.Plugin.payload.zip</PluginPayloadZip>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <!-- いずれも .NET Framework 標準のアセンブリ -->
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Core のソースを取り込む（DeadtimeDefendersJP.Core.dll を別に配布しなくて済むようにする） -->
+    <Compile Include="..\DeadtimeDefendersJP.Core\**\*.cs" Exclude="..\DeadtimeDefendersJP.Core\bin\**;..\DeadtimeDefendersJP.Core\obj\**" LinkBase="Core" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- ゲームフォルダへ追加するもの: BepInEx 公式リリースの zip（無改変）と、日本語化プラグイン一式の zip -->
+    <EmbeddedResource Include="$(BepInExZipPath)" LogicalName="DeadtimeDefendersJP.Payload.bepinex.zip" Link="Payload\$(BepInExZipName)" />
+    <EmbeddedResource Include="$(PluginPayloadZip)" LogicalName="DeadtimeDefendersJP.Payload.plugin.zip" Link="Payload\DeadtimeDefendersJP.Plugin.payload.zip" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 実行時に同梱データを自己検証するための値 -->
+    <AssemblyMetadata Include="BepInExVersion" Value="$(BepInExVersion)" />
+    <AssemblyMetadata Include="BepInExZipSha256" Value="$(BepInExZipSha256)" />
+  </ItemGroup>
+
+  <!--
+    プラグインを先にビルドして zip を作らせる。
+    プラグインは netstandard2.1（ゲームの中で動く）で、このプロジェクト（net48）からは参照できないため、
+    ProjectReference ではなく MSBuild タスクで直接ビルドする（パッケージの復元は tools\build.ps1 がソリューション単位で行う）。
+  -->
+  <Target Name="BuildPluginPayload" BeforeTargets="PrepareForBuild">
+    <MSBuild Projects="$(PluginProjectPath)" Targets="Build" Properties="Configuration=$(Configuration)" />
+  </Target>
+
+  <!--
+    日本語化プラグインの zip の SHA-256 を、ビルド時に計算して exe に埋め込む（実行時に AppPayload.Load で照合し、同梱データの破損に気づくため）。
+    zip はプラグインのビルド（BuildPluginPayload）で作られるので、その後、アセンブリの属性を作る前（GetAssemblyAttributes）に計算する。
+    zip が無い場合は計算せず、下の CheckPatcherPrerequisites が分かりやすいエラーで止める。
+  -->
+  <Target Name="EmbedPluginPayloadHash" DependsOnTargets="BuildPluginPayload" BeforeTargets="GetAssemblyAttributes">
+    <GetFileHash Files="$(PluginPayloadZip)" Algorithm="SHA256" Condition="Exists('$(PluginPayloadZip)')">
+      <Output TaskParameter="Hash" PropertyName="PluginPayloadZipSha256" />
+    </GetFileHash>
+    <ItemGroup>
+      <AssemblyMetadata Include="PluginZipSha256" Value="$(PluginPayloadZipSha256)" />
+    </ItemGroup>
+  </Target>
+
+  <Target Name="CheckPatcherPrerequisites" BeforeTargets="CoreCompile">
+    <Error Condition="!Exists('$(BepInExZipPath)')"
+           Text="BepInEx の zip が見つかりません。先に tools\fetch-deps.ps1 を実行してください。（探した場所: $(BepInExZipPath)）" />
+    <Error Condition="!Exists('$(PluginPayloadZip)')"
+           Text="日本語化プラグインの zip が見つかりません。プラグインのビルドに失敗している可能性があります。（探した場所: $(PluginPayloadZip)）" />
+  </Target>
+
+</Project>

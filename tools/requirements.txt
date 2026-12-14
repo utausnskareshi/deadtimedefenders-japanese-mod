@@ -1,0 +1,3 @@
+# 英語の原文を抽出するツール（tools/extract_en.py）が使う Python パッケージ。開発時だけ必要で、配布物には含めない。
+UnityPy==1.25.4
+TypeTreeGeneratorAPI==0.0.10

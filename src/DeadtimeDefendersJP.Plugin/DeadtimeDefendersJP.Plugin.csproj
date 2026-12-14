@@ -1,0 +1,134 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Deadtime Defenders 日本語化プラグイン（BepInEx 5 用）。
+    ゲームのファイルは書き換えず、実行中のメモリ上でだけ表示する文字列とフォントを差し替える。
+
+    ゲーム本体と BepInEx の DLL は「コンパイル時の参照」にだけ使い、成果物へは一切コピーしない（Private=false）。
+    ゲームの DLL は再配布できないため、リポジトリにも配布物にも含めない。
+
+    ビルドすると、ゲームフォルダの BepInEx\plugins\DeadtimeDefendersJP へ置くもの一式
+    （プラグイン本体・翻訳データ・フォントとそのライセンス）を 1 つの zip にまとめる。パッチャーはこの zip を埋め込む。
+  -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>DeadtimeDefendersJP.Plugin</AssemblyName>
+    <RootNamespace>DeadtimeDefendersJP.Plugin</RootNamespace>
+    <DebugType>none</DebugType>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- ゲーム側 DLL が古い mscorlib を参照していることによる、解決済みのバージョン統合警告を抑止する -->
+    <NoWarn>$(NoWarn);CS1701;CS1702;MSB3277</NoWarn>
+    <PluginPayloadStageDir>$(MSBuildThisFileDirectory)obj\$(Configuration)\payload\</PluginPayloadStageDir>
+    <PluginPayloadZip>$(MSBuildThisFileDirectory)bin\$(Configuration)\DeadtimeDefendersJP.Plugin.payload.zip</PluginPayloadZip>
+    <RepoLicensesDir>$(MSBuildThisFileDirectory)..\..\licenses</RepoLicensesDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- record / init を netstandard2.1 で使うための共有ポリフィル -->
+    <Compile Include="..\Shared\Polyfills.cs" Link="Shared\Polyfills.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- BepInEx 本体（プラグイン基底クラス・設定・ログ）と HarmonyX（メソッドフック） -->
+    <Reference Include="BepInEx" HintPath="$(BepInExCoreDir)\BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(BepInExCoreDir)\0Harmony.dll" Private="false" />
+
+    <!-- ゲーム本体のスクリプトと、ゲームが使う会話システム -->
+    <Reference Include="Assembly-CSharp" HintPath="$(GameManagedDir)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Conversa.Runtime" HintPath="$(GameManagedDir)\Conversa.Runtime.dll" Private="false" />
+
+    <!-- Unity エンジン -->
+    <Reference Include="UnityEngine" HintPath="$(GameManagedDir)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(GameManagedDir)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(GameManagedDir)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(GameManagedDir)\UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(GameManagedDir)\UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextCoreFontEngineModule" HintPath="$(GameManagedDir)\UnityEngine.TextCoreFontEngineModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextCoreTextEngineModule" HintPath="$(GameManagedDir)\UnityEngine.TextCoreTextEngineModule.dll" Private="false" />
+    <Reference Include="Unity.TextMeshPro" HintPath="$(GameManagedDir)\Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- プラグインと一緒にゲームフォルダへ置くもの。フォントは tools\fetch-deps.ps1 が取得・検証したもの。 -->
+    <PayloadTranslation Include="$(TranslationsDir)\ja\*.tsv" />
+    <PayloadFont Include="$(FontsDir)\NotoSansJP-Medium.otf;$(FontsDir)\NotoSansJP-Black.otf;$(FontsDir)\MPLUSRounded1c-ExtraBold.ttf" />
+    <PayloadFontLicense Include="$(RepoLicensesDir)\NotoSansJP-OFL.txt;$(RepoLicensesDir)\MPLUSRounded1c-OFL.txt" />
+  </ItemGroup>
+
+  <!-- 参照 DLL やフォントが見つからないときは、原因と対処をはっきり伝えてビルドを止める -->
+  <Target Name="CheckGameReferences" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(GameDir)' == ''"
+           Text="ゲームのインストール先が未設定です。tools\build.ps1 を実行するか、環境変数 DDJP_GAME_DIR にインストール先を設定してください。" />
+    <Error Condition="!Exists('$(GameManagedDir)\Assembly-CSharp.dll')"
+           Text="ゲームの DLL が見つかりません: $(GameManagedDir)\Assembly-CSharp.dll（GameDir の設定を確認してください）" />
+    <Error Condition="!Exists('$(BepInExCoreDir)\BepInEx.dll')"
+           Text="BepInEx 本体が見つかりません: $(BepInExCoreDir)（先に tools\fetch-deps.ps1 を実行してください）" />
+    <Error Condition="!Exists('%(PayloadFont.Identity)')"
+           Text="フォントが見つかりません: %(PayloadFont.Identity)（先に tools\fetch-deps.ps1 を実行してください）" />
+  </Target>
+
+  <!--
+    同梱する翻訳データは、tools\build_translations.py が作る 5 つのファイルだけ。
+    1 つも無いまま（翻訳 0 件で）配布したり、作業用の .tsv が紛れ込んだまま配布したりしないよう、名前の一覧と完全に一致することを確かめる。
+    名前がそろっていても中身が見出しだけ（訳が 0 件）なら、その分類はすべて英語のまま配布されてしまうので、
+    ファイルごとに「翻訳 ID ⇥ 空でない訳」の行（コメントの # の行と見出しの id の行を除く）が 1 つ以上あることも確かめる。
+  -->
+  <Target Name="CheckPayloadTranslations" BeforeTargets="PackPluginPayload">
+    <ItemGroup>
+      <_ExpectedTranslationName Include="10_data.tsv;20_ui.tsv;30_dialogue.tsv;40_code.tsv;50_controls.tsv" />
+      <_ActualTranslationName Include="@(PayloadTranslation->'%(Filename)%(Extension)')" />
+      <_MissingTranslationName Include="@(_ExpectedTranslationName)" />
+      <_MissingTranslationName Remove="@(_ActualTranslationName)" />
+      <_UnexpectedTranslationName Include="@(_ActualTranslationName)" />
+      <_UnexpectedTranslationName Remove="@(_ExpectedTranslationName)" />
+    </ItemGroup>
+    <Error Condition="'@(_MissingTranslationName)' != ''"
+           Text="翻訳データのファイルが足りません: @(_MissingTranslationName)（$(TranslationsDir)\ja を確認してください）" />
+    <Error Condition="'@(_UnexpectedTranslationName)' != ''"
+           Text="想定していない翻訳データのファイルがあります: @(_UnexpectedTranslationName)（同梱するのは tools\build_translations.py が作る 5 つだけです。作業用のファイルは work フォルダに置いてください）" />
+    <ItemGroup>
+      <!--
+        行の先頭が # でも「id⇥」でもなく、1 列目と 2 列目（訳）がどちらも空でない行があるか。
+        行の先頭は、ファイルの先頭と LF・CR の直後（改行は LF・CRLF・CR のどれでもよい。プラグインの読み方と同じ）
+      -->
+      <_TranslationRowCheck Include="@(PayloadTranslation)">
+        <HasTranslation>$([System.Text.RegularExpressions.Regex]::IsMatch($([System.IO.File]::ReadAllText('%(FullPath)')), '(?m)(?:^|(?&lt;=\r))(?!#)(?!id\t)[^\t\r\n]+\t[^\t\r\n]+'))</HasTranslation>
+      </_TranslationRowCheck>
+      <!-- 訳が 0 件のファイルを、まとめて 1 回で知らせる（1 つ目で止めると、直すたびに次のファイルが見つかるため） -->
+      <_EmptyTranslationName Include="@(_TranslationRowCheck->'%(Filename)%(Extension)')" Condition="'%(_TranslationRowCheck.HasTranslation)' != 'True'" />
+    </ItemGroup>
+    <Error Condition="'@(_EmptyTranslationName)' != ''"
+           Text="翻訳データに訳が 1 つもありません: @(_EmptyTranslationName)（tools\build_translations.py で作り直し、tools\translation_qa.py で確かめてください）" />
+  </Target>
+
+  <!-- バージョン番号は Directory.Build.props の Version を唯一の出所とし、定数としてコードへ埋め込む -->
+  <Target Name="GenerateBuildInfo" BeforeTargets="CoreCompile">
+    <PropertyGroup>
+      <BuildInfoFile>$(IntermediateOutputPath)BuildInfo.g.cs</BuildInfoFile>
+    </PropertyGroup>
+    <WriteLinesToFile File="$(BuildInfoFile)" Overwrite="true" WriteOnlyWhenDifferent="true"
+                      Lines="namespace DeadtimeDefendersJP.Plugin { internal static class BuildInfo { public const string Version = &quot;$(Version)&quot;%3B } }" />
+    <ItemGroup>
+      <Compile Include="$(BuildInfoFile)" />
+    </ItemGroup>
+  </Target>
+
+  <!--
+    ゲームフォルダの BepInEx\plugins\DeadtimeDefendersJP に置くもの一式を zip にまとめる。
+    zip の中のパスは、そのフォルダからの相対パス:
+      DeadtimeDefendersJP.Plugin.dll
+      translations\*.tsv           … 翻訳データ（英語の原文は含まない）
+      fonts\*.otf / *.ttf          … 日本語フォント（SIL Open Font License 1.1）
+      fonts\*-OFL.txt              … フォントのライセンス（OFL はフォントと一緒に配ることを求めている）
+  -->
+  <Target Name="PackPluginPayload" AfterTargets="Build">
+    <RemoveDir Directories="$(PluginPayloadStageDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(PluginPayloadStageDir)" />
+    <Copy SourceFiles="@(PayloadTranslation)" DestinationFolder="$(PluginPayloadStageDir)translations" />
+    <Copy SourceFiles="@(PayloadFont);@(PayloadFontLicense)" DestinationFolder="$(PluginPayloadStageDir)fonts" />
+    <ZipDirectory SourceDirectory="$(PluginPayloadStageDir)" DestinationFile="$(PluginPayloadZip)" Overwrite="true" />
+    <Message Importance="high" Text="日本語化プラグイン一式をまとめました: $(PluginPayloadZip)" />
+  </Target>
+
+</Project>

@@ -1,0 +1,262 @@
+# Deadtime Defenders 日本語化 翻訳データ（UTF-8・タブ区切り）
+# 列: 翻訳 ID（英語の原文から計算したハッシュ値）<TAB>日本語訳<TAB>メモ（ゲーム内の出どころ）
+# 英語の原文は含めていません。原文との対応は tools/extract_en.py で手元のゲームから作れます。
+# 訳の中の \n は改行、{…} と <…> はゲームが使う目印・書式なので変えないでください。
+# この翻訳データは MIT ライセンスの対象外です（ゲームの文章をもとにした二次的著作物のため。README の「ライセンス」を参照）。
+id	ja	note
+x7da73cc0f538da0d	選択	code:AlertView / code:CharacterCreatorMenu / code:DifficultySelectMenu / code:ItemSelectionListMenu
+x7ce6b95a5cdf55cf	決定	code:ApplyWeaponSprayConfirmMenu
+t:{0}:2.07c5a007b48ec6d5:{1}:1.af63a44c86018d64	{0}（{1}）	code:BackpackItemCraftedItem / code:BackpackItemCraftingMaterial / code:BackpackItemCurrency / code:CraftingMaterialElement
+t:{0}:12.2a7c407bac783a9b	{0}（設計図）	code:BackpackItemCraftingBlueprint
+x721716bb84485801	（設計図）	code:BackpackItemCraftingBlueprint
+x7b61a4f98c2fb7da	売却対象	code:BackpackItemList
+x8ba3d82f6a7d8834	売却額	code:BackpackItemList
+xca1082256017d40b	新しい順	code:BackpackItemList
+xcacae86124e5938a	レア度	code:BackpackItemList
+xeb8ea927767671bd	レベル	code:BackpackItemList / keyword:{LEVEL}
+t:4.147b6fa746d316b1:{0}:17.c43d9b3408c09813	保管庫スロットを{0}個追加購入	code:BackpackItemVaultSpace
+t:{0}:4.0027f67388ebee10	{0} DPS	code:BackpackItemWeapon / code:WeaponStatsMenu
+t:{0}:4.7df99f733f1de450	{0}秒	code:BackpackItemWeapon / code:WeaponStatsMenu
+t:5.2c22bde370f1a54a:{0}:1.af63a44c86018d64	XP（+{0}）	code:BackpackItemXP
+t:11.844c6244d42e3607:{0}	並び順：{0}	code:BackpackMenu / code:CodexMenu / code:VaultMenu
+t:19.7efd75bc7cd85a06:{0}:1.af63a34c86018bb1	{0}を所持していません。	code:BackpackMenu / code:VaultMenu
+x22f29bb4841cbec2	所持していません：	code:BackpackMenu / code:VaultMenu
+x306333d8828898cf	売却対象から外す	code:BackpackMenu / code:VendorMenu
+x4c2d954385bd37c3	コスチュームを外す	code:BackpackMenu
+x57c54e488b60087d	並び順：	code:BackpackMenu / code:CodexMenu / code:VaultMenu
+x7698ee3a71f6b675	アイテムを分解	code:BackpackMenu
+x7b0d227cfb12a6c5	コスチュームを装備	code:BackpackMenu / code:LoadoutMenu
+x7eee565db6c2afe6	売却対象にする	code:BackpackMenu / code:VendorMenu
+x814eea5670ebc6b2	分解	code:BackpackMenu
+xc1feff2f370836db	カテゴリー切り替え	code:BackpackMenu / code:CodexMenu / code:VaultMenu
+xc2ac967bcf543f4c	クラフトアイテム	code:BackpackMenu / code:VaultMenu
+xe946ab1a5d427bcf	アイテム	code:BackpackMenu / code:VaultMenu
+xe9ad0bbbc7e66ac7	武器を外す	code:BackpackMenu
+xef5a55381b9f7945	ウェポンスプレー	code:BackpackMenu / code:VaultMenu / keyword:{WEAPON_SPRAYS}
+xfab6fa07e8e819d1	クラフト素材	code:BackpackMenu / code:VaultMenu
+xa2b2bfeb3567b63b	できるだけ長く生き延びる！	code:BigBoomBlitzTriggerTask
+t:24.1c0b16fdb4b529a2:{0}:1.af63b74c8601adad:{1}	<color=#65627f>0</color>{0:0}:{1:00}	code:BlitzModeHUD
+xc4e6da59db21b559	<color=#65627f>0</color>{0:0}:{1:00}	code:BlitzModeHUD
+x10fedb15bf2926ed	報酬の受け取りは本部の将軍へ	code:BountyMenu
+x5dd0a1f6e8d020a1	バウンティの報酬を受け取るには、<color=#38ffea>本部</color>の<color=#38ffea>シェルショック将軍</color>を訪ねる必要があります。	code:BountyMenu
+x61fec5e66843167c	報酬を受け取る	code:BountyMenu
+x657576cd0954984c	報酬を受け取るには、先にバウンティを達成する必要があります。	code:BountyMenu
+x77d3c663bb771307	バウンティを追跡	code:BountyMenu
+t:5.bd108a08685cdcbd:{0}	ステップ{0}	code:BountyTaskElement
+x6d2fd31f8d154dbc	ランダム	code:CharacterCreatorMenu
+xac635b2839ee1d30	外見の変更を保存しますか？	code:CharacterCreatorMenu
+x3d37dc1bcf714c94	（ゾーン）	code:CodexMenu
+x760335037df1f945	詳細	code:CodexMenu
+x7ecaf929439bdc41	発見場所	code:CodexMenu
+xd27c2deab9a2f06b	武器の種類	code:CodexMenu
+t:8.6a56f147f094b543:{0}	{0}を集める。	code:CollectItemTask
+t:8.6a56f147f094b543:{0}:1.af639d4c8601817f:{1}	{1}を{0}個集める。	code:CollectItemTask
+t:9.8cfbc84818c17086:{0}:8.3113bb9b17986885:{1}:1.af63a34c86018bb1	{1}で{0}の出撃を完了する。	code:CompleteRun
+x137722958421e5e9	単発	code:Constants
+x1a179b91602094e4	フルオート	code:Constants
+x60bdbc2137254163	レーザービーム	code:Constants
+x98c4c776a87d7cff	バースト	code:Constants
+t:8.8ccc6bc181bdc74d:{0}:10.c6ea4fbc3ec40d9e:{1}:1.af63b34c8601a6e1	<sprite={0}>+<sprite={1}>	code:ControlImageReplace
+x9f9e6aabb343f9e3	移動速度	code:CostumeItemDetailsBox / code:PlayerStatsMenu
+xb36284621a8b9725	ダメージ耐性	code:CostumeItemDetailsBox / code:PlayerStatsMenu
+x82e7542d5bcd3236	アイテムの生成に失敗しました。	code:CraftedItemInstance
+xfa3ebd45103c46ee	体力は満タンです！	code:CraftedItemInstance
+x0b14dca0b8727814	アイテムをクラフト	code:CraftingMenu
+t:{0}:3.c2f27217ce10f2af	{0} XP	code:Crate / code:Enemy
+t:6.86c0d357dfa3939c:{0}:12.08d5edcce4ce6827	{0}で次へ	code:CutsceneFrame
+xaf1332c010352844	補給物資を守る。	code:DefendSupplyDrop
+t:10.18783548b6559cad:{0}:1.af63a34c86018bb1	{0}に出撃する。	code:DeployOnRun
+x5cb4f7394090f83f	出撃先：	code:DeployOnRun
+t:{0}:3.c37dd817ce876f70:{1}:19.195d47c84e041c91	{0} / {1} <size=40>ft</size>	code:DistanceHUD
+x498a0819cdcb5da6	HUD	code:EnemyHealthBar / code:Game / keyword:{HUD}
+x76907dd6c58ce1f0	デッドタイム司令部に戻る。	code:EnterDeadtimeCommand
+xe89dbbde5daec9c1	ポータルを見つける。	code:EnterEndZoneFtueTask
+t:25.068a21f94a8afe8e:{0}	<size=28>クリティカル</size>\n{0}	code:FXManager
+x0d6782644363748f	防衛\n成功！	code:HUD
+x2926f3781fbaab02	出撃\n完了！	code:HUD
+x3865304fe011a6c8	救出\n完了！	code:HUD
+x4a8fa56a1e03bde3	防衛\n失敗！	code:HUD
+x4f91779d21b5039b	死んで\nしまった！	code:HUD
+xbec26d6205ffbf5c	ヴォイド\n<size=175>破壊！</font>	code:HUD
+xd1cbb49285648ac0	ブリッツ\n完了！	code:HUD
+t:10.663375da7bea3411:{0}	{0}を倒す。	code:HurtBossTask / code:KillEnemyTask
+t:8.9c539140d5bdb472:{0}:13.6f3d2d82d0a7d27a	<color=#{0}>エピック</color>	code:KeywordManager
+t:8.9c539140d5bdb472:{0}:13.ed9d3cd3d6cbce83	<color=#{0}>レア</color>	code:KeywordManager
+t:8.9c539140d5bdb472:{0}:15.cf3b9d6374c414c6	<color=#{0}>コモン</color>	code:KeywordManager
+t:8.9c539140d5bdb472:{0}:18.4e0db85e139e9bec	<color=#{0}>レジェンダリー</color>	code:KeywordManager
+x28902c82b27df7fa	<color=#ff2b2b>エイペックス</color>	code:KeywordManager
+x2e5af7e742364e59	<color=#CEF352>デッドタイム</color>	code:KeywordManager
+x4e0db85e139e9bec	>レジェンダリー</color>	code:KeywordManager
+x6f3d2d82d0a7d27a	>エピック</color>	code:KeywordManager
+xcb97498fd7206798	<color=#fdec22>XP</color>	code:KeywordManager
+xcf3b9d6374c414c6	>コモン</color>	code:KeywordManager
+xed9d3cd3d6cbce83	>レア</color>	code:KeywordManager
+t:10.663375da7bea3411:{0}:1.af639d4c8601817f:{1}:2.07bb6507b4860e0f	{1}を{0}体倒す。	code:KillEnemyTask
+t:6.b9db0b0e4b430dc7:{0}:3.c384e417ce8da282:{1}	レベル{0} - {1}	code:LevelSelectMenu
+x7f6c4b38c27b46de	出撃	code:LevelSelectMenu / keyword:{DEPLOY}
+t:1.af63a64c860190ca:{0}:13.023639845f19b213	スキルポイント+{0}	code:LevelUpHUD
+t:1.af63a64c860190ca:{0}:7.8958322322a98859	体力+{0}	code:LevelUpHUD
+x40dd51b2f8b96f87	MODを装備	code:LoadoutMenu
+x5448449aef59b703	詳細をスクロール	code:LoadoutMenu
+x699ce5bfce81e780	コスチュームを変更	code:LoadoutMenu
+x93d427d377eaa88a	武器を変更	code:LoadoutMenu
+xbe7a7fde208d5966	ステータスをスクロール	code:LoadoutMenu
+xd6c0fee2d494a9b3	コスチュームを選択	code:LoadoutMenu
+xeed3bb68e2f6f915	武器を改造	code:LoadoutMenu
+xd15296f0409f6a67	ゲームを終了しますか？	code:MainMenu
+x30156990911f8268	このアイテムを買うには資金が足りません。	code:MenuHelper
+x3ba88a84072402b6	商人の資金が足りず、アイテムを買い取れません。	code:MenuHelper
+x6b261289cdbb06e9	このパークはまだ習得していません。<color=#38ffea>本部</color>の<color=#38ffea>教授</color>を訪ねて、先に習得してください。	code:MenuHelper
+t:6.86c0d357dfa3939c:{sprite}:11.d1e391b46517e881	{sprite}で話す	code:NPC
+t:6.86c0d357dfa3939c:{sprite}:12.bd993687c7a04993:{0}	{sprite}で{0}と話す	code:NPC
+t:6.86c0d357dfa3939c:{sprite}:26.1f7630f4abcd5c95	{sprite}で次のミッションに出撃する	code:NPC
+t:6.86c0d357dfa3939c:{sprite}:30.830650e0ccc30d02	{sprite}でポータルネクサスを設定する	code:NPC
+t:6.86c0d357dfa3939c:{sprite}:4.773927733bd50eae:{0}	{sprite}で{0}	code:NPC
+x274946cf8538d609	ウェポンスプレーを塗る	code:NPC
+x294a3212932d5de4	{sprite}でポータルネクサスを設定する	code:NPC
+x2cb5fc64a6875838	{sprite}で	code:NPC
+x3b32738b6024446a	外見をカスタマイズする	code:NPC
+x794b3f910b10f10c	再調整ステーションを使う	code:NPC
+x7a86cd3ea41a9593	保管庫を開く	code:NPC
+x900fc5eb79d347c7	{sprite}で次のミッションに出撃する	code:NPC
+x9a03a3e00d64d8c8	バウンティ報酬を受け取る	code:NPC
+xb588a2cd6a2606b8	ストーリーミッションをさらに進めると解放されます。	code:NPC
+xb80f94fb66c4b3d7	{sprite}で会話：	code:NPC
+xea45e928980ea414	ポータルネクサス	code:NPC / keyword:{PORTAL NEXUS}
+xed834e0137bc9d83	装備を売買する	code:NPC
+xf00f5f529aaa6fe2	新しいパークを習得する	code:NPC
+xfcd5c232a300e9b8	ガジェットをクラフト	code:NPC
+t:{0}:6.d438bc709088f602:{1}:3.c2f27217ce10f2af	{0} XP / {1} XP	code:NextSkillPointElement
+xb3899389ec2a3bc1	<size=0.95em>本当に終了しますか？</size>	code:PauseMenu
+xf6921c0339075f26	現在の出撃を中止しますか？	code:PauseMenu
+t:44.db521ad9aff49cb8:{0}:8.0f317a9f0eb08fe7	<color=#6B5690>コスト</color>  <color=#F8DC4E>{0}</color>	code:PerkDetailsBox
+t:55.b7a81ad057dafe8a:{0}:8.0f317a9f0eb08fe7	<color=#6B558C>解放条件</color> <color=#CFE4F4>レベル{0}</color>	code:PerkDetailsBox
+t:{0}:12.5c4115d4c13f9e72	{0}スキルポイント	code:PerkDetailsBox
+t:{0}:13.023639845f19b213	{0}スキルポイント	code:PerkDetailsBox
+x1653e1b0aefabb4f	その他のパーク	code:PerkDetailsBox
+x22ed2c726ea5749e	{0}スキルポイント	code:PerkDetailsBox
+x30d8316567b2407c	敏捷パーク	code:PerkDetailsBox
+x68c693b96bc41c25	体力パーク	code:PerkDetailsBox
+x6c6c4635894f4ae0	<color=#6B5690>コスト</color>  <color=#F8DC4E>{0}</color>	code:PerkDetailsBox
+x87f038746b4c28e3	<color=#6B5690>未装備</color>	code:PerkDetailsBox
+xfe77537203257857	{0}スキルポイント	code:PerkDetailsBox
+t:72.cab0a6aed65404d8:{0}:15.21ef51c0e125ec53	<color=#6B558C>パーク解放条件</color><br><color=#CFE4F4><size=55>レベル{0}</size></color>	code:PerkSlot
+t:21.62d78cda47dfe1bc:{0}:21.b009542bd98d4300	このパークを解放するにはレベル{0}が必要です。	code:PerksMenu
+t:51.badc7bad1d24d5d5:{0}:43.7a8b190dadee9067:{1}:39.0da2154bd24896ad	<color=#E039ED>{0}クリスタル</color>を消費して\nパークをリセットしますか？\n\n<color=#fdec22>{1}スキルポイント</color>が戻り、自由に振り直せます。	code:PerksMenu
+t:8.1769d9ce3741935b:{0}:1.af639d4c8601817f:{1}:1.af63a44c86018d64	振り直し（{0}{1}）	code:PerksMenu
+x3477ad20fdc85869	クリスタル	code:PerksMenu
+x3a45317069dd5c32	パークを外す	code:PerksMenu
+x45e7ce8c82603a87	このパークを習得するにはスキルポイントが足りません。	code:PerksMenu
+x681a0919c876bcc4	キャラクターの振り直し	code:PerksMenu
+x96e63eabb3fb5bef	パークを習得	code:PerksMenu
+x99f80d4479378bc7	振り直し（{0}{1}）	code:PerksMenu
+x9eafb877245819ba	パークの習得は本部の教授へ	code:PerksMenu
+xa355242b5296ef66	振り直しは本部の教授へ	code:PerksMenu
+xefb3690f3b6dea8e	クリスタル	code:PerksMenu / keyword:{CRYSTALS}
+x156b9aaa61f6625a	回復パックの回復量	code:PlayerStatsMenu
+x16b3727a56fa1d8b	連射速度ボーナス	code:PlayerStatsMenu
+x1e5e236481c44fc6	クリティカルダメージ	code:PlayerStatsMenu
+x2a10fe9debbeda9a	コンテナドロップ率	code:PlayerStatsMenu
+x31784fa1a6e69a27	SMGダメージ	code:PlayerStatsMenu
+x32e6716d606d2462	武器のノックバック	code:PlayerStatsMenu
+x364b22814004fc3e	ショットガンダメージ	code:PlayerStatsMenu
+x3d245b4320ec8afb	アサルトライフルダメージ	code:PlayerStatsMenu
+x3ecc1c939e870ddb	戦利品ドロップ率	code:PlayerStatsMenu
+x3faa29a0816dd897	クリティカル率	code:PlayerStatsMenu
+x41813c464588652f	ピストルダメージ	code:PlayerStatsMenu
+x4aebc77558e67cd5	弾速ボーナス	code:PlayerStatsMenu
+x67724d368e23b93f	装弾数ボーナス	code:PlayerStatsMenu
+x69602fb70d014108	エネルギー武器ダメージ	code:PlayerStatsMenu
+x6a383f7c9030b0ea	武器切り替え速度	code:PlayerStatsMenu
+x6b6aa3f42129cb4e	XPボーナス	code:PlayerStatsMenu
+x7976fdecbeac7569	重火器ペナルティ	code:PlayerStatsMenu
+x8635e4a487fc5ade	ダッシュダメージ	code:PlayerStatsMenu
+x8ab01aa5b4c5c345	スナイパーライフルダメージ	code:PlayerStatsMenu
+x908a0693b06861c1	特殊ダメージ	code:PlayerStatsMenu
+x90c50751c9a57de8	ダッシュ距離	code:PlayerStatsMenu
+x91095e2cd1f6a0d1	サルベージボーナス	code:PlayerStatsMenu
+x95e2f960bc9d9a0e	クリスタルボーナス	code:PlayerStatsMenu
+xb4c4231095bc499f	メディキットドロップ率	code:PlayerStatsMenu
+xc1bfd580d6952ed7	体力自然回復速度	code:PlayerStatsMenu
+xcfb5a7b8b1315f37	その他	code:PlayerStatsMenu
+xe254034c2a61e3c1	武器	code:PlayerStatsMenu / keyword:{WEAPON}
+xf967ab2d10ea78ac	リロード速度ボーナス	code:PlayerStatsMenu
+t:10.5871493922cbf2fb:{0}:6.8b6642fc622ec3c7	再抽選：{0}回	code:RecalibrationAlertView
+xea21f131aa6200b2	アップグレードの資金が足りません！	code:RecalibrationStationMenu
+t:7.96186f74faf3de84:{0}:1.af63a34c86018bb1	{0}を救出する。	code:RescueTask
+xb8d71139b99d3b40	民間人を救出する。	code:RescueTask
+x1d67f7706c80136e	蘇生パーク発動！	code:Revive
+x160e961937dcc2f1	撃破した敵	code:RunCompleteStatsMenu
+x1f059966ec157518	獲得した戦利品	code:RunCompleteStatsMenu
+x1fb73c39e7b9d6c7	被ダメージ	code:RunCompleteStatsMenu
+x55440f532f276a9c	開けたコンテナ	code:RunCompleteStatsMenu
+x573ac582701c6f86	獲得した素材	code:RunCompleteStatsMenu
+x7bbe0ac0eed8fb9a	撃破した中ボス	code:RunCompleteStatsMenu
+xa370bf458183ce66	与ダメージ	code:RunCompleteStatsMenu
+xc9a85e77c4e41a0e	コピーが必要な古いセーブデータが見つかりました。\n\nコピーしますか？	code:SaveFileMigrationTool
+t:{0}:4.b21b42735cb07659	{0}分	code:SaveSlotElement
+t:{0}:5.54c7f4067fd892fe	{0}分	code:SaveSlotElement
+t:{0}:6.0af7fa1f85e5c522:{2}:4.b21b42735cb07659	{0}時間{2}分	code:SaveSlotElement
+t:{0}:6.0af7fa1f85e5c522:{2}:5.54c7f4067fd892fe	{0}時間{2}分	code:SaveSlotElement
+t:{0}:7.71156bfcf0af4563:{2}:4.b21b42735cb07659	{0}時間{2}分	code:SaveSlotElement
+t:{0}:7.71156bfcf0af4563:{2}:5.54c7f4067fd892fe	{0}時間{2}分	code:SaveSlotElement
+x6826b55f8286866c	1分未満	code:SaveSlotElement
+t:10.29322e2f2694222c:{0}	セーブスロット{0}	code:SaveSlotSelectMenu
+x7c7fcd63320df2bb	セーブデータを削除	code:SaveSlotSelectMenu
+xab0b73ac88fda416	このセーブスロットを\n削除しますか？\n\nこの操作は取り消せません！	code:SaveSlotSelectMenu
+x5b3a18cef989b865	設定を保存	code:SettingsMenu / code:SettingsMenuPanel
+x64a3f75641c026c4	保存されていない設定があります。今すぐ保存しますか？	code:SettingsMenu / code:SettingsMenuPanel
+t:77.2c9e9b2b7c73ea1d:{0}:9.f6691829cdf75e36	ビデオ設定が変更されました。この設定を維持しますか？<br><br>{0}秒後に元に戻ります。	code:SettingsMenuGraphics
+t:{0}:1.af64154c86024d67:{1}:3.c3445217ce56c677:{2}:2.09276e07b5bbaf37	{0}x{1} @ {2}hz	code:SettingsMenuGraphics
+xb7e634f83e8dc822	ビデオ設定が変更されました。\n\nこの設定を維持しますか？	code:SettingsMenuGraphics
+xc0c375a265df4ef9	変更を維持	code:SettingsMenuGraphics
+x0db1037977d58fb6	変更を適用	code:SettingsMenuPanel
+x0ee7da2b2a31268a	初期設定に戻す	code:SettingsMenuPanel
+t:{0}:10.77ff7694b98f8f98	{0}（コスチューム）	code:StatsMenu
+t:{0}:16.70571bc8481661c4	{0}（武器タレント）	code:StatsMenu
+t:{0}:17.8f9d323aeb6ee274	{0}（コスチュームタレント）	code:StatsMenu
+t:{0}:6.f71acdfb0c825e0e	{0}（MOD）	code:StatsMenu
+t:{0}:7.e373d850670f4f4c	{0}（パーク）	code:StatsMenu
+x30966d18cb55ac8a	（パーク）	code:StatsMenu
+x73eb3cecb842c40e	（コスチューム）	code:StatsMenu
+x80817d5493a43a1a	（コスチュームタレント）	code:StatsMenu
+xec86100269bd7976	（武器タレント）	code:StatsMenu
+xf8df4a0a7cc749b4	（MOD）	code:StatsMenu
+t:8.38e71a89bae89e64:{0}:1.af63a34c86018bb1	{0}と話す。	code:TalkToTask
+t:19.7efd75bc7cd85a06:{0}:21.a62ac7ebeaf42db6	保管庫に{0}がありません。	code:VaultMenu
+x0c6d1d9dbd94328c	アイテムを取り出す	code:VaultMenu
+x153a30a8ece0fe7c	バックパックがいっぱいです！	code:VaultMenu
+x32a58518e4faf402	保管庫がいっぱいです！	code:VaultMenu
+x6b55c26542e1dc61	アイテムを預ける	code:VaultMenu
+x84c8e83977a27264	（保管庫内）	code:VaultMenu
+t:19.0b6dfc617860079b:{0}:1.af63a44c86018d64	売却対象を一括売却（{0}）	code:VendorMenu
+x4edf75db12d7f93d	アイテムを買い戻す	code:VendorMenu
+x8375d59870826738	アイテムを売却	code:VendorMenu
+x8c391c7a752c0793	売却対象のアイテムに装備中のものが含まれています。このまま売却しますか？	code:VendorMenu
+x9187f5ec5b248f4a	アイテムを購入	code:VendorMenu
+xfb1a1f7fe22be78d	このアイテムは装備中です。本当に売却しますか？	code:VendorMenu
+x023e7f75398c9453	次回来店時	code:VendorMerchant
+x82a772600e9e8900	<size=0.8em>無制限</size>	code:VendorMerchant
+x043664b691fd1641	敵を全滅させる。	code:WaveCompleteTask
+t:29.d5e67636fb11733a:{0}:18.ce97eb242c4ec5d6:{1}	<size=70%>ウェーブ</size><color=#39FFE9><size=65>{0}</size></color> / {1}	code:WaveProgressElement
+x4e3d3d3607d2bf9b	近接	code:WeaponItemDefinition
+x5212878aad21e4dc	スナイパーライフル	code:WeaponItemDefinition
+x97f2e819fa557ece	SMG	code:WeaponItemDefinition
+xb2458e5d7ecaca95	ショットガン	code:WeaponItemDefinition
+xce668fbffcf252d9	特殊武器	code:WeaponItemDefinition
+xf4f1c94d27d93516	ピストル	code:WeaponItemDefinition
+x90677f95fd0711ef	リロード速度	code:WeaponModDetailsBox
+x93f3f3608f7ec740	ダメージ	code:WeaponModDetailsBox / code:WeaponStatsMenu
+t:74.5a9867ebcc8adb7c:{0}:15.21ef51c0e125ec53	<color=#6B558C>武器解放条件</color><br><color=#CFE4F4><size=55>レベル{0}</size></color>	code:WeaponSlot
+t:11.0728d000d5174ea0:{0}	制作：{0}	code:WeaponSprayDetailsBoxElement
+x08c643c98b44bb79	不明	code:WeaponSprayDetailsBoxElement
+x2961d7f1e0b5e6c0	制作：	code:WeaponSprayDetailsBoxElement
+x3b923a7538522712	ネクストジェン社	code:WeaponSprayDetailsBoxElement
+x3ef6bf98673a2a3b	AECグローバルディフェンス	code:WeaponSprayDetailsBoxElement
+x9c0ba28f1c18b44d	ドッペルゲンガー・サイバネティクス	code:WeaponSprayDetailsBoxElement
+xf68588b236b238ee	ヴァルコア・アトミクス	code:WeaponSprayDetailsBoxElement
+t:{0}:4.132e5073942e29d2	{0}発/秒	code:WeaponStatsMenu
+x160e7519b0c57df4	発/秒	code:WeaponStatsMenu
+x97d7bc19fa3e6c52	秒	code:WeaponStatsMenu
+xdff637199188363e	DPS	code:WeaponStatsMenu
+xf29c4a0f75d78c8c	連射速度	code:WeaponStatsMenu

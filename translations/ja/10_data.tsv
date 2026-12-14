@@ -1,0 +1,698 @@
+# Deadtime Defenders 日本語化 翻訳データ（UTF-8・タブ区切り）
+# 列: 翻訳 ID（英語の原文から計算したハッシュ値）<TAB>日本語訳<TAB>メモ（ゲーム内の出どころ）
+# 英語の原文は含めていません。原文との対応は tools/extract_en.py で手元のゲームから作れます。
+# 訳の中の \n は改行、{…} と <…> はゲームが使う目印・書式なので変えないでください。
+# この翻訳データは MIT ライセンスの対象外です（ゲームの文章をもとにした二次的著作物のため。README の「ライセンス」を参照）。
+id	ja	note
+x03de45d93a55140f	武器MODを100個集める。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x1a718cec8f5f5cd6	初めてエイペックスアイテムを見つける。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x1b68fd34bdeb1b79	グリムを倒す。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x2388a807a0a1e3e7	武器を100個集める。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x304d2f5ac09936d5	グリットレベル100に到達する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x324c827cda075b1a	グリズからアイテムを25個購入する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x424200fe3d231c6f	再調整ステーションを25回使用する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x4338ef5942663089	難易度「新兵」でゲームをクリアする。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x4532def82e99abd5	ブルズアイを倒す。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x6d539b8364b734ee	パークを20個習得する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x7ac271fcf14ff317	グリズにアイテムを100個売却する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x7db943a13448bf09	キャラクターをオーバーレベルさせて、最初のグリットレベルを獲得する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription / ui:TextMeshProUGUI
+x7eaeabb8a2ed0701	初めてレジェンダリーアイテムを見つける。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x7eb140275f121507	サルベージを25000集める。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x82be148ebdccaead	コスチュームを100個集める。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x83e5709e2d259ddc	すべてのパークを習得する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x8b4e0f0b0e24d978	難易度「ベテラン」でゲームをクリアする。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x8bceffaa4460f298	クリルショットを倒す。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x8c68311c3c429580	クラフト素材を500個集める。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x9ef6308138562fc0	ウェポンスプレーを100回使用する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x9f2ab828a1884297	ブートキャンプを修了する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xc43c9a7b5e83ce53	パークを10個習得する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xcdef27235e11a1da	バウンティを100件達成する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xcdf73aaf031fae85	パークを30個習得する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xd288d3b616829133	ロックスライドを倒す。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xd30960074c4a0848	ログを倒す。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xd53152f28f3900c2	レベル20に到達する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xdde939e94c7ede9a	スナップジョーを倒す。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xde475df2947d12fd	レベル30に到達する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xe3ed01f9b5f66274	アイテムを25個クラフトする。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xe6f6928c93363919	クリスタルを250個集める。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xe7fc085e307a0be1	ヴァラゼウスを倒す。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xf0074ff29ea9db67	レベル10に到達する。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xf2dfca43014d5b26	ウェポンスプレーを100個集める。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+xfa71378d4eef1c90	難易度「ディフェンダー」でゲームをクリアする。	data:AchievementDefinition._lockedDescription / data:AchievementDefinition._unlockedDescription
+x0b01f5e71af3a50f	ゴリラ戦術	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x0c52d4d0e7f2a849	当たって砕いた	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x0e399d32c9270369	テーマパーク	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x13e3dba15465f119	生ける伝説	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x16741c7293108bb7	装填完了	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x27dee6e2f310b1cf	クラフトパンク	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x2d17de5382e35b4b	最凶ディフェンダー	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x31dfb1ba483147e8	弾よけ要員	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x37eaf425c7bfb0e7	キマってる！	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x3a7b73a32fdd07f1	ジャンクジャンキー	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x48514d2f3be79d78	パークデビュー	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x51d0dc21d3d091b4	努力の結晶	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x5bebd09cc851299d	MODマスター	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x5c5f4d6e4a9e43d3	在庫一掃セール	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x64303bf98befc1de	タコ殴り	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x6b30e19e5502328a	落書きの達人	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x74f53c165978020c	九死に一生	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x7d7ac34b98240dbb	猛牛を牛耳る	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x8229e896dc47886b	精鋭中の精鋭	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x8480c73ad6fb3255	コールオブムリゲー	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x86a575f0de9de737	工房は大惨事	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x8b24dc92adee6429	そこそこ名誉勲章	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x8b88530255e1ed33	図書館ではお静かに	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xa79019fc051fb06a	毎度あり！	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xb1e15b65ce7aa648	バウンティハンター	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xb54108067aade4fa	百戦錬磨	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xc04ab27201b62d4a	ワニの嘘泣き	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xc610ec1ee1b8816d	頂点に立つ	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xcfbcd0982aa543f8	ガチャ沼	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xd53163e2303f9b26	超人兵士	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle / ui:TextMeshProUGUI
+xe002a66ed50d07db	補助輪で完走	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xe05516ec39b52e77	一人前の兵士	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xe17cd3fe7567f769	スプレーの目利き	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xf2fd1f270a8b954c	パークフェクト	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+xfde0354b6cb93436	縦列パーキング	data:AchievementDefinition._lockedTitle / data:AchievementDefinition._unlockedTitle
+x5202aee3e08dea37	ネクロポリスで敵を100体倒す。	data:BountyDefinition._bountyTasks[]._description
+x15c234b7475eb568	呪われし図書館で敵を100体倒す。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x1c552221d0a46dcf	ダークマタークリスタルを20個拾う。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x1e9715a9b5f0f4a6	アンダーワールドで敵を100体倒す。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x2dbc4764ac90250e	ウェポンスプレーを5個拾う。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x364229be7cd38673	ネプトロニアで敵を100体倒す。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x3fedfae5636036f3	回復パックを20個拾う。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x57f7f96604fb0ada	20回プレイする。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x5dcd237761f03657	武器MODを10個拾う。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x68d9fc564351b8cb	サベージスワンプで敵を100体倒す。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x6a1bd28add379863	サルベージを500集める。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x6c35cee19cd41760	ロストランドで敵を100体倒す。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x789eb5f222b8ce05	コスチュームを10個拾う。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x87f4ae1dac37045d	ウェーブを50回クリアする。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x8ae4a931dc97580c	ネクロポリスで敵を100体倒す。	data:BountyDefinition._description
+xb35765d5a7407068	ウェーブを15回クリアする。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+xd2c62ddf0c4c7be0	敵を250体倒す。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+xddae312319db0ddf	武器を5個拾う。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+xeae767585a59b39e	ウェポンスプレーを10個拾う。	data:BountyDefinition._description / data:BountyDefinition._bountyTasks[]._description
+x094f24163faf1dc0	怒りの業火	data:BountyDefinition._title
+x0b314f3a908ada07	芸術家の卵	data:BountyDefinition._title
+x30bd7032f1f72764	鉱脈ハンター	data:BountyDefinition._title / data:PerkDefinition._title
+x40b7e63462526183	塵も積もれば	data:BountyDefinition._title
+x44379c99db0ba8c2	ガンマニア	data:BountyDefinition._title
+x5165f789098d88a4	武器職人	data:BountyDefinition._title
+x5b56cabe906ab89b	お色直し	data:BountyDefinition._title
+x5bbe29b3ae74135c	グラフィティアーティスト	data:BountyDefinition._title
+x691d6d66b1f96b32	ゴーストなんて怖くない	data:BountyDefinition._title
+x72a453f2e3bdf06d	応急処置	data:BountyDefinition._title
+x7a8e4c760a3a1506	波に乗れ	data:BountyDefinition._title
+xa4e70338c84e4efd	持久戦	data:BountyDefinition._title
+xaad9bd7a1e1edc78	宇宙戦争	data:BountyDefinition._title
+xbc63a8065b1bd8db	ガチゲーマー	data:BountyDefinition._title
+xd3c34e2b89dfc958	墓掘り人	data:BountyDefinition._title
+xed38564a49a17725	殲滅のプロ	data:BountyDefinition._title
+xfc6e4a3bf4fcf84c	害虫駆除	data:BountyDefinition._title
+xfe8c57e6dfc0c344	恐竜絶滅計画	data:BountyDefinition._title
+x081d97ce0d2da976	ガジェットの達人	data:CharacterRevealData._subtitle
+x1167137021674b7c	芸術は爆発だ	data:CharacterRevealData._subtitle
+x1327813999c01d36	装備のスペシャリストにして葉巻愛好家	data:CharacterRevealData._subtitle
+x1ad357e0327317d6	撃ちまくる恐怖の触手	data:CharacterRevealData._subtitle
+x1c4929fc232e31a0	着こなしシャープ、牙はもっとシャープ	data:CharacterRevealData._subtitle
+x2f0debd5b2312426	紫の魔王、ひれ伏すか燃え尽きるか	data:CharacterRevealData._subtitle
+x32b9f7e7dab44daf	骨を砕き、魂を狩る者	data:CharacterRevealData._subtitle
+x5204e9785bcba414	ワルかっこいいコスチューム専門店	data:CharacterRevealData._subtitle
+x6a876fc8b73958c2	花崗岩なみに硬く、その倍タフ	data:CharacterRevealData._subtitle
+x6b6908de7585aa11	邪悪な司書、永遠の「シーッ」係	data:CharacterRevealData._subtitle
+x8b9238016e2bcd43	最高のものを、さらに最高に	data:CharacterRevealData._subtitle
+xeeef1c3b8e0d92a4	チームの創設者にしてベレー帽マニア	data:CharacterRevealData._subtitle
+xf20ad7fb4f3cf3a4	音もなく、命取り	data:CharacterRevealData._subtitle
+xfb7cb9d6db4ba474	頭脳＋筋肉＝粉砕	data:CharacterRevealData._subtitle
+x472935e16af6ffbd	シェルショック	data:CharacterRevealData._title / keyword:{SHELLSHOCK}
+xfcf7cbde82851219	ヴォルテックス	data:CharacterRevealData._title
+x0325c30dab31ab11	ドカン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x036f6c8ab9d759ef	時には肩で風を切って歩くことも必要だ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x080c2f5f6b5707b0	ヒュルルル…ドッカーン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x083649f5b991ba68	撃ちまくる恐怖の触手。	data:CodexEntryTable._entries[].Description / data:Krillshot._description
+x09245101b220490d	邪悪な司書、永遠の「シーッ」係。	data:CodexEntryTable._entries[].Description / data:Grim._description
+x0b17c17446ea795a	このコスチュームの着用中、獲得XPが15%増加する。	data:CodexEntryTable._entries[].Description / data:CostumeTalentItemDefinition._codexDescription
+x0ddf83326110007e	チームの創設者にしてベレー帽マニア。	data:CodexEntryTable._entries[].Description
+x0eb9a5ab30ae60b7	ネクロポリス生まれのこいつに噛まれると、文字どおり血の気が引く。	data:CodexEntryTable._entries[].Description / data:Vampire._description
+x0f14c91119758977	クリティカルダメージが上昇する。	data:CodexEntryTable._entries[].Description
+x10a342d61a803e91	人間にとっては小さな一歩だが、彼を操る寄生エイリアンにとっては偉大な飛躍である。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x1173919cf2c0678a	設置しておくと、敵が近づいたときに起爆する！	data:CodexEntryTable._entries[].Description / data:CraftingBlueprintItemDefinition._codexDescription
+x1294eabdb9f0f234	レイダース／失われた蔵書	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x131611040bc0d729	最高にイカしてる。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x1491d17e4ba3add9	錨を上げろ！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x1873bed1cac6005c	科学で縫い合わされ、憎しみでつなぎ止められている。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x189a302ca83a4a58	ゆっくり着実に、お前の顔面を潰しにくる。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x1a626dc2ab6198e2	ドゴォォン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x1b85fad83ae84aee	すべての武器のダメージが10%上昇する。	data:CodexEntryTable._entries[].Description / data:CostumeTalentItemDefinition._codexDescription
+x1c21db785f370a70	暴動鎮圧の準備は万全。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x22aaa3c9d92c8231	すべての武器のリロードが20%速くなる。	data:CodexEntryTable._entries[].Description / data:CostumeTalentItemDefinition._codexDescription
+x23189441bb8b12d1	ピュンピュン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x23c33b7c233f85ee	どの攻撃もハイタッチのようなもの…ただし顔面に。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x242c9fac9f700b84	さあ、治療の時間だ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x25cbc41dc9803998	紫の魔王、ひれ伏すか燃え尽きるか。	data:CodexEntryTable._entries[].Description / data:Valazeus._description
+x26a31c35bdedfdbc	君の瞳に乾杯。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x26ab2d660ea05590	顔なし。脈なし。容赦なし。	data:CodexEntryTable._entries[].Description / data:JumpingMeleeEnemy._description
+x28b8b07e0d8c9bdd	ズガガガッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x29a65a1b9785afc8	毒キャニスターを敵の群れに放り込めば、じわじわと毒ダメージを与え続ける。	data:CodexEntryTable._entries[].Description / data:CraftingBlueprintItemDefinition._codexDescription
+x29fcf183fb080e8e	ワルかっこいいコスチューム専門店。	data:CodexEntryTable._entries[].Description
+x2a3bb390926abce4	ドン！ドン！ドン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x2be664ac8411b972	略奪もプロの腕前で。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x2bfba44a79026bf5	クリティカルヒット時、一定確率で与えたダメージの3%分だけHPが回復する。	data:CodexEntryTable._entries[].Description / data:CostumeTalentItemDefinition._codexDescription
+x2c54f940302bf6c4	ディフェンダーだって防寒は大事。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x2d7217d289e96e0e	レペゼンしようぜ！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x2dbd3a5b25ba9a76	ボコってくれ、スコッティ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x2e9e4f4f9ca7e191	アナーキーな兵士たち。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x2eee292655e0a2f3	ダッシュのクールダウン時間が大幅に短縮される。	data:CodexEntryTable._entries[].Description / data:CostumeTalentItemDefinition._codexDescription
+x30c964b6bc318d23	悪魔の赤ん坊は、とんでもないものを投げてくる。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x32645d1cf3fd9288	絶滅した？その通り。アンデッド？それもその通り。	data:CodexEntryTable._entries[].Description / data:DashingMeleeEnemy._description
+x32e30fa52ccc0701	万年下っ端。ボスにはなれない。	data:CodexEntryTable._entries[].Description / data:DashingMeleeEnemy._description
+x34784c215b7957e1	タタンッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x37a8807c2feb8481	敵を倒すとHPが2%回復する。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription / data:CostumeTalentItemDefinition._codexDescription
+x3a09ab055d0dbeb0	戦利品のドロップ率が15%上昇する。	data:CodexEntryTable._entries[].Description / data:CostumeTalentItemDefinition._codexDescription
+x3a21bcbd11c98615	ズシュッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x3c63af4569a6680d	ブルー42。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x3d7bde0f56721904	花崗岩なみに硬く、その倍タフ。	data:CodexEntryTable._entries[].Description / data:Rokslyde._description
+x3e0d35186021f4e1	ジュラ紀のコスプレ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x3e83e56fc77e344a	着こなしシャープ、牙はもっとシャープ。	data:CodexEntryTable._entries[].Description / data:Snapjaw._description
+x3fe0017be1d2c8f6	夜に着けてもOK。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x433e76198e1a0c60	ボムッ・ボムッ・ボムッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x446f4f87e766d7b5	死んだモンスターに口なし。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x466ee2b3c6875542	この美女は、野獣でもある。	data:CodexEntryTable._entries[].Description / data:DashingMeleeEnemy._description
+x473f8983ae3767fc	笑わせてナンボ！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x497fdc05799d9332	スラップショットをぶちかませ！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x4a44af4d0a6c5faf	ズガーン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x4c3dace041716fc8	装備のスペシャリストにして葉巻愛好家。	data:CodexEntryTable._entries[].Description
+x4ca601f1206807f6	この世もあの世も支配せよ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x510c0ba12400f6b2	1パックにつき、攻撃3回入り！	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x515770b8d0c6394b	神秘の知識の宝庫にして、ヴォイドへの入り口。	data:CodexEntryTable._entries[].Description / data:LevelData.description
+x5542976e346e1037	最高のものを、さらに最高に。	data:CodexEntryTable._entries[].Description
+x57d14d464fec7d55	ガガガ・ガガガ・ガガガ・ガガガ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x5a4013558ddcda4f	リロード速度が向上する。	data:CodexEntryTable._entries[].Description
+x5b0d8461bb00a739	バチィッ！バチィッ！バチィッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x5b17974679f6f186	ダメージが上昇する。	data:CodexEntryTable._entries[].Description
+x5bbdf8be748fe4f4	脱力アタック！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x5cce514db333fb4e	とっとと失せろ、このマヌケ！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x5d0bc9dbb47905b6	バン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x5d1b23f1a372ad99	ポンッ…ドカン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x5d2da885f843669e	ズガガッ！ズガガッ！ズガガッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x5d4dd06e0397a05b	離陸準備よし。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x62c24c5611eb9df0	弾が画面の端から反対側へ回り込む。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+x63ea288fb90f0a6f	正義の味方、ゴリラ仮面。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x6434da6aec0e6b6f	ドドーン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x64fff3f1ce347998	彼らの声は封じられた。だが、お前の悲鳴はそうはいかない。	data:CodexEntryTable._entries[].Description / data:DashingMeleeEnemy._description
+x6526e8eb24a96cda	見た目はトホホでも、戦果はホクホク。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x658e047de45a4623	さっさと片付けな。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x67a5b1d30035c359	ちょっぴりカントリー。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x690f10bf43a34276	ジャンプスケア！ビクッとしたから2発追加な。	data:CodexEntryTable._entries[].Description / data:Hellhop._description
+x6b647263a6b69fd0	殺人鬼を解き放て。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x6f4acf2072ae9dea	この荒れ果てた沼地の怪物にやられなくても、湿気にやられる。	data:CodexEntryTable._entries[].Description / data:LevelData.description
+x710ce9b33166cfc1	パパンッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x72380e0da8322a4a	ジャングルへようこそ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x7313930db21e42ce	諸悪ならぬ、小悪の根源。	data:CodexEntryTable._entries[].Description / data:VenusFlytrap._description
+x73357d86a76b3df1	ズキューン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x7405224e4045479d	この武器のクリティカルヒット時、一定確率で与えたダメージの3%分だけHPが回復する。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+x79a1e79f0af16218	死と、明けることのない夜が支配する領域。	data:CodexEntryTable._entries[].Description / data:LevelData.description
+x7c05d08ee7439ec7	ワイルドにロックしようぜ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x7c4bc140eac72146	このモンスターども、のどが渇いてしかたない！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x7c6af886486f418a	ストリートスタイル！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x7e9b408a8b78b7f2	クリティカル率が上昇する。	data:CodexEntryTable._entries[].Description
+x7f3f7e302518b5f3	ゴォォォォォッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x81b85838a859f4c7	さあ、打席に立て！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x825d6bd7f27dcdb0	このヘルメットの中では、悲鳴は誰にも聞こえない。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x82f64b0b4c9323af	未来的なひねりが効いた、先史時代の世界。	data:CodexEntryTable._entries[].Description / data:LevelData.description
+x85608a07a491d37e	音もなく、命取り。	data:CodexEntryTable._entries[].Description
+x8608fb4072d57712	マガジンが空の状態でリロードすると、3秒間クリティカル率が50%上昇する。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+x8792f6f8b7c8cd46	このアタック・オ・ランタンのムチは、ちっとも甘くない。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x8865f1ffe1190d7b	罠だ！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x8c2e5041d3512979	旦那気取りでいこう。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x8ea36efb9830182c	こいつは掘り出し物だぜ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x8f0cb5e69bd12484	ワニ装備で、たちまちオシャレ上級者。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x8fd391c17969e550	回復パックを使うとHPが回復する。	data:CodexEntryTable._entries[].Description / data:CraftingBlueprintItemDefinition._codexDescription
+x91f2ebece4572f4b	ピンを抜いて敵の群れに投げ込み、戦場の劣勢を覆せ！	data:CodexEntryTable._entries[].Description
+x94a0f28786f005dd	獲物の追跡？振り切れない。にらめっこ？負け知らず。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+x95a6cdd9e9f72a8d	バチッ。バチッ。バチッ。	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x984eac70abed2e1a	弾が波打つように飛ぶ。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+x98a987d65927cf0d	遠近感が2倍なら、厄介さも2倍！	data:CodexEntryTable._entries[].Description / data:Alien._description
+x998637952141b70e	バチィッ。バチィッ。バチィッ。	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x9bda40bcc02f30f3	ピエロはみんなの人気者。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x9be04e6ceda5a19b	毎日がハロウィン。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x9d59f8e287d6bd4f	敵をハチの巣にしてやれ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x9dbc709b0595bade	ダダダ・ダダダ・ダダダ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+x9dda08528e3713ec	さあ、ほうきの出番だ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x9e44cb33b6080797	敵を倒すと、20%の確率でマガジンが即座に満タンになる。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+xa03e05190be832a3	パンッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+xa0560d190bfcd21c	バキューン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+xa0941d16a1883c6f	頭脳＋筋肉＝粉砕！	data:CodexEntryTable._entries[].Description / data:Rog._description
+xa1bc25a9b533fb7d	弾が一定確率で敵を炎上させる。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+xa2e53ae697ff5303	お待ちどうさま！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xa461d39abfed1692	メディキットの出現率と効果がどちらも15%上昇する。	data:CodexEntryTable._entries[].Description / data:CostumeTalentItemDefinition._codexDescription
+xa4b7b1209657b797	ドーナツは別売り。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xa53322320a2869e1	ドドドッ・ドドドッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+xa5cc7bfed6e54200	この緑は嫉妬の色。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xa6526f05acf4ef5b	オーブンから顔面まで、30分以内にお届け。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xa9fc301f56dd6f8f	ある者にとっては最後のフロンティア。大半の者にとっては人生の終着点。	data:CodexEntryTable._entries[].Description / data:LevelData.description
+xacfc7dd5b931e1c1	これだから世の中トゲトゲしいんだ。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+xb296ca920b6d88b5	ナイスセーブを決めろ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xb4a422777669f3f9	マガジン内のランダムな1発が、大きなボーナスダメージを与える。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+xb7b86a0be9e28e0a	近未来ファイターのファッション。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xb8f5bbf0f700ac84	愛じゃなくて戦争をしようぜ、ブラザー。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xbaa27dd3793af3df	オシャレにバイオハザード対策。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xbab6a21c2b1f78a1	魔王にふさわしい、冷たく命なき次元。	data:CodexEntryTable._entries[].Description / data:LevelData.description
+xbb1d0c89cbb21db5	迷彩は永遠の定番だ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xbce6d569cabc4765	遠距離攻撃がうっとうしい？OK、ブルーマー。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+xbd235492790d3504	そして混沌が訪れる。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xbe26be2150dcbca9	クリティカルヒットで敵を倒すと、5秒間クリティカル率が50%上昇する。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+xbe52989adb7504a6	ブルルルルッ！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+xbfa2420a60856076	ありとあらゆるものが命を狙ってくる、悪夢のような地獄。	data:CodexEntryTable._entries[].Description / data:LevelData.description
+xc3b7fe7fd47c09ea	小さくても強い！…まあ、ほぼ小さいだけだが。	data:CodexEntryTable._entries[].Description / data:DashingMeleeEnemy._description
+xc83d0185f5b578dd	安全第一。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xcad1d5058f9be8d8	ズドン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+xcb075f654efc7cff	弾が敵を貫通する。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+xcb123bb365534be9	一気に釣り上げろ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xcd60fc551b6cb16a	カルペ・ディエム！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xcdb06dd5acc6a126	弾が敵に当たると、別の方向へ跳ね返る。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+xce354073f0eb5119	殴って灰に、塵は塵に。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+xd384230d234e766b	己の名誉を守れ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xd60fcccd4428ee61	ひえ〜、リーパーだ！おめめはしっかり閉じておけ。	data:CodexEntryTable._entries[].Description / data:Reaper._description
+xd7bdb872611e9848	ズッドーン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+xd7c1f4d4f0fa7516	1日1個のフルーツハットで、モンスターも寄りつかない。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xd85208dcbf1415f9	ペイント弾って、小さいくせに地味に痛い。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xd86ed72385cd960c	雷鳴を轟かせろ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xd8813972d4c7d088	王道にして不気味。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xd929088546027ba7	弾が爆発ダメージを与える。	data:CodexEntryTable._entries[].Description / data:WeaponTalentItemDefinition._codexDescription
+xda86362ffd0c1d65	何もかもリアルに見える！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xdab27c7ce8062afe	爆弾を設置すると、3秒後に自動で爆発する。	data:CodexEntryTable._entries[].Description / data:CraftingBlueprintItemDefinition._codexDescription
+xdc15596a92cb337e	C4爆薬を設置し、最大のダメージを与えられる絶好のタイミングで起爆しよう！	data:CodexEntryTable._entries[].Description
+xdf8160becd9ff7d0	悪党ルックでキメろ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xe2214c508a586cf1	天才か狂人か？両方じゃダメかい？	data:CodexEntryTable._entries[].Description / data:CharacterRevealData._subtitle
+xe30c1f42f147b302	前世では誇り高き騎士、今世では呪われた十字軍。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+xe401e3536df5df63	このウィスプに焼かれたら、カリッカリの黒コゲだ。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+xe64dbff8a05fb233	骨を砕き、魂を狩る者。	data:CodexEntryTable._entries[].Description / data:Bullseye._description
+xe686050ddb6c64d1	パン・パン・パン・パン！	data:CodexEntryTable._entries[].Description / data:WeaponItemDefinition._codexDescription
+xe813cc576c49d7fb	装弾数が増加する。	data:CodexEntryTable._entries[].Description
+xe93f0893696731c3	かわいいのに凶暴。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xec2c9813166b1c54	可燃物入りのガラス瓶を投げつけて、敵の群れをまとめて火だるまにしよう！	data:CodexEntryTable._entries[].Description / data:CraftingBlueprintItemDefinition._codexDescription
+xed4c4864607da1ff	牛突猛進。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xed503a9ce76e02cb	アフタヌーンティーまで、あとモンスター数匹。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xefa596421851caaa	休め、兵士。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xf07f50ea3656ff23	バッター、アウト！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xf102b9305300f2a2	品よくいこう。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xf4c9c6166a708c53	王にふさわしい逸品。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xf74997b1e5bc9197	ほっと一息！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xf7f24b206496c088	ガジェットの達人。	data:CodexEntryTable._entries[].Description
+xf9715988c284fc56	芸術は爆発だ。	data:CodexEntryTable._entries[].Description
+xf9df62f1c46f55f0	進化がこいつを殺し屋にし、テクノロジーが殺戮マシンにした。	data:CodexEntryTable._entries[].Description / data:ChasingAttackingEnemy._description
+xfd5a32055fda0295	シャンデリアにぶら下がって颯爽と登場。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xfe878305b2e81598	戦いにピントを合わせろ。	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xfeb2cac6dce55c4b	守り、奉仕する。だよな？	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+xff54a38b0067820d	アチチ、アチチ！	data:CodexEntryTable._entries[].Description / data:CostumeItemDefinition._codexDescription
+x0251f081dd26c6eb	<size=80%>スナップジョー（中ボス）</size>	data:CodexEntryTable._entries[].FindLocation
+x09e866d571177f56	ネクロポリス全域	data:CodexEntryTable._entries[].FindLocation
+x0cfb54793d182f52	<size=80%>ロックスライド（中ボス）</size>	data:CodexEntryTable._entries[].FindLocation
+x38d334e7d2d8ca4c	<size=80%>ブルズアイ（中ボス）</size>	data:CodexEntryTable._entries[].FindLocation
+x57ca11614f69c885	サベージスワンプ全域	data:CodexEntryTable._entries[].FindLocation
+x627694b59eb11e34	<size=80%>グリム（中ボス）</size>	data:CodexEntryTable._entries[].FindLocation
+x9e3418372d83718e	ロストランド全域	data:CodexEntryTable._entries[].FindLocation
+xb933db29b28d6604	呪われし図書館全域	data:CodexEntryTable._entries[].FindLocation
+xbc1d2241faeba1db	クラフトステーション	data:CodexEntryTable._entries[].FindLocation / ui:TextMeshProUGUI
+xbe22aa61cf676b41	<size=80%>ログ（中ボス）</size>	data:CodexEntryTable._entries[].FindLocation
+xc894877f792f0fbe	ネプトロニア全域	data:CodexEntryTable._entries[].FindLocation
+xd828d6c6c86d433c	レジェンダリー武器	data:CodexEntryTable._entries[].FindLocation
+xdf3e71558b5c7869	<size=80%>クリルショット（中ボス）</size>	data:CodexEntryTable._entries[].FindLocation
+xe19e5f0cc1a042ab	ヴォイド全域	data:CodexEntryTable._entries[].FindLocation
+xe993ea28938b9a0b	全ゾーン	data:CodexEntryTable._entries[].FindLocation
+xeee30e4f12604f23	デッドタイム司令部	data:CodexEntryTable._entries[].FindLocation / data:LevelData.title / keyword:{DEADTIME_COMMAND}
+xf2c023483b417370	レジェンダリーコスチューム	data:CodexEntryTable._entries[].FindLocation
+xf9b602e2621b4388	アンダーワールド全域	data:CodexEntryTable._entries[].FindLocation
+x00c8df2c0ebb68ed	ルビー	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title / data:WeaponSkinPaletteData._name
+x0100fbe87d85c90f	キリン柄	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x028b5d6ce19d8867	救急救命士	data:CodexEntryTable._entries[].Title / data:CostumeTalentItemDefinition._title
+x02fe21fbb76f3fa1	シルクハット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x040ed8d87ae13851	ニット帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x0487f6a6eb6965f4	ヒッピー	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x0502979b778df493	マルバツゲーム	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x051f149a7c637e04	ムーンダスト	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x077dff8013b86dc0	レンジャー	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x0787509c6f62fd95	シェフ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x0795eb9ab7530ae8	ドリル弾	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+x088da05727ec765d	釣り帽子	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x0bddfb7f9904f46b	ネプトロノート	data:CodexEntryTable._entries[].Title / data:JumpingMeleeEnemy._title
+x0bdf367049951781	レモンライム	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x0cd666f2b60b195a	スーパーノヴァ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x0e3aacec2ecf3c1f	イーグルアイ	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x0ec48ed10469447d	山高帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x0f7ef8ae2633f682	野球ヘルメット	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:CostumeItemDefinition._title
+x1045577da7efabe6	グリム	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:WeaponItemDefinition._title / data:CharacterRevealData._title
+x108c2df80ce0519c	シェリフ	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x10ed88c9b0f82ee0	ゴーリーマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x10f0f90640ae314c	フルーツハット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x11fca2fe528e8c7f	ペイントボールヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x126c1b34f2486e70	ヴォイドデーモン	data:CodexEntryTable._entries[].Title / data:DashingMeleeEnemy._title
+x12fc0b85a68a80a0	メディキット	data:CodexEntryTable._entries[].Title / data:CraftingBlueprintItemDefinition._title
+x13b99d4d89ef6ddb	ダメージブースト	data:CodexEntryTable._entries[].Title / data:WeaponModItemDefinition._title
+x14ff88bad199ecc1	トラッパー	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x151bc25ef914092f	ハニーバジャー	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x168a9735b8d421a6	ナースキャップ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x16b0f564ce6491e3	SWATヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x1799ff5361959a26	カウボーイ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x18b378a4488c864a	シェイド	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / data:CharacterRevealData._title
+x197133076353d049	リロードクリティカル	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+x1a231404dcb4c86c	凍てつく炎	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x1b5898ead0259de9	ロストランド	data:CodexEntryTable._entries[].Title / data:LevelData.title / keyword:{LOST_LANDS}
+x1bc8122f8662f6c2	百人隊長	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x1c7e378bf296a2a4	アーミー	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x1fa758b9be06c5c0	シンセウェイブ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x201e003b67ba8ada	ラチェット	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x20d864dae7b00192	ハデス	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x2290592b3aaff957	クロスハッチ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x23e2732656b04ef8	完全なる衝突	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x2577795152f09137	スナップジョーマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x25be4feb4d4ac8ed	ブルーマー	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+x270a17b1fba22c63	自転車ヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x273b5d88264b4073	クリルショット	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:CharacterRevealData._title / data:Krillshot._title
+x2794fa716ad0bc35	跳弾	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+x27d5d09be40c0775	グレムリン	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x29d4878f03c0cfc8	ファルコン	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:WeaponItemDefinition._title
+x2aef9d52291aa6dc	クリルショットヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x2cc43a85b33bbbb3	フェード	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x2db7e23157b6b062	ブラッドサッカー	data:CodexEntryTable._entries[].Title / data:Vampire._title
+x2ea0efce2bc337a6	精鋭兵	data:CodexEntryTable._entries[].Title / data:CostumeTalentItemDefinition._title
+x2f46066f16b35606	フローターガイスト	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+x2f933ea09dc2e33e	雪原迷彩	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x30cad5d1dadf40db	メガネ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x315f7184fa6210ec	ドリンクハット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x320c0ca78203898e	毒キャニスター	data:CodexEntryTable._entries[].Title / data:CraftingBlueprintItemDefinition._title
+x329e8427a8d0a88f	シェイプス	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x3476a40dee174957	消防ヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x34d129bdd4e63dd1	アイスシャード	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x3641e96c9abb6f83	ゼロ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x368fe69399fc564f	ドロップ率アップ	data:CodexEntryTable._entries[].Title / data:CostumeTalentItemDefinition._title
+x37d4e4bae562167f	トラプター	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+x3b09aa3d287ae432	ボルダー	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x3bbaab0084baaa82	XPブースト	data:CodexEntryTable._entries[].Title / data:CostumeTalentItemDefinition._title / data:CraftingBlueprintItemNanoshotDefinition._title
+x3cfa89625b2dfe31	バイクヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x3e610297dc805707	サングラス	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x3ffb73313f053714	砕けたネオン	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x4064a1fd0ada0b47	宇宙兵士	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x43e3eda0ca81ad45	侍	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x45831115611d2d22	ドヤハット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x45894f0c38868f7b	キャッチャーマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x45cdccf69eb08ed6	ブラッドリーチ	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title / data:CostumeTalentItemDefinition._title
+x4723754172a279db	まだら	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x4981abfa3d452709	シェルショック将軍	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / code:NPC
+x498338f021b72af2	ピエロ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x49ce1819ce0545a2	ハット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x4a794ece8954f234	スタナー	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x4dc88ffba12676b1	鉱夫ヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x4ffc75c0873a346f	ライト	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x5032e6f65ce19d3b	幸運の一発	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+x50f694de688b74c6	ファラオ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x5169142e7ad2c679	ファーショット	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x5172d10e1aa9a63c	ヴィーナスフライトラップ	data:CodexEntryTable._entries[].Title / data:VenusFlytrap._title
+x520ecd581d3688a9	ゆるビーニー	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x55a3a30e03253a4b	アンダーワールド	data:CodexEntryTable._entries[].Title / data:LevelData.title / keyword:{UNDERWORLD}
+x5962f525fba45429	フレイム	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x59698665db8730b9	道化師の帽子	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x5a4a033102a939d7	マガジン補充	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+x5ae6e4248ae67cf8	ホライズン	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x5af53950b6ee0408	ロックスライドマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x5d188d6821d2e195	近接地雷	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:CraftingBlueprintItemDefinition._title
+x5e179edcef1245e2	3Dメガネ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x5e7a207c1d23c9df	シェイプス・ドゥ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x5f388203c54d3d0f	フュージョンライフル	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title / code:NPCBuddy
+x61034fdc8505e24c	宇宙飛行士	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x6495937629075686	ヴォイド	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:LevelData.title / data:LevelData.titleWithThe
+x661ea3da7bd82631	エリミネーター	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x68bbd875706a87e7	ギガバイト	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x69a59422b7d84502	トリリアン	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+x6a12fc7e392a40a3	プローン	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x6afa6db956f20c08	遠隔爆弾	data:CodexEntryTable._entries[].Title / data:CraftingBlueprintItemDefinition._title
+x6b6144bffc46022a	オーガ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x6bb3322ec28c572a	ボーンバッシャー	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+x6bdb38d7b30fa78d	ゼン・フェニックス	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x6c73eb19e1a515d3	タグ	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / data:CharacterRevealData._title
+x6d7ce761db1112e4	中折れ帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x6e1806f86d9b7f9e	クイックリロード	data:CodexEntryTable._entries[].Title / data:CostumeTalentItemDefinition._title
+x6e74e4d912f1efac	ホーク	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x6ecc0e0720654ba2	リーパー	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title / data:Reaper._title
+x700d085d023bb510	ホットピンク	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x72188cfae5af1364	クリティカル率	data:CodexEntryTable._entries[].Title / data:WeaponModItemDefinition._title / code:CostumeItemDetailsBox / code:WeaponModDetailsBox
+x740da035e9c26dd8	焼夷弾	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+x742ede2453fbf1f5	ソフト	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x747ed9100f902ef5	装弾数	data:CodexEntryTable._entries[].Title / data:WeaponModItemDefinition._title / code:WeaponModDetailsBox / code:WeaponStatsMenu
+x76af598b39da5c0f	ゼブラ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x781f5d25749ed036	ピザフェイス	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x7b0524f3ac9e2541	グラフィティ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x7b696d7e42fd44d1	プロト	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / data:CharacterRevealData._title
+x80c54612bdbfaf46	サイクロン	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x81db10947a88e33e	キャンディ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x8214d6ec49d8356c	スナッパー	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x83d43ca3c2bdbc5f	パープル	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x84adb469d352b327	ヴァイパー	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x84eda3935a33abe1	北欧の兜	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x85690202dad41997	呪われし図書館	data:CodexEntryTable._entries[].Title / data:LevelData.title
+x870678d347ad58a5	炸裂弾	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+x8707b30a57f8dbaf	王族	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x8b49ef34a8f52960	サベージスワンプ	data:CodexEntryTable._entries[].Title / data:LevelData.title / keyword:{SAVAGE_SWAMP}
+x8cc44abbad76f9ce	ヴォルテックス教授	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / code:NPC
+x8d5aa4156c748ad9	インフェクテッド	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+x8ee67acd88582915	近衛兵	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x8f7bf693051dc9ef	プライムゴースト	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x90813c006b80df20	魔女	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x91d6d9a8cc391476	タイノソア	data:CodexEntryTable._entries[].Title / data:DashingMeleeEnemy._title
+x93c0ca75fce65904	クロームグリッチ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+x95c068845c786acf	グリズ	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / data:CharacterRevealData._title
+x9735083540e829b3	飛行帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x979d7ca904650d66	ダッシュ名人	data:CodexEntryTable._entries[].Title / data:CostumeTalentItemDefinition._title
+x9a09b200f53896ac	フェニックス	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+x9a7d45ddf25665ff	マックマン	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+x9b4a43c170b16e2d	ホッケーヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x9c7b8beef8cd68e5	恐竜の変装	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+x9d7c7bf9ae4054bf	ホラーマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xa043e62495968941	タイガーストライプ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xa080b119ff25874b	ログ	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:WeaponItemDefinition._title / data:CharacterRevealData._title
+xa173b66ddbe217b0	アシッドドライブ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xa2b5cad14c227f5f	ネオンスイッチ	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xa3802d226ac17a40	グリズリー	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xa459001fd008ad90	ロックスライド	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:CharacterRevealData._title / data:Rokslyde._title
+xa53a95485989ed71	大統領マスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xa5517a8971cdc0b4	ブラスター2000	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xa59bd6f15f97385e	バックショット	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xa5ecf17316990af9	クリティカルダメージ	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:WeaponModItemDefinition._title / code:CostumeItemDetailsBox
+xa7fa235101ca53f8	マリンキャップ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xaa50b0557cd249f6	デッドタイム	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title / keyword:{THE_DEADTIME}
+xaae7e4936b5eb159	ネプトロニア	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:LevelData.title / data:LevelData.titleWithThe
+xabd3ba435c585a05	名射手	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+xae1d7172f2704296	ベルゼブルード	data:CodexEntryTable._entries[].Title / data:DashingMeleeEnemy._title
+xae32d4a70d5cac53	バーン	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xaf7671a0aa71ace6	コーション	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xb107c97d72014cd3	ゴールド	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title / data:WeaponSkinPaletteData._name
+xb113f4fe05eb9071	ネクロポリス	data:CodexEntryTable._entries[].Title / data:LevelData.title / data:LevelData.titleWithThe
+xb2c75879338b254e	ヴァラゼウス	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:CharacterRevealData._title / data:Valazeus._title
+xb508626414db315d	トライキャスター	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xb8182e0cbf010969	スティンガー	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+xb821006c041bdc41	プロペラ帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xb8c6b3a8718cb40f	ヴァイキング	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xb98c23247b4b13b7	スワッグ	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / data:CharacterRevealData._title
+xbae7d1cae83ca71a	グリムマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xbef0d5899f849daa	秘術の帽子	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xbfe39efef21f5ed1	サファリ	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xc0b23eb2c146b895	スポーツサングラス	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xc175bce7d87908c2	コブラ	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xc45ace90dba069dd	グレネード	data:CodexEntryTable._entries[].Title / data:CraftingBlueprintItemDefinition._title
+xc5c2c6537aad7dfd	怪傑剣士	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xc6dbf60e5455da59	うねり弾	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:WeaponTalentItemDefinition._title
+xc7d706fad32bb5d6	ガスマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xc8230a089a491b9f	ヴォイド	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xc925ff872fe2a53d	ヘルホップ	data:CodexEntryTable._entries[].Title / data:Hellhop._title
+xc92b189c4b939299	迷彩	data:CodexEntryTable._entries[].Title / ui:TextMeshProUGUI / data:WeaponSkinItemDefinition._title
+xc9d2dd276f31fbb2	軍帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xcacdcd86882ae749	養蜂家	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xcf8c53917df7dbfa	カオス	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xd00828873347db08	ヘリオン	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+xd06c6b8d094a1f03	トリスケアリトプス	data:CodexEntryTable._entries[].Title / data:DashingMeleeEnemy._title
+xd0a8aa747c1704de	ブルズアイ	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:WeaponItemDefinition._title / data:CharacterRevealData._title
+xd0a97a900e33a68a	防護服	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xd171b546bbda49a0	シュレッダー	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xd27f6acdbe4a8ec6	スモーク	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xd47ae342d875b0bb	ポリス	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xd4bc1395c6bf8e98	ハイエナ	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xd5b0df5c70b6a616	テラゾー	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xd6e40835e16d8914	爆弾	data:CodexEntryTable._entries[].Title / data:CraftingBlueprintItemDefinition._title
+xd74aad85374417cd	クマさんヘア	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xd7b365dc647e8e9b	ホーンテッドナイト	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+xd7f915049f0ecd0f	イコライザー	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xd83446eff5474742	プレデター	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xd85363c5d9d5a7c8	パンプキンイーター	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+xd8c13dec7af3b671	スナップジョー	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:WeaponItemDefinition._title / data:CharacterRevealData._title
+xdadc7011c97ba8a7	生存本能	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title / data:CostumeTalentItemDefinition._title
+xdca1512bc6ce4b4f	サンダーガン	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title / code:NPCBuddy / keyword:{THUNDER_GUN}
+xe06028f6031c9b39	火炎瓶	data:CodexEntryTable._entries[].Title / data:CraftingBlueprintItemDefinition._title
+xe770ef6c840e69e3	ジャック・オ・ランタン	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xe938b58d7354355a	目出し帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xe9485fee93405857	複雑模様	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xe9e0a9beb13ef716	アイリアン	data:CodexEntryTable._entries[].Title / data:Alien._title
+xea63325ff63e92e5	リロード時間	data:CodexEntryTable._entries[].Title / data:WeaponModItemDefinition._title / code:WeaponStatsMenu
+xeb231f49f076052d	アメフトヘルメット	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xeb92a9f5cd002b79	ハイドラハウル	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+xef2ab91f5ee6c8d2	ペスト医師	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xf191cd786149fa7d	ハンマーヘッド	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xf1e442e11625fb2b	ループ弾	data:CodexEntryTable._entries[].Title / data:WeaponTalentItemDefinition._title
+xf32c696d0f5292fa	エリス	data:CodexEntryTable._entries[].Title / data:WeaponSkinItemDefinition._title
+xf3c7da5644af8f1d	海賊帽	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xf4160bfb2c7f3c12	モルテン	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+xf5440150329b9237	スペックスター	data:CodexEntryTable._entries[].Title / data:DashingMeleeEnemy._title
+xf5951e5a653bd595	ギズモ	data:CodexEntryTable._entries[].Title / data:DialogActor.displayName / data:NPCData.displayName / data:CharacterRevealData._title
+xf7ba0689677a1d80	ボルトボーイ	data:CodexEntryTable._entries[].Title / data:ChasingAttackingEnemy._title
+xf91f7f3ca3ceb08d	ログマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+xfa61a7e79afc4302	モスキート	data:CodexEntryTable._entries[].Title / data:WeaponItemDefinition._title
+xfedc889f60619362	ブルズアイマスク	data:CodexEntryTable._entries[].Title / data:CostumeItemDefinition._title
+t:5.44934f792f30c0d8:{sprite}	次へ {sprite}	data:ControlImageReplace._text
+t:50.cea9fea321989880:{sprite}	<size=1.5em><voffset=-5>続ける</voffset></size> {sprite}	data:ControlImageReplace._text
+t:51.43c75577379ef1f9:{sprite}	<voffset=-0.1em><size=1.5em>クラフト</size></voffset> {sprite}	data:ControlImageReplace._text
+t:6.86c0d357dfa3939c:{sprite}:18.80c7ce5791e570e0	{sprite}でポータルを使用	data:ControlImageReplace._text
+t:6.86c0d357dfa3939c:{sprite}:9.5c1ccd4b0e4b82a6	{sprite}で装備	data:ControlImageReplace._text
+t:{sprite}:5.3117b46475bf99f8	{sprite} 戻る	data:ControlImageReplace._text / code:SettingsMenu
+t:{sprite}:5.a48b46d482f771e4	{sprite} スキップ	data:ControlImageReplace._text
+t:{sprite}:6.975b808aa105a185	{sprite} 閉じる	data:ControlImageReplace._text / code:SettingsMenu
+t:{sprite}:7.9aed8c974191c085	{sprite} アクション	data:ControlImageReplace._text
+t:{sprite}:9.c8862645ada270d6	{sprite} 続ける	data:ControlImageReplace._text
+x09ddfd996ad0c55c	{sprite}で装備	data:ControlImageReplace._text
+x23d7eaa52bb7a31f	アクション	data:ControlImageReplace._text
+x2f1ca376ea4c31dc	{sprite} アクション	data:ControlImageReplace._text
+x38a8add36498ec27	次へ {sprite}	data:ControlImageReplace._text
+x3a04cc70d29a395e	<voffset=-0.1em><size=1.5em>クラフト</size></voffset> {sprite}	data:ControlImageReplace._text
+x49904ff021c1dc63	閉じる	data:ControlImageReplace._text / code:SettingsMenu
+x4e61afa2783d4425	{sprite} 戻る	data:ControlImageReplace._text / code:SettingsMenu
+x53323c2441c5b502	スキップ	data:ControlImageReplace._text
+x5d23f3a5520b8a72	{sprite} 閉じる	data:ControlImageReplace._text / code:SettingsMenu
+x5f14430c832893d2	{sprite}	data:ControlImageReplace._text / code:ControlImageReplace / code:KeyIndicator / code:LegendMenu
+x67309ddcdc132d5f	<size=1.5em><voffset=-5>続ける</voffset></size> {sprite}	data:ControlImageReplace._text
+x81c59000549d6d66	{sprite}でポータルを使用	data:ControlImageReplace._text
+x86b1d425302b052d	{sprite} スキップ	data:ControlImageReplace._text
+xae5f00a70d823202	戻る	data:ControlImageReplace._text / code:SettingsMenu
+xe71fb7510013c5a0	<size=1.5em><voffset=-5>続ける</voffset></size>	data:ControlImageReplace._text
+xec3d20ab9d8ec34f	{sprite} 続ける	data:ControlImageReplace._text
+xeda1996bf87a2f83	<voffset=-0.1em><size=1.5em>クラフト</size></voffset>	data:ControlImageReplace._text
+xfa236dc6043a5fe8	次へ	data:ControlImageReplace._text
+x183e94b0e31bdf7a	ピンを抜いて敵の群れに放り込め。多勢に無勢も、これで互角だ！	data:CraftingBlueprintItemDefinition._codexDescription
+x4cdfcb49beacb537	C4を仕掛けて、ここぞという瞬間に起爆しろ。タイミング次第で最大のダメージを叩き込めるぞ！	data:CraftingBlueprintItemDefinition._codexDescription
+x5b0c0d54ec1cc706	アドレナリン	data:CraftingBlueprintItemNanoshotDefinition._title
+xadfc332c70d27f6c	レイジ	data:CraftingBlueprintItemNanoshotDefinition._title
+x93033a8e0d2043a5	爆薬	data:CraftingMaterialItemDefinition._title
+xa7d2534f94690d76	物資	data:CraftingMaterialItemDefinition._title
+xa9f8f2afff6f528c	電子部品	data:CraftingMaterialItemDefinition._title / keyword:{ELECTRONICS}
+xead8a5b8ba02e6b9	キャニスター	data:CraftingMaterialItemDefinition._title
+xc561e7c5f62a13da	クリスタルボス	data:CrystalFragmentBoss._title
+x0b8ee4240abc57b9	人類は<color=#25E0DE>君</color>を頼りにしている。<br>モンスターのケツを蹴飛ばし、風船ガムを噛んでくれ！	data:CutsceneMenu._introFrames[].text
+x0f71b19af43dae7a	だが、風船ガムはもう切らしている。	data:CutsceneMenu._introFrames[].text
+x53430129234422a0	<color=#FFBBFC>シェルショック将軍</color>は、<color=#CEF352>デッドタイム・ディフェンダーズ</color>の<br>精鋭をポータルの先へ送り込み、侵略者どもに反撃する気だ！	data:CutsceneMenu._introFrames[].text
+x55b68cb1d400ed8f	今やモンスターたちが、そのポータルを使って地球に攻め込もうとしている！	data:CutsceneMenu._introFrames[].text
+x5877281f248fa583	このクリスタルが、時空を引き裂くポータルを生み出してしまったのだ。	data:CutsceneMenu._introFrames[].text
+x97065e6b77683cb9	とある極秘の軍事基地にて…場所は明かせない。	data:CutsceneMenu._introFrames[].text
+xa2657107cd63fbe0	モンスターたちは、<color=#CEF352>デッドタイム</color>と呼ばれる<color=#FF005D>絶滅級</color>の攻撃で<br>人類を滅ぼすつもりらしい。そんな知らせが世界を駆けめぐった。	data:CutsceneMenu._introFrames[].text
+xaafb9fc900958188	天才<color=#FFBBFC>ヴォルテックス教授</color>率いる科学者チームが、隕石の破片から採取した謎のクリスタルの実験を始めた。	data:CutsceneMenu._introFrames[].text
+xc175ff78f1cf2e75	ちょっとした手違いが起きた！	data:CutsceneMenu._introFrames[].text
+x4a205c2544520cd7	人類の英雄である君をたたえる歌や物語が、何世代にもわたって語り継がれるだろう！	data:CutsceneMenu._outroFrames[].text
+x6abbd98d188d9644	モンスターの大群を相手にした<color=#CEF352>デッドタイム・ディフェンダーズ</color>の死闘で、君も人類も棺桶に片足を突っ込んでいた。	data:CutsceneMenu._outroFrames[].text
+x716b842704fc303a	人類を存続させた君には、<color=#FFBBFC>シェルショック将軍</color>はもちろん、地球全体が感謝してもしきれない！	data:CutsceneMenu._outroFrames[].text
+x8f9d2169fc471e63	決して諦めなかった君は、地球を狙う侵略者どもを門前払いにした！	data:CutsceneMenu._outroFrames[].text
+xb16a6e33a6c8c5a3	英雄的な活躍と猛烈な戦いぶりで、君はポータルの支配権を取り戻した！	data:CutsceneMenu._outroFrames[].text
+xca16148f21804cac	だが、英雄の仕事に終わりはない！<br><br>警戒を怠らず、これからも地球と人々を守り続けるのだ！	data:CutsceneMenu._outroFrames[].text
+x4b513cd8fee72379	ヒーロー	data:DialogActor.displayName / code:DialogManagerConversa / code:Utils
+x5bebbc83a6d94b74	無線	data:DialogActor.displayName
+x10d653ced18440a2	より歯ごたえのあるゲーム体験を求めるディフェンダーにおすすめ。	data:GameDifficultyData._description
+x236d5586f5c7e0fb	戦場で腕試しをしたい、経験豊富な兵士向け。	data:GameDifficultyData._description
+x438c66210e4f5c26	初めての人や、のんびりストーリーを楽しみたいプレイヤー向け。	data:GameDifficultyData._description
+x205d2bc35dafb2f2	ノーマル	data:GameDifficultyData._displayTitle
+x73c858dc9313e89a	ディフェンダー	data:GameDifficultyData._displayTitle
+x73b378be836606dd	デッドタイム・ディフェンダーズの作戦拠点にして、愛しの我が家！	data:LevelData.description
+x02ffef9551a5423e	デッドタイム司令部	data:LevelData.titleWithThe
+x0fbf28f4050b378e	アンダーワールド	data:LevelData.titleWithThe
+x96039826b93c05f8	呪われし図書館	data:LevelData.titleWithThe
+xb112993de1f5ecbc	ロストランド	data:LevelData.titleWithThe
+xb9482aff500dc439	サベージスワンプ	data:LevelData.titleWithThe
+x0546218ffcb97982	1回のダッシュ中、敵に体当たりするたびにダメージが前の敵より大きくなる。	data:PerkDefinition._description
+x0674701f055f29f0	弾速が25%上昇する。武器の連射速度が10%上昇する。	data:PerkDefinition._description
+x156e78dabc547f09	敵を倒すと、20%の確率でその敵の体力の一部を吸い取って回復する。	data:PerkDefinition._description
+x1dd106fc34f98917	射撃しながら後退するときの移動速度が上がる。	data:PerkDefinition._description
+x1f5f70607397d5b5	移動速度が15%上昇する。	data:PerkDefinition._description
+x38cbb8cfceb4d7fa	敵を倒すと1秒間無敵になる。	data:PerkDefinition._description
+x580863f8b8682a72	敵を倒したときやコンテナを壊したときに落ちるサルベージが増える。	data:PerkDefinition._description
+x59bb42f5d42834e2	メディキットが見つかる確率が上がる。	data:PerkDefinition._description
+x62af866c086e81de	リロード中は無敵になる。	data:PerkDefinition._description
+x64ec735807386091	ドロップするコンテナの数が50%増加する。	data:PerkDefinition._description
+x65890dbaa5522d19	重火器を使用中の移動速度の低下を軽減する。すべての武器のノックバックを軽減する。	data:PerkDefinition._description
+x65d948ad30f99d50	ショットガンのダメージが20%上昇する。	data:PerkDefinition._description
+x676cccdd3f2472da	体力が少ないとき、移動速度が10%上昇する。	data:PerkDefinition._description
+x6aaa6a186f7a8f2a	ダメージを受けていない間、体力が回復していく。	data:PerkDefinition._description
+x6c5da5e6d5c0dab6	武器の装弾数が50%増加する。	data:PerkDefinition._description
+x6d3a612e830119a8	リロード後1.5秒間、連射速度が25%上昇する。	data:PerkDefinition._description
+x6ebf0797bff61599	特殊武器とエネルギー武器のダメージが20%上昇する。	data:PerkDefinition._description
+x6f1c074a258668b5	ピストルとSMGのダメージが20%上昇する。	data:PerkDefinition._description
+x77c11244e42aefa4	10%の確率で致命的なダメージを無効化し、最大体力の50%を回復する。	data:PerkDefinition._description
+x78975c7bb1ae2d6e	ダッシュしてもリロードが中断されなくなる。	data:PerkDefinition._description
+x7c69c97ee71cc153	体力が少ないとき、クリティカル率が20%上昇する。	data:PerkDefinition._description
+x7e161dbd8f5b6c3e	体力が少ないとき、受けるダメージが50%減少する。	data:PerkDefinition._description
+x83e04709fd042387	ダメージを受けると、15%の確率で同じ量のダメージを攻撃者にお返しする。	data:PerkDefinition._description
+x877f908f92fa5971	最大体力が35%上昇する。	data:PerkDefinition._description
+x8c266550e0cfa312	武器の持ち替えにかかる時間が短くなる。	data:PerkDefinition._description
+x8d2490304231e866	クリティカル率が10%上昇する。クリティカルダメージが15%上昇する。	data:PerkDefinition._description
+x8dc395856f96b696	敵を倒すと、25%の確率で周囲の敵を炎上させる。	data:PerkDefinition._description
+x93f82fda5f1a1e53	最大体力が20%減少する。ダメージが10%上昇する。	data:PerkDefinition._description
+x96515dd493dd2ba0	敵を倒すと、15%の確率でその敵と周囲の敵が爆発する。	data:PerkDefinition._description
+x9e3d20453645b8d9	体力が少ないとき、ダメージが100%上昇する。	data:PerkDefinition._description
+xabc9aeaddbe3f103	クリスタルが見つかる確率が上がる。	data:PerkDefinition._description
+xaed95b8f813b724d	アサルトライフルとスナイパーライフルのダメージが20%上昇する。	data:PerkDefinition._description
+xb69df57d050b7f40	リロードが50%速くなる。	data:PerkDefinition._description
+xbc3888ef884efbc0	メディキットの回復量が通常より15%増える。	data:PerkDefinition._description
+xd8a85f040e4f9278	戦利品が見つかる確率が10%上昇する。	data:PerkDefinition._description
+xdb0b4cf7a73c01fd	死亡しても体力満タンで復活する。1回の出撃につき1度だけ。	data:PerkDefinition._description
+xdb7c88679d9c930a	バックパックに入るアイテムの数が2倍になる。	data:PerkDefinition._description
+xe1d88571129a2507	体力50%の状態で開始するが、メディキットの回復量が40%増える。	data:PerkDefinition._description
+xea5302f83a3ed02b	ダッシュの最大距離が伸びる。	data:PerkDefinition._description
+xff0bba7e4ba856c0	獲得XPが15%増加する。	data:PerkDefinition._description
+x0715a335defe9a09	メディック	data:PerkDefinition._title
+x15035cb15489a61e	クイックドロー	data:PerkDefinition._title
+x1ca0de311e63a79a	防護	data:PerkDefinition._title
+x1e18232835550e9e	冷血	data:PerkDefinition._title
+x26e95caeaa9599fb	引き撃ち	data:PerkDefinition._title
+x2bc9fdb6f2cead09	衛生兵	data:PerkDefinition._title
+x2cac3a07e8ddaa4e	報復	data:PerkDefinition._title
+x2e7e1c03ddaf378f	器用さ	data:PerkDefinition._title
+x30c2d35d1d7a77e4	スペシャリスト	data:PerkDefinition._title
+x3a67951a7c35acff	逃げるが勝ち	data:PerkDefinition._title
+x3a67acc9072c4e5f	バーサーカー	data:PerkDefinition._title
+x3eb373067b1f72ad	早覚え	data:PerkDefinition._title
+x45eab474caef92d2	ベロシティ	data:PerkDefinition._title
+x4ee45bfd594ff238	俊足	data:PerkDefinition._title
+x569c94a72f58b113	献血	data:PerkDefinition._title
+x5786b130ffb3bcf2	グライド	data:PerkDefinition._title
+x60f15aab7bc1c569	安全第一	data:PerkDefinition._title
+x64617bbc0445cd31	突撃	data:PerkDefinition._title
+x7b85a0cd4dab5138	接近戦	data:PerkDefinition._title
+x85d1a66dfa2968d4	マルチタスク	data:PerkDefinition._title
+x864772e7b870aeb4	タクティカル	data:PerkDefinition._title
+x8723f76720521171	シールド	data:PerkDefinition._title
+xa3f9babf24a56666	拡張マガジン	data:PerkDefinition._title
+xa761c7adbdf36bb0	蘇生	data:PerkDefinition._title
+xa7d2544f94690f29	調達屋	data:PerkDefinition._title
+xa932906a72740354	悟り	data:PerkDefinition._title
+xac023a2903b68e3b	マークスマン	data:PerkDefinition._title
+xb071462c22c5a261	ガンスリンガー	data:PerkDefinition._title
+xb24dd421c4b6cc0d	自己再生	data:PerkDefinition._title
+xd41a09ea9e1ff027	因果応報	data:PerkDefinition._title
+xd9817ca188fde2a1	カンフル剤	data:PerkDefinition._title
+xddf18353fd4e1027	コマンドー	data:PerkDefinition._title
+xeb5d597a66dc57e8	バックパッカー	data:PerkDefinition._title
+xee0c7632918d7f9e	ドカーン	data:PerkDefinition._title
+xee8a87a3210eea9b	傭兵	data:PerkDefinition._title
+xefc56c4c875645b2	早業	data:PerkDefinition._title
+xf01985aa0712308b	幸運	data:PerkDefinition._title
+x0b2ae28be8c603e1	エイペックス	data:WeaponManager._weaponRarity[].text / keyword:{APEX}
+xadd0072c70acf9bd	レア	data:WeaponManager._weaponRarity[].text / keyword:{RARE}
+xe0265f6d0410df28	エピック	data:WeaponManager._weaponRarity[].text / keyword:{EPIC}
+x095d6807b5e93475	XP	data:XpManager._xpGroups[]._graphName / code:BountyRewardsAlertView / code:ExperienceSystem / code:LevelUpHUD
+xa3a9c8cc0ed5e2b0	グリットレベル	data:XpManager._xpGroups[]._graphName / code:Main / code:PlayerLevelXPElement / code:ReachLevel
+xe8ec15b742562c9c	敵の強さ	data:XpManager._xpGroups[]._graphName

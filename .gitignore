@@ -1,0 +1,45 @@
+# ビルド成果物
+bin/
+obj/
+dist/
+artifacts/
+
+# 取得した第三者の配布物（tools/fetch-deps.ps1 が公式の配布元から取得し、SHA-256 を検証する）
+third_party/
+
+# 手元のゲームから抽出した英語原文などの作業ファイル（ゲームの文章を含むため、絶対にコミットしない）
+work/
+
+# 開発者ごとのローカル設定（ゲームのインストール先など）
+local.props
+*.user
+.vs/
+__pycache__/
+*.pyc
+.venv/
+
+# テストの結果とビルドの記録（利用者名・PC 名・フルパスが入るため、コミットしない）
+TestResults/
+*.trx
+*.binlog
+
+# ゲーム本体のファイルは絶対にコミットしない
+# （名前を 1 つずつ挙げると漏れるため、種類でまとめて除外する。このリポジトリが管理するのはソースと文書と翻訳データだけで、
+#   DLL・実行ファイル・フォント・zip はビルドや tools/fetch-deps.ps1 で作る・取得するもの）
+Assembly-CSharp*.dll
+UnityEngine*.dll
+Unity.*.dll
+*.assets
+*.resS
+*.resource
+*.unity3d
+*.bundle
+globalgamemanagers*
+DeadtimeDefenders_Data/
+BepInEx/
+*.dll
+*.exe
+*.pdb
+*.zip
+*.otf
+*.ttf

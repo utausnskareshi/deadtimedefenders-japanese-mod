@@ -1,0 +1,249 @@
+# Deadtime Defenders 日本語化 翻訳データ（UTF-8・タブ区切り）
+# 列: 翻訳 ID（英語の原文から計算したハッシュ値）<TAB>日本語訳<TAB>メモ（ゲーム内の出どころ）
+# 英語の原文は含めていません。原文との対応は tools/extract_en.py で手元のゲームから作れます。
+# 訳の中の \n は改行、{…} と <…> はゲームが使う目印・書式なので変えないでください。
+# この翻訳データは MIT ライセンスの対象外です（ゲームの文章をもとにした二次的著作物のため。README の「ライセンス」を参照）。
+id	ja	note
+x1e855119b582c7d9	MAX	ui:Text / code:PlayerLevelXPElement
+x366bc181fa2257c9	照準感度	ui:Text
+x00a36d126dc54dd0	装備中	ui:TextMeshProUGUI / code:PerkDetailsBox
+x013daf22f920072b	全般	ui:TextMeshProUGUI
+x051014eac980bfb7	サブ目標	ui:TextMeshProUGUI
+x06bceddd09fdd8bf	画面の揺れ	ui:TextMeshProUGUI
+x07d3ab4cd48cfdb2	在庫更新	ui:TextMeshProUGUI
+x0809f286a038bc87	ステータスを再抽選	ui:TextMeshProUGUI
+x088ac2bbd0b58555	エネルギー	ui:TextMeshProUGUI / code:WeaponItemDefinition
+x091d3d07b5b3076f	OK	ui:TextMeshProUGUI / code:BountyMenu / code:MenuHelper / code:PerksMenu
+x09746b540a3af41d	ウェポンスキンプレビュー	ui:TextMeshProUGUI
+x0a01aa8c927033e8	設定	ui:TextMeshProUGUI
+x0c17377fec321c6c	再抽選済み：5回	ui:TextMeshProUGUI
+x0c2ba037307a13cb	再調整ステーションへようこそ！\n\nここでは武器、コスチューム、武器MODを再抽選して、（うまくいけば）以前よりも優れたものに生まれ変わらせることができます！\n\nなお、<color=#ff0000>エイペックス</color>のアイテムは再調整ステーションでは作り直せません。ゲーム最強の装備がそんなに簡単に手に入ると思いましたか？\n\nそれでは幸運を祈ります。楽しんでください！	ui:TextMeshProUGUI
+x0d1ec7dc4442ee3d	再調整	ui:TextMeshProUGUI / dialogue:Chapter 3 - 4
+x0e11278de890d005	スキルポイント	ui:TextMeshProUGUI / keyword:{SKILL_POINTS}
+x0e9e2cbcbe4e8225	武器を装備	ui:TextMeshProUGUI / code:BackpackMenu / code:LoadoutMenu
+x11017d67780f2b55	実績解除	ui:TextMeshProUGUI
+x15ec28327e17fbea	今はアイテムを持っていません！	ui:TextMeshProUGUI
+x15fd6319b0b6ec2b	購入	ui:TextMeshProUGUI
+x17617efb5d34139c	暗殺	ui:TextMeshProUGUI
+x18323c10ae0223a2	<sprite=3>で装備	ui:TextMeshProUGUI
+x19d42fd4cbaa4050	再調整ステーション	ui:TextMeshProUGUI / keyword:{RECALIBRATION STATION}
+x1b62e28bcf7f036a	決定！	ui:TextMeshProUGUI
+x1bf48d378c377c92	コントローラーの振動	ui:TextMeshProUGUI
+x1dd7bea3a9412879	サウンド	ui:TextMeshProUGUI / ui:Text
+x1e0f86544dcb735a	デザイン：ヴァルコア・アトミクス	ui:TextMeshProUGUI
+x1f2ce18f0958d112	リソース	ui:TextMeshProUGUI
+x2007079c7cd76b78	コスト	ui:TextMeshProUGUI
+x21c9082deaf28d51	進行中のバウンティ	ui:TextMeshProUGUI / code:BountyMenu
+x220c0dd850c76b19	ツールを終了	ui:TextMeshProUGUI
+x22d87bc4f372d212	我々が素材と情報を研究できるよう、同盟のためにこれらのステップを完了してくれ。	ui:TextMeshProUGUI
+x232d6715500d8900	<sprite=0> 続ける	ui:TextMeshProUGUI
+x247bc6e3a472b617	プレイ時間：	ui:TextMeshProUGUI
+x24a13cbe2ba8bc43	<color=#AA16FF>ヴォイド出撃</color>中にクリスタルを破壊して、<color=#ffef4f>レジェンダリー</color>装備を手に入れろ！	ui:TextMeshProUGUI
+x273f596f32618a03	ロードアウト	ui:TextMeshProUGUI / keyword:{LOADOUT}
+x279af089bf38dd13	プレイヤーステータス	ui:TextMeshProUGUI
+x27c3762ac2d87f44	装備中のアイテム	ui:TextMeshProUGUI
+x284e6eda7d09e413	ゲームモード	ui:TextMeshProUGUI / keyword:{GAME_MODES}
+x288846812349407c	システム	ui:TextMeshProUGUI
+x29479aa39b00b268	タレントを再抽選しますか？	ui:TextMeshProUGUI
+x2bac9fd695af65ea	発射した弾が波打つように飛ぶ。	ui:TextMeshProUGUI
+x2e8ed978fdba2633	中ボスが<color=#ffffff>2020年3月1日</color>に登場！スナップジョー、ログ、ブルズアイなどと戦って新たな戦利品を手に入れよう。ギミック満載のボス戦も近日公開予定。	ui:TextMeshProUGUI
+x2f4548aa9b5a6cdb	武器オーグメント	ui:TextMeshProUGUI
+x2fc09b19bf3ec20a	OFF	ui:TextMeshProUGUI
+x2fcafeed5dfad405	ポーションによるパワーアップの効果時間が1秒延びる。	ui:TextMeshProUGUI
+x3206621315ca57b6	終了	ui:TextMeshProUGUI / code:PauseMenu
+x325ec4a41d03bb68	グラフィック	ui:TextMeshProUGUI
+x326e4b1f3df4b9d3	ブリューマスター	ui:TextMeshProUGUI
+x327360c39d8d1e36	画像を読み込む…	ui:TextMeshProUGUI
+x32b660e73b9b6f42	光沢：	ui:TextMeshProUGUI
+x334586fa92b25044	タイム	ui:TextMeshProUGUI
+x33ce2ae8298987fc	ステータスを再抽選？	ui:TextMeshProUGUI
+x36d51519c2ce2811	NEW	ui:TextMeshProUGUI
+x372d1c7f8bf12501	新兵	ui:TextMeshProUGUI / data:GameDifficultyData._displayTitle
+x37930e6085314e06	<color=#CEA6EF>ヒント：</color>このスプレーを武器に適用するには、軍事基地の武器ステーションへ行ってください。	ui:TextMeshProUGUI
+x3970185fadf7be00	リセット	ui:TextMeshProUGUI
+x3adc87b1ca3fa9bb	スプレー	ui:TextMeshProUGUI
+x3b29aade41ce1e01	ストーリーを\n進めると解放	ui:TextMeshProUGUI
+x3bcd0df21a35480c	2020年2月18日	ui:TextMeshProUGUI
+x3d038925e80a85d7	アップグレード	ui:TextMeshProUGUI
+x3ea35ec3c5060f7f	レベル15でパーク解放	ui:TextMeshProUGUI
+x41536aa9f0aa5346	武器MOD	ui:TextMeshProUGUI / code:BackpackMenu / code:VaultMenu / keyword:{WEAPON_MODS}
+x420ae024381a4545	売却	ui:TextMeshProUGUI
+x424edcc1bf6f4a29	スキンデザイナー	ui:TextMeshProUGUI
+x466ddd6587a45c1a	アサルトライフル	ui:TextMeshProUGUI / code:WeaponItemDefinition
+x4700cae3c772a1ae	割り当てを設定	ui:TextMeshProUGUI
+x478754c36cfabe06	進行状況	ui:TextMeshProUGUI
+x48ab044c3e5ad13f	<color=#FFFFFF>注意：</color>このスプレーを適用すると、缶は消費されます！	ui:TextMeshProUGUI
+x491e079e79b740d3	<sprite=0> アクション	ui:TextMeshProUGUI
+x49523a4452032ed1	パーク「バーサーカー」発動！	ui:TextMeshProUGUI
+x4a99d4038975b6f7	次のスキルポイントまで：	ui:TextMeshProUGUI
+x4c8bec695cc84b18	カスタマイズ	ui:TextMeshProUGUI
+x4f4de54f43132f3d	FPS表示の切り替え	ui:TextMeshProUGUI
+x4ff546bee76b579b	ストーリーアクションを完了する	ui:TextMeshProUGUI
+x53319417f876a43f	敵の近接攻撃でダメージを受けると、15%の確率で炎が噴き出し、周囲の敵を焼く。	ui:TextMeshProUGUI
+x551724eabbefccea	幽霊屋敷	ui:TextMeshProUGUI
+x578911c5a8afac19	NPC	ui:TextMeshProUGUI
+x59a76d9ec55231ad	開発者	ui:TextMeshProUGUI
+x59ef00eeee72f560	このアイテムを分解すると、以下のクラフト素材が手に入ります：	ui:TextMeshProUGUI
+x5bb434f0a34daea4	流血表現	ui:TextMeshProUGUI
+x5fda0b9477e3af69	次のコストでレア度をアップグレードしますか？	ui:TextMeshProUGUI
+x61e45c19db200713	アップ！	ui:TextMeshProUGUI
+x61f3c756c07f8c9c	ゾーン	ui:TextMeshProUGUI / keyword:{ZONES}
+x62a7c94705fb956a	続きを読む	ui:TextMeshProUGUI
+x630af70ff7561324	最終セーブ：	ui:TextMeshProUGUI
+x657529b5285baf37	戦利品	ui:TextMeshProUGUI / keyword:{LOOT}
+x6713fe442978349d	最新ニュース	ui:TextMeshProUGUI
+x677779d99aecc311	ニューゲーム	ui:TextMeshProUGUI
+x6a56f047f094b390	回収！	ui:TextMeshProUGUI
+x6b1a1dc978929d20	現在のタレント	ui:TextMeshProUGUI
+x6c7869f58e82a5d7	スキン名…	ui:TextMeshProUGUI
+x6de4ff42600cd637	ガジェットを選択	ui:TextMeshProUGUI
+x6debdeb5c7290e2b	ポーズ中	ui:TextMeshProUGUI
+x6f8c009f3ac0053f	売却予定の合計	ui:TextMeshProUGUI
+x6fc1d3628fe1d926	墓地	ui:TextMeshProUGUI
+x712336111c7dd43e	スプレーを適用	ui:TextMeshProUGUI / code:WeaponSprayStationMenu
+x7197bb23962453d7	出撃\n完了	ui:TextMeshProUGUI / code:RunCompleteMenu
+x735438c47583a01a	体験版へようこそ	ui:TextMeshProUGUI
+x74e2cda125dde601	上へ移動	ui:TextMeshProUGUI / data:InputManager._userData.actions[]._descriptiveName / code:DialogManagerConversa
+x75f51bb24b361169	<sprite=1> 戻る	ui:TextMeshProUGUI
+x7705b1cbeeb03489	パークを装備	ui:TextMeshProUGUI / code:PerksMenu / code:LoadoutMenu
+x77e6ff40bf47a059	コモン武器にはMODを装着できません	ui:TextMeshProUGUI
+x77eba69676eab5ad	<sprite=10>で移動しよう。\n\nあの武器を拾いに行こう。	ui:TextMeshProUGUI
+x78ca0ae1f020b8f9	次のコストでこのアイテムのステータスを再抽選しますか？	ui:TextMeshProUGUI
+x7900dac1f3e770bf	持ち物がいっぱい！	ui:TextMeshProUGUI
+x795ca6851db71580	未装備	ui:TextMeshProUGUI
+x796c93ef022af2cd	詳細：	ui:TextMeshProUGUI
+x7ae271f106ea2a2e	バウンティ	ui:TextMeshProUGUI / keyword:{BOUNTIES}
+x7bc35855c4d39ba3	報酬：	ui:TextMeshProUGUI
+x7c76ca2c44b98e9f	手の表示切り替え	ui:TextMeshProUGUI
+x7eb6bcf72f87654a	オーバーレベル！	ui:TextMeshProUGUI
+x7edc389b8e0aefd2	ヴォイド出撃	ui:TextMeshProUGUI / keyword:{VOID_RUN}
+x800f44685c0707fe	難易度：	ui:TextMeshProUGUI
+x80189b234ee26982	ピストルとSMGのダメージが25%増加。ピストルとSMGのダメージが25%増加。ピストルとSMGのダメージが25%増加。	ui:TextMeshProUGUI
+x80545d949286bd4c	レスキュー	ui:TextMeshProUGUI
+x806568719a0103c9	ゲームをロード	ui:TextMeshProUGUI
+x80810f1f697a8346	<sprite=1> 閉じる	ui:TextMeshProUGUI
+x821d08392c4bfb30	3時間25分	ui:TextMeshProUGUI
+x83b10dc22da6b6f6	商人のサルベージ	ui:TextMeshProUGUI
+x845447074251d99a	タレントを再抽選	ui:TextMeshProUGUI
+x84986a7320c82535	テクスチャサイズ	ui:TextMeshProUGUI
+x85354bd3415ef2d9	警告	ui:TextMeshProUGUI
+x853c652f6c2d9711	バウンティ報酬！	ui:TextMeshProUGUI
+x85d47e05689ef004	ブリッツ	ui:TextMeshProUGUI
+x868f0f0169cfd247	パークを選択	ui:TextMeshProUGUI / code:LoadoutMenu
+x88fa9ba9a919bd11	沼地で敵を25体倒せ！	ui:TextMeshProUGUI
+x8a3fd0b6b40f31df	レア度をアップグレード？	ui:TextMeshProUGUI
+x8b7a952c93914ccd	追跡中	ui:TextMeshProUGUI
+x8bec47d74f32a0fb	戦闘パーク	ui:TextMeshProUGUI / code:PerkDetailsBox
+x8c0a48ab020558a8	業火	ui:TextMeshProUGUI / data:PerkDefinition._title
+x8e0e63b3873d0b41	戦場で手応えのある戦いを求める熟練兵向け。	ui:TextMeshProUGUI
+x8e0eb518e9d9702a	注意：<nobr>再抽選</nobr>の結果、ステータスが変わったり下がったりする可能性があります。	ui:TextMeshProUGUI
+x8efccd5e67a66efa	このスロットは空です。	ui:TextMeshProUGUI
+x8f07caac9362189c	2020年1月1日 23:28	ui:TextMeshProUGUI
+x8f0b02d6589c139f	スプレーのサイズ	ui:TextMeshProUGUI
+x8f90e3397d6b853b	出撃準備	ui:TextMeshProUGUI
+x903a1826e0fee9ce	空き	ui:TextMeshProUGUI / code:ItemDetailsBox
+x906994fb01f838ac	リロード	ui:TextMeshProUGUI / keyword:{RELOADING}
+x90cef36198c8d305	<voffset=-0.1em><size=1.5em>クラフト</size></voffset> <sprite=2>	ui:TextMeshProUGUI
+x924c771ea879f994	コモン	ui:TextMeshProUGUI / data:WeaponManager._weaponRarity[].text / keyword:{COMMON}
+x932b05955cbaa57c	残りの敵	ui:TextMeshProUGUI
+x940e0adecc5c2503	コントローラーが切断されました！	ui:TextMeshProUGUI
+x95be7aa6ab204c04	中ボス<color=#00ffff>スナップジョー</color>を倒す。	ui:TextMeshProUGUI
+x95e3f52ea9758e6b	敵	ui:TextMeshProUGUI
+x966a65ebcadc8847	プレイを続けるには、コントローラーを再接続してください。	ui:TextMeshProUGUI
+x969ad7362ae679c6	重火器を持つと移動速度が<color=#ff3996>低下</color>する！	ui:TextMeshProUGUI
+x98ecbbabff144e2f	保管庫	ui:TextMeshProUGUI / keyword:{VAULT}
+x9a0bc308546c8c6c	ステータス	ui:TextMeshProUGUI / keyword:{STATS}
+x9b5f2e274f3786f7	武器を選択	ui:TextMeshProUGUI / code:BackpackItemWeaponMod / code:LoadoutMenu
+x9c38db4b7308073a	メインメニューへ	ui:TextMeshProUGUI
+x9fcca67d684594e7	ゲーム	ui:TextMeshProUGUI
+xa0060b148d927042	次へ<SPRITE=0>	ui:TextMeshProUGUI
+xa08627f50651326b	バックパック	ui:TextMeshProUGUI / keyword:{BACKPACK}
+xa134ab0fb89dc11a	レア度をアップグレード	ui:TextMeshProUGUI
+xa1fadf11e926f1bd	金属	ui:TextMeshProUGUI / data:CraftingMaterialItemDefinition._title
+xa2a455e3dfb2079d	近接地雷を設置すると、敵が近づいたときに爆発する！	ui:TextMeshProUGUI
+xa2ed3d5fcb90d6bf	エクスポート…	ui:TextMeshProUGUI
+xa304b7520c71ac46	コスチューム	ui:TextMeshProUGUI / code:BackpackMenu / code:VaultMenu
+xa304e5520c71fa70	コスチューム！	ui:TextMeshProUGUI
+xa62a546436330e42	完了	ui:TextMeshProUGUI
+xa6f1cc477c010d7a	マウスの方向を向く	ui:TextMeshProUGUI
+xa77744a5010eb444	スプレーの回転	ui:TextMeshProUGUI
+xa792e4c104b48d10	アイテムを選択	ui:TextMeshProUGUI / code:ItemSelectionListMenu / code:RecalibrationStationMenu / code:LoadoutMenu
+xa840539345377fb0	保管庫スロットを10個追加購入	ui:TextMeshProUGUI
+xa8784b4748323963	ボス戦アップデート	ui:TextMeshProUGUI
+xa965f6d968ab3773	ロード中…	ui:TextMeshProUGUI
+xaad21c4ce13f0d5c	ウェーブクリア！	ui:TextMeshProUGUI
+xabc71daa9d2335c1	プレリリースビルド1	ui:TextMeshProUGUI
+xacc9203501e14a01	<sprite=1> スキップ	ui:TextMeshProUGUI
+xaf87fb3dd69e87d6	クラフトアイテム	ui:TextMeshProUGUI
+xb0ad371c12c82e03	キーボードとマウスを使用	ui:TextMeshProUGUI
+xb206bfbc27bb354c	アサルト	ui:TextMeshProUGUI
+xb21d1de7d0573664	図鑑	ui:TextMeshProUGUI / keyword:{CODEX}
+xb270dc30e3d615ef	解像度	ui:TextMeshProUGUI
+xb4f2d3bcd05779b5	その他	ui:TextMeshProUGUI
+xb7878f6949e0df4c	アップグレード	ui:TextMeshProUGUI
+xb8153b65c809753e	入手場所：	ui:TextMeshProUGUI
+xb81b70241c013e90	分解してクラフト素材にしますか？	ui:TextMeshProUGUI
+xb982f5fafcad2a8b	<sprite=0>でポータルを使用	ui:TextMeshProUGUI
+xbadad03728c5bfcf	体力	ui:TextMeshProUGUI / code:CostumeItemDetailsBox / code:PlayerStatsMenu
+xbbc89d41c2be2c06	購入しますか？	ui:TextMeshProUGUI
+xbbcfe4c245214bfe	買い戻し	ui:TextMeshProUGUI
+xbcbdcb561636f6a3	はい！	ui:TextMeshProUGUI
+xc164ac8fe68a27bd	最大体力	ui:TextMeshProUGUI / code:PlayerStatsMenu
+xc2b82f4017d284eb	MOD未装備	ui:TextMeshProUGUI
+xc2e56bb89aecb422	効果音	ui:TextMeshProUGUI
+xc3fa03b9bb2cfa2c	使えるアイテムがありません！	ui:TextMeshProUGUI
+xc5bd76e2005e1d17	操作設定	ui:TextMeshProUGUI
+xc8070fa5f83dc2ec	セーブデータを選択	ui:TextMeshProUGUI
+xc8407870f4bc3277	ナノショット	ui:TextMeshProUGUI
+xc97d8b6cf37e867b	公式Discordに参加しよう	ui:TextMeshProUGUI
+xcaa260d32b356b57	本当に終了しますか？	ui:TextMeshProUGUI
+xcb4b33dd27ba0baa	レジェンダリー	ui:TextMeshProUGUI / data:WeaponManager._weaponRarity[].text / keyword:{LEGENDARY}
+xcc4455bcbdc465c0	設計図	ui:TextMeshProUGUI / keyword:{BLUEPRINT}
+xcca7e40eacc55257	グレネード（1）	ui:TextMeshProUGUI
+xcd0b97ec13f1e70c	アップグレード獲得！	ui:TextMeshProUGUI
+xcd1034c4d7b4d02e	<sprite=0> 戻る	ui:TextMeshProUGUI
+xcd6305a4c322ae09	最大体力アップ	ui:TextMeshProUGUI
+xceec7ab08d137021	クラフトステーションで使う素材。	ui:TextMeshProUGUI
+xd1975ca43e98aac2	Lv.5	ui:TextMeshProUGUI
+xd2b9c58e0ccd9657	ウェーブ進行状況	ui:TextMeshProUGUI
+xd31b03908d237ece	ネットワークエラーのため、最新ニュースを取得できませんでした。	ui:TextMeshProUGUI / code:MainMenuNewsFeed
+xd3511adf7e33e7aa	ガジェット	ui:TextMeshProUGUI / keyword:{GADGETS}
+xd636d4c65bd4ffe1	ディフェンス	ui:TextMeshProUGUI / keyword:{DEFEND}
+xd67bced9b7536eca	次の価格でアイテムを購入しますか？	ui:TextMeshProUGUI / code:MenuHelper / code:VendorMenu
+xd7c11da5aadfebfe	撃破数	ui:TextMeshProUGUI
+xd88c2730c3d8acdc	出撃を中止	ui:TextMeshProUGUI / code:PauseMenu
+xd8e4d02cc785b0c8	<size=1.5em><voffset=-5>続ける</voffset></size> <sprite=2>	ui:TextMeshProUGUI
+xd905f19e75f41d15	体力+30	ui:TextMeshProUGUI
+xda4073b2a60f1d14	音楽	ui:TextMeshProUGUI
+xda6eca708544c641	出撃をやり直す	ui:TextMeshProUGUI
+xdbdc5b808e42d6d8	フルスクリーン	ui:TextMeshProUGUI
+xdde92ce94c7ec883	スナップジョーを倒せ！	ui:TextMeshProUGUI
+xde563ad7c1ed20af	人類は、君が風船ガムを噛みながらモンスターどもをぶちのめしてくれると期待している――そして、どうやらガムはもう切らしているようだ。	ui:TextMeshProUGUI
+xde842ccfdf13334e	本部に戻る	ui:TextMeshProUGUI
+xde9ce41ed33cc2a1	戦闘	ui:TextMeshProUGUI / code:PlayerStatsMenu
+xdee582c4fd88de8c	スキルポイント+2	ui:TextMeshProUGUI
+xe32ad7e71a5b7f47	ベヒーモス	ui:TextMeshProUGUI / data:PerkDefinition._title
+xe35450bf9c255705	ウェーブ	ui:TextMeshProUGUI / keyword:{WAVES}
+xe69fe84410a8237d	<size=70%>ウェーブ</size><color=#39FFE9><size=65>1</size></color> / 5	ui:TextMeshProUGUI
+xe7374f37439c4cf6	難易度を選択	ui:TextMeshProUGUI
+xe7e4f41398bdab5b	研究のため、幽霊屋敷でウィスプの頭蓋骨を集める。	ui:TextMeshProUGUI
+xe7f71be84f4b87ca	あばよ	ui:TextMeshProUGUI
+xe7f8969a3c9cfc1e	タイム	ui:TextMeshProUGUI
+xe9a00ee7dbb199ea	サルベージ	ui:TextMeshProUGUI / data:CraftingMaterialItemDefinition._title / keyword:{SALVAGE}
+xeacd6621066ef475	<size=1.25em>出撃！</size>	ui:TextMeshProUGUI
+xeca5a12624fb2849	変更後	ui:TextMeshProUGUI
+xed2b8b044a7afa3e	変更前	ui:TextMeshProUGUI
+xedde692950b1f024	ベストタイム	ui:TextMeshProUGUI
+xee51fcfa6bbd554c	タスク	ui:TextMeshProUGUI / code:BountyTaskElement
+xef157700edb556e4	続ける	ui:TextMeshProUGUI / data:ControlImageReplace._text
+xef1c6aeeca2603fa	リトライ	ui:TextMeshProUGUI
+xf4e4d3a7d92d966c	現地調査	ui:TextMeshProUGUI
+xf5d51bdf7e9834aa	パーク	ui:TextMeshProUGUI / keyword:{PERKS}
+xf63b04ee7d09f098	機動	ui:TextMeshProUGUI / code:PlayerStatsMenu
+xf6a52c6c0455b116	武器	ui:TextMeshProUGUI / code:BackpackMenu / code:VaultMenu / keyword:{WEAPONS}
+xf6a57a6c045635a0	武器！	ui:TextMeshProUGUI
+xfbf73e05173928e6	発進	ui:TextMeshProUGUI
+xfe091a46f883884b	コスチュームオーグメント	ui:TextMeshProUGUI
+xfe44d09da41a78c1	<color=#00ff84>コモン</COLOR>武器には\nMODを装着できません！	ui:TextMeshProUGUI
+xff18d6176f7e41ab	レベル15で武器解放	ui:TextMeshProUGUI
+xffcaa4dc1021fa8f	沼地	ui:TextMeshProUGUI

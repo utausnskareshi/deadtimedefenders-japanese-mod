@@ -1,0 +1,536 @@
+# Deadtime Defenders 日本語化 翻訳データ（UTF-8・タブ区切り）
+# 列: 翻訳 ID（英語の原文から計算したハッシュ値）<TAB>日本語訳<TAB>メモ（ゲーム内の出どころ）
+# 英語の原文は含めていません。原文との対応は tools/extract_en.py で手元のゲームから作れます。
+# 訳の中の \n は改行、{…} と <…> はゲームが使う目印・書式なので変えないでください。
+# この翻訳データは MIT ライセンスの対象外です（ゲームの文章をもとにした二次的著作物のため。README の「ライセンス」を参照）。
+id	ja	note
+x0c3dfcf64d27716e	健闘を祈るぞ、兵士！	dialogue:Chapter 0 - FTUE_Blitz
+x46e3234db8729a2c	{BLITZ_MODE}へようこそ！	dialogue:Chapter 0 - FTUE_Blitz
+x538bdbf3f10624b2	{KILL_BAR}は時間とともに減っていく。敵を1体倒すごとに回復するぞ。	dialogue:Chapter 0 - FTUE_Blitz
+x74381c1b5c01c676	とにかく素早く敵を倒せ。倒せば倒すほど難易度は上がっていくぞ。	dialogue:Chapter 0 - FTUE_Blitz
+xb1eddeddd02db1ab	体力といえば――{BLITZ_MODE}では{MEDKITS}が一切出ないから気をつけろ！	dialogue:Chapter 0 - FTUE_Blitz
+xe9377da3a501dea7	補給コンテナは投下し続けてやる。長く生き延びるほど、いい報酬を得るチャンスが増えるぞ。	dialogue:Chapter 0 - FTUE_Blitz
+xfb279e96558b0229	{KILL_BAR}が空になるか、体力が尽きたら{RUN}は終了だ。	dialogue:Chapter 0 - FTUE_Blitz
+x0aa3f4ad82608cf3	着任しました、将軍！{DEADTIME_DEFENDER}として侵略者どものケツを蹴り上げるのが待ちきれません！	dialogue:Chapter 0 - FTUE_Bootcamp_01_Welcome
+x119f3c55b09f9f67	やる気は買うが、まずは基本をひと通り叩き込むぞ。	dialogue:Chapter 0 - FTUE_Bootcamp_01_Welcome
+x31d492d7f7e95a80	ブートキャンプへようこそ、{HERO}！	dialogue:Chapter 0 - FTUE_Bootcamp_01_Welcome
+x6eb2abd72003bb64	ブートキャンプ	dialogue:Chapter 0 - FTUE_Bootcamp_01_Welcome
+xdacc0e1d6dc9cb76	階級章を勝ち取れ	dialogue:Chapter 0 - FTUE_Bootcamp_01_Welcome
+xc114e4fbef27dca9	{MoveAnalog}で移動できる。さあ、あの銃を拾ってこい！	dialogue:Chapter 0 - FTUE_Bootcamp_02_Movement
+xa754089c3f93eefa	{Attack}で武器を撃て。あのスチールコンテナを破壊しろ！	dialogue:Chapter 0 - FTUE_Bootcamp_03_Shooting
+xc780b1946a976001	よくやった！次は{SHOOTING}の訓練だ。	dialogue:Chapter 0 - FTUE_Bootcamp_03_Shooting
+x7fcda31a4b7214f8	さあ、その{RARE}の銃を拾ってこい。訓練に戻るぞ。	dialogue:Chapter 0 - FTUE_Bootcamp_04_LootRarity
+xb9562bd6a4cb4245	{LOOT}のレア度は5段階。{COMMON}、{RARE}、{EPIC}、{LEGENDARY}、そして{APEX}だ！	dialogue:Chapter 0 - FTUE_Bootcamp_04_LootRarity
+xc86e6b8232e069bd	素晴らしい！見ろ、初の{RARE}武器だぞ。	dialogue:Chapter 0 - FTUE_Bootcamp_04_LootRarity
+xcb6c36877bead451	{CycleWeapons}で{CYCLE_WEAPONS}。さっそく新しい銃に持ち替えてみろ。	dialogue:Chapter 0 - FTUE_Bootcamp_05_WeaponChange
+xd710b40fd0ec6686	次は武器の切り替えだ…	dialogue:Chapter 0 - FTUE_Bootcamp_05_WeaponChange
+x400bd4c9d134289c	いいぞ、エンジンがかかってきたな！その敵を蜂の巣にしてやれ！	dialogue:Chapter 0 - FTUE_Bootcamp_06_EnemyCombat
+x4cb80b6378906a1f	{MEDKITS}を拾えば体力が回復する。あそこのを取ってこい。	dialogue:Chapter 0 - FTUE_Bootcamp_07_Health
+xb659a621798b692d	激しい戦闘の最中には、ダメージを受けることもある…	dialogue:Chapter 0 - FTUE_Bootcamp_07_Health
+x58b14e463a327300	{Reload}を押せば、手動で{RELOAD}することもできる。やってみろ。	dialogue:Chapter 0 - FTUE_Bootcamp_08_Reload
+xecae05609552ddcd	弾が切れると、銃は自動的に{RELOAD}される。	dialogue:Chapter 0 - FTUE_Bootcamp_08_Reload
+x252de0958a01ca25	ただし注意しろ。{RELOADING}に{DASHING}すると、{RELOAD}がキャンセルされるぞ。	dialogue:Chapter 0 - FTUE_Bootcamp_09_Dashing
+x672198008496f9d6	いいぞ、ロックンロールだ！敵の攻撃をかわすには、素早く動かなきゃならん時もある。	dialogue:Chapter 0 - FTUE_Bootcamp_09_Dashing
+x94c026839a74b8a3	見事な身のこなしだ、兵士！	dialogue:Chapter 0 - FTUE_Bootcamp_09_Dashing
+xbd46401787520027	{Dash}を押すと、短い距離を{DASH}できる。	dialogue:Chapter 0 - FTUE_Bootcamp_09_Dashing
+xecbf5340b9bcf4a6	<shake>抜き打ち戦闘訓練だ！</shake>敵は複数いるぞ！すべて排除しろ！	dialogue:Chapter 0 - FTUE_Bootcamp_10_MultipleHostiles
+x3f4674e72bbb39e9	おっと、見ろ。また{LOOT}だ！行って拾ってこい。	dialogue:Chapter 0 - FTUE_Bootcamp_11_CostumeLoot
+xa238f8be94883c77	上出来だ、兵士！飲み込みが早いな。	dialogue:Chapter 0 - FTUE_Bootcamp_11_CostumeLoot
+x0e6405511b46b5fc	{PlayerMenu}を押して{BACKPACK}を開け。ヘルメットを装備するぞ。	dialogue:Chapter 0 - FTUE_Bootcamp_12_OpenBackpack
+xa5e0e5c5f40526e4	拾った{LOOT}は、すべて{BACKPACK}に入る。	dialogue:Chapter 0 - FTUE_Bootcamp_12_OpenBackpack
+x064c6c7e28604a08	さあ、新しいヘルメットを装備しよう。	dialogue:Chapter 0 - FTUE_Bootcamp_13_EquipCostume
+x8d30428ef655905b	これが{BACKPACK}だ。{MISSIONS}中に拾ったアイテムは、すべてここにしまわれる。	dialogue:Chapter 0 - FTUE_Bootcamp_13_EquipCostume
+x2ff87447d196223b	我々の主任科学者が行方不明だ。彼を見つけて連れ帰れ。道中の脅威はすべて排除しろ。	dialogue:Chapter 0 - FTUE_Bootcamp_14_Complete
+xcd0cd30632bc53a7	手取り足取りはここまでだ。お前の初任務は今から始まる！	dialogue:Chapter 0 - FTUE_Bootcamp_14_Complete
+xd0afe281495e27d4	見事だ！ブートキャンプ修了おめでとう。{DEADTIME_DEFENDERS}へようこそ、{HERO}！	dialogue:Chapter 0 - FTUE_Bootcamp_14_Complete
+xb0b84630256694ea	アイテムの{CRAFT}なら任せてくれ！まずはそのアイテムの{BLUEPRINT}を見つけて、必要な{MATERIALS}を集めてきてくれよな。	dialogue:Chapter 0 - FTUE_Crafting
+xdaff378ddadb8c1d	イカした新しい{GADGETS}を作ってやれるのが楽しみだ！	dialogue:Chapter 0 - FTUE_Crafting
+x005552aa71738236	この{CRYSTALS}を使えば、君が探索できる新たな{ZONES}を解放できるはずだ！	dialogue:Chapter 0 - FTUE_Crystals
+xa8298fadb1cb0a33	新たな{ZONE}を解放できるだけの{CRYSTALS}が集まったら、{HQ}の{PORTAL}を調べてみたまえ。	dialogue:Chapter 0 - FTUE_Crystals
+xbb6758d3dd63e9be	なんとまあ！侵略者どもは、この{CRYSTALS}で{PORTAL}を動かしているに違いない！	dialogue:Chapter 0 - FTUE_Crystals
+x20f37af33c4076f2	頼んだぞ、兵士！何としても積荷を守り抜け！	dialogue:Chapter 0 - FTUE_DefendMode
+x827651a4524951e6	制限時間は90秒。補給物資を万全の状態に保て。	dialogue:Chapter 0 - FTUE_DefendMode
+x8311f0861304a939	耐久ゲージを1段階でも多く守り抜け。{RUN}成功時に、残った段階の数だけスチールコンテナを報酬として渡そう。	dialogue:Chapter 0 - FTUE_DefendMode
+xa0417c556c460c75	{REPAIR_RINGS}を使えば、補給物資の耐久値を回復できる。	dialogue:Chapter 0 - FTUE_DefendMode
+xbc25b67a04357dc5	{DEFEND}の{RUN}で、補給物資を守ってもらいたい！	dialogue:Chapter 0 - FTUE_DefendMode
+xe412f07bbcbe2965	なんてことだ！{HQ}に届くはずだった補給物資が、侵略者どもに奪われた！	dialogue:Chapter 0 - FTUE_DefendMode
+x07c15e5a17c169c3	いつでもフレッシュにキメさせてあげる！イメチェンしたくなったら気軽においで！	dialogue:Chapter 0 - FTUE_HQ
+x16f4e085d2abdb96	うわぁ、ここ最高にイケてる！	dialogue:Chapter 0 - FTUE_HQ
+x1e26c7ff294f58d2	まずはヴォルテックス教授。我々の作戦の頭脳を担っている！	dialogue:Chapter 0 - FTUE_HQ
+x1ebc41ef78cde82c	ちーっす！イカした{WEAPON_SPRAYS}で、キミの武器を自分好みにカスタムしてやるよ。	dialogue:Chapter 0 - FTUE_HQ
+x206829835055cd90	やあ！ギズモだよ。僕のマシンなら、君の{LOOT}を{RE-ROLLING}できるんだ。あとで寄ってくれたら力になるよ！	dialogue:Chapter 0 - FTUE_HQ
+x20b543733ee979bc	中を見て回るもよし、{PORTAL}へ向かって極上の{LOOT}を探しに次の出撃へ出るもよしだ！	dialogue:Chapter 0 - FTUE_HQ
+x2bec7ab541d0301c	改めてチームの面々を紹介しよう！もう顔を合わせた者もいるかもしれんがな。	dialogue:Chapter 0 - FTUE_HQ
+x2e9cb410645f2348	よう、若いの！{RUNS}で役立つ{GEAR}を売り買いしてる。武器にコスチューム、MODにスプレー。欲しけりゃ何でもあるぜ！	dialogue:Chapter 0 - FTUE_HQ
+x3b3d6749106b27ce	<GRUNTS>	dialogue:Chapter 0 - FTUE_HQ
+x45b7f5bb04bc8573	{GEAR}の強化に手を借りたいときもあるだろう。そんなときはギズモを頼れ！	dialogue:Chapter 0 - FTUE_HQ
+x4912c1c3b505b260	{HQ}へようこそ！	dialogue:Chapter 0 - FTUE_HQ
+x4e43606a52b511d1	{GEAR}が多すぎて持ちきれないが、{VAULT}に預けて取っておきたい…そんなときはシェイドを訪ねろ！	dialogue:Chapter 0 - FTUE_HQ
+x511bca3b4525b4ad	アイテムを{CRAFT}したいなら、プロトに会え！	dialogue:Chapter 0 - FTUE_HQ
+x5176ad6be611e53d	えっと…シェイドに嫌われてる気がします。	dialogue:Chapter 0 - FTUE_HQ
+x57081b90f1c726c0	見た目を変えたいか？スワッグのところへ顔を出してみろ！	dialogue:Chapter 0 - FTUE_HQ
+x5b056ec81cbe5a10	タグにも挨拶しておけ！	dialogue:Chapter 0 - FTUE_HQ
+x5c0f9da4babaf9f7	気にするな、兵士。シェイドはただ口数が少ないだけだ。	dialogue:Chapter 0 - FTUE_HQ
+x76c061075b252e5e	そしてもちろん、この私…シェルショック将軍だ。{BOUNTIES}を与えて、お前の{LEVEL_UP}を早めてやろう。	dialogue:Chapter 0 - FTUE_HQ
+x7aa701122a4abada	ごきげんよう！私はヴォルテックス教授。新たな{PERKS}の習得を手伝おう。戦闘で役立つ特殊能力のことだよ。	dialogue:Chapter 0 - FTUE_HQ
+xa0796947a5346200	{BLUEPRINTS}を見つけて{MATERIALS}を集めてくれりゃ、{GADGETS}を{CRAFT}してやるよ！	dialogue:Chapter 0 - FTUE_HQ
+xb287fbe03796ef27	次はグリズだ。	dialogue:Chapter 0 - FTUE_HQ
+x057a7ad34a913503	{ZONE}を解放するたびに、必要な{CRYSTALS}は増えていくぞ！	dialogue:Chapter 0 - FTUE_IncreasingLevelCosts
+xb81f5ac6ad119960	健闘を祈る！{CRYSTALS}をもっと見つけてくれたまえ。さらなる{ZONES}の解放を手伝おう！	dialogue:Chapter 0 - FTUE_IncreasingLevelCosts
+xdb45cf1a7a7cc4c1	やったぞ、{HERO}！新たな{ZONE}を解放したよ！	dialogue:Chapter 0 - FTUE_IncreasingLevelCosts
+x20996d93c4fb4db8	おっと兵士！{BACKPACK}がいっぱいのようだな。持てるアイテムの数には限りがあるぞ！	dialogue:Chapter 0 - FTUE_InventoryFull
+x47b62a60a0d63e1a	出撃の途中でさらにアイテムを拾いたいなら、{BACKPACK}メニューで不要なアイテムを分解するといい。	dialogue:Chapter 0 - FTUE_InventoryFull
+x4992f550ed65676f	要らなくなったアイテムは、{HQ}の俺んとこへ売りに来な。	dialogue:Chapter 0 - FTUE_InventoryFull
+x1a194967516d826e	{ZONE}と{GAME_MODE}を選びたまえ。準備が整ったら{DEPLOY}を押して、{RUN}スタートだ！	dialogue:Chapter 0 - FTUE_LevelUnlock
+x2c406791a49cfdd0	別の{ZONE}へ移動するには、適量の{CRYSTALS}から力を引き出す必要がある。	dialogue:Chapter 0 - FTUE_LevelUnlock
+x30f7a8aa014fc684	欲しい{LOOT}がどこで手に入るかは、{MENUS}の{CODEX}で調べられるぞ。	dialogue:Chapter 0 - FTUE_LevelUnlock
+x613625560228efaf	研究によれば、{ZONE}ごとに見つかる武器、コスチューム、スプレーが異なるのだ！	dialogue:Chapter 0 - FTUE_LevelUnlock
+x6acb70f70eabf2e3	{ZONES}はどんな順番で解放してもいい。気になるものから解放したまえ！	dialogue:Chapter 0 - FTUE_LevelUnlock
+x9d4a8ca07d379585	必要な{LEVEL}に達すれば、さまざまな{GAME_MODES}を選べるようになる。	dialogue:Chapter 0 - FTUE_LevelUnlock
+xb8bfaeb2d20b8232	{LEVEL_UP}を重ねていけば、やがて{LEVEL_CAP}の{MAX_LEVEL}に到達する。	dialogue:Chapter 0 - FTUE_LevelUp
+xb98ab5144cd79e01	{XP}を十分に稼げば{LEVEL_UP}だ。体力とスキルポイント、ときにはその他の報酬も手に入る。	dialogue:Chapter 0 - FTUE_LevelUp
+xbc512d485dc334ff	すばらしい！{LEVEL_2}になったぞ！敵を倒したり、{BOUNTIES}を達成したりすると{XP}が手に入る！	dialogue:Chapter 0 - FTUE_LevelUp
+xbd70754f2fdf4dc7	すごいぞ！お前は間違いなく我らが最高のディフェンダーの一人だ！{GRIT_LEVEL_2}に到達したぞ！	dialogue:Chapter 0 - FTUE_LevelUpGritLevels
+xbf2898a35513d82a	さらに{XP}を稼げば、{GRIT_LEVEL}が上がっていく。	dialogue:Chapter 0 - FTUE_LevelUpGritLevels
+xc2a3d6ee0201b751	{OVERLEVEL}を重ねていけば、やがて{GRIT_LEVEL_CAP}の{MAX_GRIT_LEVEL}に到達する。	dialogue:Chapter 0 - FTUE_LevelUpGritLevels
+x50c367a333437736	{BOUNTIES}メニューには、挑戦できるサブ目標が並んでいる。	dialogue:Chapter 0 - FTUE_Menu_Bounties
+x98ceaf2a0dd494e9	{BOUNTY}をスキップしたいなら、{CRYSTALS}を使って新しいものを割り当ててもらえ。	dialogue:Chapter 0 - FTUE_Menu_Bounties
+xa1308b3737891ef0	{BOUNTY}を達成したら、{HQ}にいる私のところへ来い。報酬を渡して、新しいものを割り当ててやる。	dialogue:Chapter 0 - FTUE_Menu_Bounties
+xc82f4bceb613f087	別の{BOUNTY}を{TRACK}すれば、その進捗を{HUD}で確認できるぞ！	dialogue:Chapter 0 - FTUE_Menu_Bounties
+xf0f26672bc822d50	{BOUNTIES}をこなすのは、早く{LEVEL_UP}するための近道だ！	dialogue:Chapter 0 - FTUE_Menu_Bounties
+x6fa8fae8213a174e	{CODEX}メニューでは、入手できるすべてのアイテムを確認できる。	dialogue:Chapter 0 - FTUE_Menu_Codex
+x7d174609318ee697	{CODEX}でアイテムの詳細を調べれば、さらに詳しい情報がわかるぞ。	dialogue:Chapter 0 - FTUE_Menu_Codex
+xb06012a88a539191	武器やコスチューム、スプレーなど、特定の{ZONES}でしか手に入らないアイテムもある。	dialogue:Chapter 0 - FTUE_Menu_Codex
+x13a1961721b3d81e	現在のレベルや、{LEVEL_UP}までに必要な{XP}も確認できる。	dialogue:Chapter 0 - FTUE_Menu_Loadout
+x2326391b1f15a78d	{WEAPON}を選ぶと詳細が表示され、{WEAPON_MODS}を装着できる。	dialogue:Chapter 0 - FTUE_Menu_Loadout
+x6fc6596adb06fb17	{LOADOUT}メニューでは、キャラクターのステータス、パーク、武器をすべて確認できる。	dialogue:Chapter 0 - FTUE_Menu_Loadout
+x13cd4a510d93de0d	{PERKS}画面では、キャラクターに新たな能力を習得させられる。	dialogue:Chapter 0 - FTUE_Menu_Perks
+x3ba82ec631dc0feb	{PERKS}を自由に組み合わせて、君のプレイスタイルに合ったビルドを作りたまえ！	dialogue:Chapter 0 - FTUE_Menu_Perks
+x60847f34d4a7eacd	新たな{PERKS}を覚えたくなったら、いつでも私のところへ来たまえ！	dialogue:Chapter 0 - FTUE_Menu_Perks
+x857a67b7abd1732c	{LEVEL_UP}すると{SKILL_POINTS}が手に入る。このポイントで新たな{PERKS}を解放できるのだ。	dialogue:Chapter 0 - FTUE_Menu_Perks
+xc58e15eb35948e85	一度に装備できる{PERKS}は最大3つまでだ。	dialogue:Chapter 0 - FTUE_Menu_Perks
+x7ba2e9ef9df878d2	仲間を{HQ}へ連れ帰れ、兵士！	dialogue:Chapter 0 - FTUE_RescueMode
+x94c081c90c0d8aee	手段は問わん、敵を排除しろ。仲間を連れ帰るには、敵を全滅させるしかない！	dialogue:Chapter 0 - FTUE_RescueMode
+xbcd8b501c4493e86	敵を倒し続けている限り、補給コンテナが投下されるぞ。	dialogue:Chapter 0 - FTUE_RescueMode
+xc9613ed71547ba89	{RESCUE_MODE}へようこそ。仲間の一人を救出してもらいたい！	dialogue:Chapter 0 - FTUE_RescueMode
+x6331fcc8215d80dd	よくやった、{HERO}！この{RUN}の敵をすべて倒したな。	dialogue:Chapter 0 - FTUE_RunComplete
+xbfa321d340fde1e4	{RUN}成功の報酬だ。{LOOT}を受け取れ！	dialogue:Chapter 0 - FTUE_RunComplete
+xe3a49e3084433b43	{PORTAL}に入ると{RUN}が終了する。今の{ZONE}に再挑戦するか、{HQ}に帰還するかを選べるぞ。	dialogue:Chapter 0 - FTUE_RunComplete
+x05f413a914cfee7b	いいねえ！{SALVAGE}を見つけたか。今どきは貴重な品だぜ！	dialogue:Chapter 0 - FTUE_Salvage
+x92dfc65285efcead	つまり、{SALVAGE}ってお金みたいなもの？	dialogue:Chapter 0 - FTUE_Salvage
+xa19aa2efb3186c21	その通りだ、大将！{VENDOR_LEVEL}に達したら、{HQ}の俺んとこで装備の売り買いができるぜ！	dialogue:Chapter 0 - FTUE_Salvage
+x55081dcb7b99564e	{RUN}を最後までやり遂げれば、報酬として{APEX}アイテムが手に入る！	dialogue:Chapter 0 - FTUE_VoidRuns
+x9828b31042125230	{APEX}アイテムには、たいてい固有の{AUGMENT}が付いている。{AUGMENTS}の一覧は{CODEX}で確認できるぞ。	dialogue:Chapter 0 - FTUE_VoidRuns
+xbc9de5f530d068af	{LEGENDARY}アイテムを見つけるなら{VOID_RUNS}が一番だ！ヴォイドはレベル{MAX_LEVEL}に達すると解放される。	dialogue:Chapter 0 - FTUE_VoidRuns
+xfd826f73edf393de	{VOID_RUN}を始めるには{CRYSTALS}を消費する必要がある。	dialogue:Chapter 0 - FTUE_VoidRuns
+x07c631a6c37573d6	少し態勢を立て直せ。準備ができたら前進だ！	dialogue:Chapter 0 - FTUE_WaveComplete
+x096fa6617aa13267	{RUN}を見事やり遂げたら、ここにある{LOOT}も君のものだ！	dialogue:Chapter 0 - FTUE_WaveComplete
+x226e3ef94c4f2016	ごきげんよう！私はヴォルテックス教授。{RUN}の終点に、{HQ}へ戻れる{PORTAL}を開いておいたよ。	dialogue:Chapter 0 - FTUE_WaveComplete
+x3ebc2781d35b09a0	上出来だ、敵の第1{WAVE}を撃破したな！	dialogue:Chapter 0 - FTUE_WaveComplete
+xf7974ae5b4272e46	すべての{WAVES}を突破すれば、{RUN}完了だ。	dialogue:Chapter 0 - FTUE_WaveComplete
+x191b8670ef424ba4	いいですね！これで{WEAPON}の{STATS}を強化できるんですか？	dialogue:Chapter 0 - FTUE_WeaponMods
+x8a13944bcd71e641	装着するには{BACKPACK}メニューを開いて、{WEAPON_MOD}を付けたい{WEAPON}を調べるんだ。	dialogue:Chapter 0 - FTUE_WeaponMods
+xa1d055a337acfef7	{WEAPON_MOD}を見つけたようだな、兵士！{WEAPONS}の強化にはもってこいだ！	dialogue:Chapter 0 - FTUE_WeaponMods
+xab2d688dcc1ba3d4	{WEAPON_MODS}を組み合わせて{WEAPONS}を強化しろ！健闘を祈る！	dialogue:Chapter 0 - FTUE_WeaponMods
+xf64a1e1aa48d9f2d	その通り！ただし{COMMON}の武器には{MOD_SLOTS}がない。{RARE}以上の武器でないとダメだ！	dialogue:Chapter 0 - FTUE_WeaponMods
+x6c6e8a7d64cdf27d	やった！これを銃に付けたらどんな見た目になるか、楽しみ！	dialogue:Chapter 0 - FTUE_WeaponSprays
+x8b4475aaf985b9ac	{HQ}まで持ってきなよ。キミの武器にバッチリ吹き付けてやるからさ！	dialogue:Chapter 0 - FTUE_WeaponSprays
+xa51a5a5a6878a77a	これ、どうすればいいの？	dialogue:Chapter 0 - FTUE_WeaponSprays
+xd5a8fb18e5a07528	ヤバいじゃん、ブロ！{WEAPON_SPRAY}を見つけたんだな！	dialogue:Chapter 0 - FTUE_WeaponSprays
+x0bcf2e27c40613d5	さあ、ポータルに入って、こんな不快な場所とはおさらばしよう。	dialogue:Chapter 1 - 1
+x8f2696ce613031fe	私は{PROFESSOR_VORTEX}。チームきっての天才頭脳だよ。	dialogue:Chapter 1 - 1
+xb7a8899d12eee1f3	ハハッ！一度言ってみたかったんだ。	dialogue:Chapter 1 - 1
+xebe202f5af8d4926	死にたくなければ一緒に来い。	dialogue:Chapter 1 - 1
+x0d3dba32df45e52e	あの石コロ野郎を粉々に砕き、\n我らが教授を連れ帰れ。	dialogue:Chapter 1 - 2
+x14751fe9d2a3b2c5	第1章	dialogue:Chapter 1 - 2
+x492669602ef9a577	何者だ！？どうやって――	dialogue:Chapter 1 - 2
+x55ef1f727f55d7ab	シビれたぁ！\n今のどうやったんです、教授？	dialogue:Chapter 1 - 2
+x78a468aab5db0b10	再び我が領域を汚すなら、\n命はないと思え。	dialogue:Chapter 1 - 2
+x7a9743d8aaa82de8	<shake>黙れ！</shake>	dialogue:Chapter 1 - 2
+x8734102e2d66f65d	ハーッハッハ！そう簡単にいくと思ったか？	dialogue:Chapter 1 - 2
+xc1e5f329563f1854	新兵、今のはどうやら\n脅し文句のようだな。	dialogue:Chapter 1 - 2
+xe3031658b2c2928c	デンジャラス救出大作戦	dialogue:Chapter 1 - 2
+xe3ccf3c3f697d61e	あれ…教授？	dialogue:Chapter 1 - 2
+xe4f2823080a86dd6	落ち着け、新兵。なぜか教授だけ一緒に転送されなかったようだ。	dialogue:Chapter 1 - 2
+x26e78d141c1607f7	覚悟しろ！我が手下どもが貴様をゴツンと砕いてくれるわ！	dialogue:Chapter 1 - 3
+xa0c774ce6e7f4760	このクレーター面の腰抜け！自分の手が砂まみれになるのが怖いのか？	dialogue:Chapter 1 - 3
+xd6e84faea2f5a380	教授を救いに来たか。なんとも健気なことよ。	dialogue:Chapter 1 - 3
+x0cbae1fc8a96ef14	君が{DEADTIME_DEFENDERS}の新入りだね。	dialogue:Chapter 1 - 4
+x606c0cd418532848	救出のお礼に、{PERKS}と呼ばれる特殊能力の解放を手伝わせてもらおう。	dialogue:Chapter 1 - 4
+xa038da21ebf4cc62	新米にしては、実に見事な戦いぶりだったよ。	dialogue:Chapter 1 - 4
+xaa8a7e004cb18c93	{DEADTIME_COMMAND}で落ち合おう。	dialogue:Chapter 1 - 4
+x16079bc6608dafe1	あの石頭のデカブツはまだのさばっている。お前が引導を渡してやれ。	dialogue:Chapter 1 - 5
+x1a14ffa365f3c400	教授の救出は見事だった。だが、それで戦いはまだ半分だ。	dialogue:Chapter 1 - 5
+x8a568b8b70014f5b	フン、お前よりデカい石で水切りしたこともあるし。	dialogue:Chapter 1 - 6
+x9c8d101351b63aca	覚悟せよ。土砂崩れのごとき激痛で、貴様を押し潰してくれる。	dialogue:Chapter 1 - 6
+xfb6196c06627cedc	お見事！謎のポータルについて新たな情報がある。基地へ戻ってきてくれたまえ。	dialogue:Chapter 1 - 7
+x449307342c9adc5f	よくやった、ディフェンダー！	dialogue:Chapter 2 - 1
+x620237cfa8bf4ffa	楽にしていいぞ。{GRIZZ}にも挨拶しておけ。	dialogue:Chapter 2 - 1
+x62e5a609e75e6a0a	これで化け物どもも思い知っただろう。我々は脅しに<i>屈する</i>ことはない…	dialogue:Chapter 2 - 1
+x8615c8a1d91910f9	ここは、いったい…？	dialogue:Chapter 2 - 1
+x8db597c2fe7bb3ca	よっしゃあ！	dialogue:Chapter 2 - 1
+x950bd3c5c15c9ce0	脅威は<i>排除する</i>のみだ。	dialogue:Chapter 2 - 1
+xf27c196c60a5d340	ここは{DEADTIME_COMMAND}。我々の全作戦の中枢だ。	dialogue:Chapter 2 - 1
+x14751ce9d2a3adac	第2章	dialogue:Chapter 2 - 2 / ui:TextMeshProUGUI
+x228173170d845454	衛星がたった今、反応を拾った。信号を再び捕捉したってことだ。	dialogue:Chapter 2 - 2
+x8d48a2b7a38f2081	グリズに装備を	dialogue:Chapter 2 - 2
+xc9928f2484f96182	よく来たな、若いの。	dialogue:Chapter 2 - 2
+xeacecef7d9261e61	いつもなら、ロッカーにはイカした装備がぎっしり詰まってるんだがな…	dialogue:Chapter 2 - 2
+xf507e29da64ac95f	俺は{GRIZZ}。チームの\n装備担当だ。	dialogue:Chapter 2 - 2
+xfb4a0cde7b87d4f2	妙な沼地で、{SUPPLY_DROP}を見失っちまってな。	dialogue:Chapter 2 - 2
+xffe33d77245863dc	その物資を取ってきてくれりゃ、化け物どもをズタズタにできる代物をくれてやる。	dialogue:Chapter 2 - 2
+x463478fe42abb228	あれだ、あれが補給コンテナだ！	dialogue:Chapter 2 - 3
+xe5b0ec288443e043	気をつけろ、若いの。\nどうも話がうますぎる。	dialogue:Chapter 2 - 3
+x835fe32e687f553c	お前さんにとっておきの品がある。戻ったら俺んとこに顔を出しな。	dialogue:Chapter 2 - 4
+xa2f7949bcfda6cc7	やるじゃねえか、若いの。大したもんだ。	dialogue:Chapter 2 - 4
+x1259002925653a4b	うわぁ！ありがとう、{GRIZZ}！	dialogue:Chapter 2 - 5
+x2458aa5a8f44378f	お前さんひとりの手柄で、この{GRIZZ}も商売再開ってわけだ。	dialogue:Chapter 2 - 5
+x51e36e3644456c4b	感謝のしるしだ。この{THUNDER_GUN}を持っていきな。	dialogue:Chapter 2 - 5
+x8b30e802b161c5d7	装備の売り買いなら、いつでもここへ来な！	dialogue:Chapter 2 - 5
+x9c3cdaa6bb36011c	{GRIZZ}によほど気に入られたようだな、ディフェンダー。	dialogue:Chapter 2 - 5
+xd11bd13192e7a395	{THUNDER_GUN}は、あいつの一番のお気に入りの武器だ。	dialogue:Chapter 2 - 5
+xf44739aa42adaebc	沼地へ戻って、新しい武器を試してこい！	dialogue:Chapter 2 - 5
+xe91f5de712a22f2c	予報じゃ嵐が来るってよ。{THUNDER_GUN}に弾を込めて構えときな、若いの。	dialogue:Chapter 2 - 6
+x1e82f9db50b9ec00	どこの肉袋どもか知らねぇが、{SNAPJAW}様から盗むヤツはタダじゃおかねぇべ！	dialogue:Chapter 2 - 7
+x1f6f05a37c7d0a83	ここはオラの沼だ。ツタ一本、影ひとつ、ちっこいモンまで、ぜーんぶオラのもんだべ。	dialogue:Chapter 2 - 7
+x28a7da3eeafecf25	オラの持ちモン、とっとと返しな。さもねぇと、えれぇ痛ぇ目にあわせてやっからな。	dialogue:Chapter 2 - 7
+x6ae87e32cd3d22c4	化け物どもめ、どうやってこちらの通信を何度もハッキングしているんだ！？	dialogue:Chapter 2 - 7
+x7ecb63dba24bba16	回収した補給コンテナのことでしょうか？	dialogue:Chapter 2 - 7
+xd7968f48964e94dc	あのデカトカゲが、そんなにコンテナを欲しがってるなら…	dialogue:Chapter 2 - 7
+xed378bacbe5d263d	くれてやろうじゃないか――<waitfor=0.5>リロードして、<waitfor=0.5>もう一発くれてやる。	dialogue:Chapter 2 - 7
+x10cf6305ea839af5	<shake>オラはアリゲーターだぁ！\n無神経なスットコドッコイめ！</shake>	dialogue:Chapter 2 - 8
+xaab1e0792486f8ed	ほんとに来やがっただか？	dialogue:Chapter 2 - 8
+xd46f73d720547f53	大口叩くね、{SNAPJAW}。でも今から黒コゲダイルにしてやるよ！	dialogue:Chapter 2 - 8
+xdf0a34832fc09fbc	ディフェンダーの食べカスが、何日も歯に挟まりそうだべなぁ！	dialogue:Chapter 2 - 8
+x1a0e31c077376917	鮮やかな作戦だった、ディフェンダー。基地で会おう。	dialogue:Chapter 2 - 9
+x621f05db8600e1ae	あのワニにでっかい雷を落としてやったな、若いの！	dialogue:Chapter 2 - 9
+x14751de9d2a3af5f	第3章	dialogue:Chapter 3 - 1
+x3e4479550387f2ab	エウレカ！ポータル研究で、実に満足のいく成果が得られたぞ！	dialogue:Chapter 3 - 1
+x89a321b372ed18e1	ロスト＆ファウンド	dialogue:Chapter 3 - 1
+x99951c90470658a2	クリスタルは、一種のバックドア用の復号キーとしても機能するとわかったのだ。	dialogue:Chapter 3 - 1
+xd8f9fd4a23c62013	そこまでではないが、新たな次元へのアクセスには成功した。{LOST_LANDS}と名付けたよ。	dialogue:Chapter 3 - 1
+xe50ea612f9de509e	キー？じゃあ、<i>すべての</i>ポータルにつなげるってことですか？	dialogue:Chapter 3 - 1
+xfdee43dd53616e90	ディフェンダー、その新たな次元へ跳んで、ポータルを閉じる方法を見つけてくれ。	dialogue:Chapter 3 - 1
+x0e48bf834cdc8df5	へえ？それはどうかな、{ROG}。	dialogue:Chapter 3 - 10
+x58a2486d1c50c320	オマエの力…ゼロ。	dialogue:Chapter 3 - 10
+x70f34ad06e35428e	オマエ、すぐ負ける。{ROG}の\n指パッチンみたいに。<shake>ガオー！</shake>	dialogue:Chapter 3 - 10
+x5c70a141118fadf2	腕、強い。アゴ、弱い――\n{ROG}、バイバ～イ。	dialogue:Chapter 3 - 11
+x0246aa9f27282287	ローマ神話の水の神ネプチューンにちなんで、{NEPTRONIA}と名付けた。	dialogue:Chapter 3 - 12
+x8c50457b2d0ac2ef	ボスを3体倒したが、研究を進めるにはさらなるデータが必要だ。	dialogue:Chapter 3 - 12
+x92ecdc080e8d576f	幸い、君が集めた新たなクリスタルのおかげで、過去最強のポータル接続が可能になった。	dialogue:Chapter 3 - 12
+x93302822e45b626a	モンスター退治の道具をさ、えーと…殺人級にイケてる見た目にしたくない？	dialogue:Chapter 3 - 12
+x9a9e63cde2fed42a	教授の歴史の授業から救ってやったんだ。お礼はあとでいいよ。	dialogue:Chapter 3 - 12
+x9eb9cb43fd552c5c	<size=1.5em><wave>オ～タ～ク～ッ！</wave></size>	dialogue:Chapter 3 - 12
+xba69ddc295ca3e57	よっ、ファミリー！{TAG}だよ。	dialogue:Chapter 3 - 12
+xbc70e56d933916ad	こっち来なよ、やり方教えてあげる。	dialogue:Chapter 3 - 12
+xc1f2c5ad29de4457	遠く離れた奇妙な次元でね。そこの怪物たちは、異星の海洋生物から進化したようなのだ。	dialogue:Chapter 3 - 12
+x37ef1f2a42a2d2f6	やあ、{HERO}。僕は{GIZMO}。チーム専属のハッカー兼コンピューターオタクさ。	dialogue:Chapter 3 - 2
+x4828bd0bf363c812	この次元、前の2つとはまるで違います。相手は…サイボーグ恐竜です！	dialogue:Chapter 3 - 2
+x52258202efb4bcdd	うわー、ちょうどスゴいモノを作ってて、高度なテクノロジーが欲しかったんだよね。	dialogue:Chapter 3 - 2
+x78f375b66f455d6e	今、「サイボーグ恐竜」って言った？	dialogue:Chapter 3 - 2
+x7fa9349395df73df	{ELECTRONICS}を25個集めてきてよ。そしたら僕の新しい{RECALIBRATION STATION}を一番乗りで試させてあげる。	dialogue:Chapter 3 - 2
+x56b23310f437640d	探してた{ELECTRONICS}、見つけたよ、{GIZMO}！	dialogue:Chapter 3 - 3
+x90309f1c0429c9f0	完璧！{DEADTIME_COMMAND}で合流して、{RECALIBRATION STATION}に組み込もう。	dialogue:Chapter 3 - 3
+x098475279823a47d	{ROG}のゲンコツ、オマエの<shake>顔面とつながる！<shake>	dialogue:Chapter 3 - 4
+x0c9b65ecc93a5518	レッドアラート発令	dialogue:Chapter 3 - 4
+x0fcc7586f49b2161	私にもわからん！だが、クリスタルのサンプルが一斉に暴走しだしたのだ。	dialogue:Chapter 3 - 4
+x117ba2686ea77faf	強いつながり、欲しいか？	dialogue:Chapter 3 - 4
+x1d552052f246a0c1	何をぐずぐずしている？招待状でも待っているのか？	dialogue:Chapter 3 - 4
+x21194c0c79a235de	我を呼ぶがいい…<shake>{VALAZEUS}</shake>と。	dialogue:Chapter 3 - 4
+x27a6d6cf4189374d	あれ、あの不気味なポエマーはどこ行った？	dialogue:Chapter 3 - 4
+x5922fde7733522ea	<shake>ぐおおおっ！{VALAZEUS}だ！</shake>貴様も貴様の哀れなディフェンダー共も、取るに足らぬわ。	dialogue:Chapter 3 - 4
+x6110d02026279828	市民たちを救え、ディフェンダー！	dialogue:Chapter 3 - 4
+x66dfba0cf878d554	で、お前はいったい何者だ？	dialogue:Chapter 3 - 4
+x85312026587e57a3	我はヴォイド。そして…ヴォイドは。<waitfor=0.7>即ち。<waitfor=0.7>我なり。	dialogue:Chapter 3 - 4
+x994b122836345568	オマエ、{ROG}のダイノボーグ傷つけた…	dialogue:Chapter 3 - 4
+xa7e7a9672c5bb2ea	{GIZMO}、お前たち何をやらかした！？	dialogue:Chapter 3 - 4
+xb0ff89b7ebb8342f	あれが何者であれ、ポータルと強いつながりを持っているのは間違いない。	dialogue:Chapter 3 - 4
+xbc8cd2ed37327b97	果てなきヴォイドの深淵において、貴様らなど<wave>ノミ</wave>にすぎぬ…	dialogue:Chapter 3 - 4
+xc2174b457bd322f7	で、何のご用かな、ブブゼラさん？	dialogue:Chapter 3 - 4
+xcc5ee8a7c9d1b5d3	じゃあ、{RECALIBRATION STATION}を試してみよう。	dialogue:Chapter 3 - 4
+xd1d9ff334b14588e	僕らのせいじゃありません、将軍！	dialogue:Chapter 3 - 4
+xdf503e3d94f7cca6	手伝ってくれてありがとう！あの部品こそ、まさに僕が欲しかったものなんだ。	dialogue:Chapter 3 - 4
+xf8b8bf571b62d2fc	<shake>だから{ROG}、人間傷つける！</shake>	dialogue:Chapter 3 - 4
+x36767eb37922fa17	そうはさせないぜ、{ROG}。今に…「ごめん<waitfor=0.5>ザウルス」って言わせてやる。	dialogue:Chapter 3 - 5
+x3ce7374d123de07d	<shake>ガオー！</shake>そのダジャレ、ひどい！	dialogue:Chapter 3 - 5
+x55542683797982e8	あっち行け！捕まえた人間、{ROG}のもの！	dialogue:Chapter 3 - 5
+xa4515daf1fbac66b	<shake><size=1.5em>かかれー！</size></shake>	dialogue:Chapter 3 - 5
+x0c49ddf98ce2c793	市民を救ってくれて感謝する、ディフェンダー！	dialogue:Chapter 3 - 6
+x3cb8023b27b83e3a	{PROTO}がお前を探していたぞ。何の用か聞いてくるといい。	dialogue:Chapter 3 - 6
+x172888aacb4bd358	ああ…子どもの成長ってのは早いもんだなぁ。<sniffle>	dialogue:Chapter 3 - 7
+x5d3f3d4b887437b6	オレの名は{PROTO}。クラフトならお手のもんさ！	dialogue:Chapter 3 - 7
+x8b79b6e4fe2a412c	さあ、{LOST_LANDS}に戻って、ダイノボーグどもに特大のドカンをお見舞いしてやんな！	dialogue:Chapter 3 - 7
+xaa2af8e2e93b7975	それじゃ、グレネードを{CRAFT}してみようか。	dialogue:Chapter 3 - 7
+xad8717cd5cbf45a9	これで相棒も、オレの工房で{GADGETS}を作れるようになったぜ！	dialogue:Chapter 3 - 7
+xe19c0d21ffdf7cbc	やったな！初めてのアイテムをクラフトできたじゃないか！	dialogue:Chapter 3 - 7
+xedcfda379d926968	プレイヤーはアイテムをクラフトする必要がある。	dialogue:Chapter 3 - 7
+x4797ebb8f3a0770f	このままじゃ、長くはもちません。	dialogue:Chapter 3 - 8
+x7c1edfba7614049a	<i>味方</i>で本当によかった！	dialogue:Chapter 3 - 8
+x8a17c56bd8b13691	い、今のは一体何だったんだ？	dialogue:Chapter 3 - 8
+x93f54b0320784db4	仲間は見捨てんぞ、ディフェンダー。ここは{SHADE}をお見舞いしてやろう。	dialogue:Chapter 3 - 8
+x97946f609c581c95	将軍、敵を削ってはいますが、数が多すぎて<shake>囲まれて</shake>います！	dialogue:Chapter 3 - 8
+xdc5907c05d5d3925	あれが{SHADE}だ。チームが誇る、たった一人の軍隊…	dialogue:Chapter 3 - 8
+xed04271e03adce4e	お前が思っている以上にな。	dialogue:Chapter 3 - 8
+xee5ff2c20f05246f	やつは口ではなく、武器で語る男だ。	dialogue:Chapter 3 - 8
+x1c3223d050001a3a	厄介なサルを追っ払ってこい、\nディフェンダー。	dialogue:Chapter 3 - 9
+x2119cc02b9c0d6cc	<shake>{ROG}、お前見る。{ROG}、お前こわす！ガオー！</shake>	dialogue:Chapter 3 - 9
+xaa94c50ee3284ec0	もう我慢、限界！やさしい{ROG}、おしまい。	dialogue:Chapter 3 - 9
+x01f4bb761ffb565e	喰うか喰われるか	dialogue:Chapter 4 - 1
+x08663bf727873934	プレイヤーが装備するまで待つ。	dialogue:Chapter 4 - 1
+x14751ae9d2a3aa46	第4章	dialogue:Chapter 4 - 1
+x617b5c503e357438	二人とも、図工の時間は終わったか？次のミッションを始めるぞ。	dialogue:Chapter 4 - 1
+x6e4f84734c4b2d0a	プレイヤーに新しいウェポンスプレーを渡す。	dialogue:Chapter 4 - 1
+x93a9eb9431d7b287	教授によれば、今度の次元はこれまでで一番奇妙かもしれんそうだ。	dialogue:Chapter 4 - 1
+xa0e9c1fbb36d987a	じゃ、さっそくスプレー台を試してみよっか。	dialogue:Chapter 4 - 1
+xabe5bcd7040739bd	確かめるには、行ってみるしかない。気を抜くなよ、ディフェンダー。	dialogue:Chapter 4 - 1
+xac75a65ac8c5d969	武器をもっとイケてる見た目にしたくなったら、いつでも来なよ！	dialogue:Chapter 4 - 1
+xd4663f7d0c434f29	アンタの武器に、イカした{WEAPON_SPRAYS}をキメてやるよ。	dialogue:Chapter 4 - 1
+x127ec55cd5035c96	しかも新しい{WEAPON_SPRAY}のおかげで、戦う姿もバッチリ決まってたよね、{SWAG}？	dialogue:Chapter 4 - 2
+x19e0a01619cde6b5	よっしゃあ！あの気色悪い化け物どもを、こてんぱんにしてやったな。	dialogue:Chapter 4 - 2
+x31d4c2ef7ebd538e	<i>顔</i>まで塗ったら、もっとスゴいことになるよ！	dialogue:Chapter 4 - 2
+xe8d19b52edd5a23c	物資を持ってきてくれたら、{WAR PAINT}をキミの持ち物に加えてあげる。	dialogue:Chapter 4 - 2
+xec565ad4e00ba05b	だよね、{TAG}。でも<i>銃</i>を塗っただけでイケてるって思うなら…	dialogue:Chapter 4 - 2
+xf5de05dd3d99d2b0	でもその前に、{NEPTRONIA}から補給コンテナを取ってきてほしいんだ。	dialogue:Chapter 4 - 2
+x61b41ebf2614597d	侵入に気づかれぬとでも思ったか、ちっぽけなディフェンダーよ？	dialogue:Chapter 4 - 3
+x71d3efd8bc7c8466	我らの空気を一息盗むごとに、貴様の借りは増えていく…<wave><color=red>血</color>で取り立ててくれよう</wave>。	dialogue:Chapter 4 - 3
+xaaef9c26aa66a638	しもべどもよ、この侵入者を始末せよ…	dialogue:Chapter 4 - 3
+xb7f9c813e6aa1d95	この{KRILLSHOT}が命ずる！	dialogue:Chapter 4 - 3
+x0b1d19fab5a2b97e	約束は約束。{WAR PAINT}はキミのものだよ。	dialogue:Chapter 4 - 4
+x2b01dc2761c3b27f	新たな仮説を立てたのだが、検証にはさらなる研究が必要でね。	dialogue:Chapter 4 - 4
+x408b50f392cd1456	どれどれ、さっそく見てみよっか…	dialogue:Chapter 4 - 4
+x4704fe856925737c	物資を取ってきてくれてサンキュー！	dialogue:Chapter 4 - 4
+x69e1a67fce49619f	イメチェンが済んだなら、少し手を貸してくれたまえ。	dialogue:Chapter 4 - 4
+x7e7f347c8e351b59	{NEPTRONIA}へ戻って、研究に必要なサンプルを集めてきてくれたまえ。	dialogue:Chapter 4 - 4
+xd68ee2010eb31b33	ペイント	dialogue:Chapter 4 - 4
+x12eecaf21cf7ffc6	自らの葬儀に参列しに来たのかね？	dialogue:Chapter 4 - 6
+xaa98f4555f1fc925	よくぞ戻った、ちっぽけなディフェンダーよ。	dialogue:Chapter 4 - 6
+xbb442ed43cef5ab4	かかれ！	dialogue:Chapter 4 - 6
+xeaec37446d0c7dbe	続きはまたの機会としよう、ちっぽけなディフェンダーよ。	dialogue:Chapter 4 - 6
+xff1bda67e782a9c1	死は誰にでも訪れるさ、{KRILLSHOT}。ただ、お前の番はちょっと早めに来るかもな。	dialogue:Chapter 4 - 6
+x059cbd35453089ca	しかも、彼らのDNAがクリスタルと奇妙な反応を起こしているようなのだ。	dialogue:Chapter 4 - 7
+x0631a9f1fa28dd4b	さまざまな{NEPTRONIAN}から採取したサンプルを分析できたのだが…	dialogue:Chapter 4 - 7
+x0e47621cb4443c53	あいにく、答えは品薄でね、ディフェンダー。	dialogue:Chapter 4 - 7
+x878e38d646ccff37	向こうへ戻って、教授にサンプルを取ってきてやれ。	dialogue:Chapter 4 - 7
+x941f41af45f5d7ce	うえっ。フィールドワークは大嫌いでね。空調の効いた研究室のほうがずっと快適なのだよ。	dialogue:Chapter 4 - 7
+xa9986d0e6c9f5cdb	あの{KRILLSHOT}とかいう生物のサンプルがあれば、答えが見つかるかもしれない。	dialogue:Chapter 4 - 7
+x2a09f1c937cc21f7	あのデカい岩と、まともな文で話すこともできんサルのことかね？	dialogue:Chapter 4 - 8
+x7066b670c9d853f7	はぁ…やはり、確実に始末したいのなら…	dialogue:Chapter 4 - 8
+x7f8ff2f9751cee88	お前もほかの連中と同じ目にあわせてやるよ、{KRILLSHOT}。	dialogue:Chapter 4 - 8
+xec45f01f50d1b187	自らの手で殺るしかないようだな。	dialogue:Chapter 4 - 8
+xf294452cff5d15fc	笑わせるな。	dialogue:Chapter 4 - 8
+x010f35efef2aff91	新たな次元だ。そこで目にしたおぞましい悪魔どもにちなんで、{UNDERWORLD}と名付けたよ。	dialogue:Chapter 5 - 1
+x0d22171f3cf79208	DNAとクリスタルのサンプルを組み合わせると、座標が浮かび上がるのだ。	dialogue:Chapter 5 - 1
+x14751be9d2a3abf9	第5章	dialogue:Chapter 5 - 1
+x3ca61339a33db31e	座標？どこのですか？	dialogue:Chapter 5 - 1
+x534f23621dd96caa	これで、ポータルとそこに棲む者たちが、すべてつながっていると証明されたわけだ。	dialogue:Chapter 5 - 1
+x5f53017418960cb5	実に興味深い！{KRILLSHOT}は、キミが{ROKSLYDE}と{ROG}を倒したことを知っていた。	dialogue:Chapter 5 - 1
+x79d14f08874dbc2d	「おぞましい悪魔ども」ねえ。そりゃ楽しくなりそうだ。	dialogue:Chapter 5 - 1
+xa34689ff8103cd9f	地獄の往復切符	dialogue:Chapter 5 - 1
+x79a48b3240b16e7b	お前を食肉処理場へご案内しに来たからさ！	dialogue:Chapter 5 - 10
+xea2a3ed001a90e39	<snorts><shake>グルルル！なぜ何度も戻ってくるのだ？</shake>	dialogue:Chapter 5 - 10
+x73b61c97486ea95b	バーベキューの準備だ、{GRIZZ}！	dialogue:Chapter 5 - 11
+x9c8eb7fbf69389f5	よくやったな、若いの！本部で会おう。	dialogue:Chapter 5 - 11
+xbcdfa030144e996e	<i>ブルズアイ？</i>――いや、もう<i>ブルズ・ナイ</i>だな。うまいこと言っただろ？	dialogue:Chapter 5 - 11
+x387a03c3c51bf00e	お前が俺の縄張りにモー進してくるのも、時間の問題だと思っていたぞ。	dialogue:Chapter 5 - 2
+x45f5dfc9a448a2c5	礼儀ってもんは、俺の地獄の群れにたっぷり教えさせてやる。	dialogue:Chapter 5 - 2
+x7503ee537823af37	誰がファンだ！俺は{BULLSEYE}。その無礼な口のきき方は気に食わん。	dialogue:Chapter 5 - 2
+x7f5d3dfb6773d32b	お前が噂のちっぽけなディフェンダーか。	dialogue:Chapter 5 - 2
+x998d017dfe5a698a	しゃべる牛？ファンクラブに、どんどん変なのが増えてくな。	dialogue:Chapter 5 - 2
+x1faacf485538eaae	さっき探知した{UNDERWORLD}の補給物資から、ガスマスクを確保しておくことを勧める。	dialogue:Chapter 5 - 3
+x2aa99cb9424d5bca	ちなみに、{GRIZZ}がお前の新しいルームメイトだ。	dialogue:Chapter 5 - 3
+x31ccbca27ec6264b	朗報だぜ、ルームメイト。もうすぐチリの季節だ。	dialogue:Chapter 5 - 3
+x81b2fd182f556260	悪夢が見たいか、ディフェンダー？	dialogue:Chapter 5 - 3
+xf8ab3957b87de761	教授の言うとおりでした。{UNDERWORLD}の化け物は、まさに悪夢そのものです。	dialogue:Chapter 5 - 3
+xfcf838e571a0e0d8	チリ料理大会のあとの{GRIZZ}と、同じ部屋で寝てみろ。	dialogue:Chapter 5 - 3
+x3c1012768df655f2	戻ってきたのか？	dialogue:Chapter 5 - 4
+x832043394de6ba90	よしよし。{VALAZEUS}が喰らう人間の魂が、また一つ増えたな。	dialogue:Chapter 5 - 4
+x2ac975e45b72ae7e	リーダーを失った{DEADTIME_DEFENDERS}がどうなるか、見ものだな。	dialogue:Chapter 5 - 5
+xc84c8418951b8378	いったん本部に戻って、{SHELLSHOCK}と合流したほうがよさそうだ。	dialogue:Chapter 5 - 5
+xe2dc3738558bb2fd	お前が俺から奪うなら、俺もお前から奪うまでだ、ちっぽけなディフェンダー。	dialogue:Chapter 5 - 5
+x132189ae3465555e	さっきまでここに立ってたのに、急に…消えたんだ。	dialogue:Chapter 5 - 6
+x7df0ea9e4010c749	向こうで一体何があったんだ、若いの？{SHELLSHOCK}はどこだ？	dialogue:Chapter 5 - 6
+x9b4e134f55f732e5	猛牛にケンカを売れば、こうなるのさ。	dialogue:Chapter 5 - 6
+xa52a936a952c123c	向こうへ戻って、将軍を連れて帰ってこい。	dialogue:Chapter 5 - 6
+xd4c39bf0b70a089d	何かなくし物か、ディフェンダーども？	dialogue:Chapter 5 - 6
+xe7d1a4fba12cf305	よし若いの、謎は解けたぜ。{BULLSEYE}の野郎が{SHELLSHOCK}をさらったらしい。	dialogue:Chapter 5 - 6
+x2f44f0b9ae9f48f5	愚かにも、仲間を取り返しに来たか…	dialogue:Chapter 5 - 7
+x6d3310f698adbd1d	だが残念だったな。お前を待つのは、角と恐怖だけだ。	dialogue:Chapter 5 - 7
+x21985946827e431c	今です、{PROFESSOR_VORTEX}！	dialogue:Chapter 5 - 8
+x089b4e282fcce8dc	標的は見たな…さあ、{BULLSEYE}のど真ん中をぶち抜いてこい。	dialogue:Chapter 5 - 9
+x5211f5f0f660cb8e	その名も、デーモン・ミノタウロス・コン・カルネ！さあ、あいつの死骸を持ってきな。	dialogue:Chapter 5 - 9
+x6d621d21c85a5f5d	恩に着るぞ、ディフェンダー。おかげでベーコンにされずに済んだ。	dialogue:Chapter 5 - 9
+x8e93b7880e6d7356	今年のチリのレシピには、特別な食材が必要でな…	dialogue:Chapter 5 - 9
+x147518e9d2a3a6e0	第6章	dialogue:Chapter 6 - 1
+x332238d75d18b6b8	死者への扉	dialogue:Chapter 6 - 1
+x5e205f353ebb887c	邪悪な知識の集まり？それって、呪われし図書館みたいな？	dialogue:Chapter 6 - 1
+x67cbee63be10b181	よし、装備を整えて、図書カードを作ってこい。	dialogue:Chapter 6 - 1
+x7bc5cf9742569b8b	今のは、<waitfor=0.35>えっと…<waitfor=0.5>頭の中ではもっとカッコよかったんだけどな。	dialogue:Chapter 6 - 1
+x7d45b65c0a8a6a0f	少々大げさだが、うむ、言い得て妙だね。	dialogue:Chapter 6 - 1
+xab5d28af3a80bb79	バンザイ！私の最新の大発見で、次なる作戦が決まったぞ！	dialogue:Chapter 6 - 1
+xb659198777062b22	この新たなポータルは、古の邪悪な知識の宝庫らしいのだ。	dialogue:Chapter 6 - 1
+xe21432269054c592	いかにも。	dialogue:Chapter 6 - 1
+x11c2514d1f7bf068	最後にここへ踏み入った者は、今や我が膨大な蔵書の一冊となっておる…	dialogue:Chapter 6 - 2
+x496bef76f7616dc0	<shake>シーッ！</shake>この聖なる知の次元は、侵入者を歓迎せぬ。	dialogue:Chapter 6 - 2
+x5661befea9b98520	今すぐ引き返せ。さもなくば、貴様も我が書架に並べてくれよう。	dialogue:Chapter 6 - 2
+x76b2703a4a46d311	教授の探し物をさっさと見つけて、さっさと基地に帰ろう…	dialogue:Chapter 6 - 2
+xc0a8abc4fe40ff7d	ここ、なんだか薄気味悪いな。	dialogue:Chapter 6 - 2
+xfb4d10016345f6e3	<wave>苦悶</wave>で綴られ、<wave>永遠</wave>に綴じられてな。	dialogue:Chapter 6 - 2
+x0ab6caa6e7ff0b94	簡単そうですね。どこから始めます？	dialogue:Chapter 6 - 3
+x1b9078f55110130a	やったぞ！これでついに、この悪夢を終わらせられる！	dialogue:Chapter 6 - 3
+x440a680a1a1cf76a	そろそろこの{GRIM}が、{DEADTIME_DEFENDERS}に歴史の授業をしてくれよう。	dialogue:Chapter 6 - 3
+x48d1687620174215	警告はしたぞ、人間よ。	dialogue:Chapter 6 - 3 / dialogue:Chapter 6 - 5
+x5f370c9a40f195b4	{THE VOID}を閉じれば、ほかの出入り口もすべて塞がるはずだ。	dialogue:Chapter 6 - 3
+x9b79c4fba65c3204	この次元は、ある領域への入口なのだ。その名も…{THE VOID}。	dialogue:Chapter 6 - 3
+xcd1e99c43e8fdb61	幸い、私の以前の仮説は正しかった。怪物もポータルも、すべてつながっていたのだ。	dialogue:Chapter 6 - 3
+xdb140b772ee20fd6	報告を聞きたい。基地へ戻ってくれ。	dialogue:Chapter 6 - 3
+x3315bde1e186b637	顔を合わせる前に逃げ帰るとはな。	dialogue:Chapter 6 - 4
+x8f8d2ca8aeee0317	つまり、{THE VOID}を閉じればいいだけですか？楽勝ですね。	dialogue:Chapter 6 - 4
+xa924e811938582b8	それを成し遂げるには、まず――	dialogue:Chapter 6 - 4
+xd709396543c34c9f	来られるものなら、我が図書館へ戻ってくるがよい。貴様の魂は返却期限切れ…回収の時間だ。	dialogue:Chapter 6 - 4
+xed8a6580b3c3243b	そろそろ{DEADTIME_DEFENDERS}に教えてやらねばな…<shake>痛み</shake>というものを。	dialogue:Chapter 6 - 4
+xf404804ace9c5993	断言するが、{THE VOID}を閉じるのは決して簡単ではないよ。	dialogue:Chapter 6 - 4
+x2c6446abd7e94ebf	ボス戦が開始される。	dialogue:Chapter 6 - 5
+x36a82ae12a400cf9	シーーーッ！	dialogue:Chapter 6 - 5
+x12a284460ce15dc5	いずれ、それを悔やむことになろうがな。	dialogue:Chapter 6 - 6
+x1a07f821a2c82cf0	<shake>[ザザザッ]</shake>	dialogue:Chapter 6 - 6
+x1dba2168cd5d3cde	{SHELLSHOCK}将軍？	dialogue:Chapter 6 - 6
+x5e793f98f0be8c96	ああ、ちっぽけなディフェンダーか。貴様の目障りな邪魔立ても、これで終わりだ。	dialogue:Chapter 6 - 6
+x69f9b1a665d1713e	将軍？グリズ？誰か、応答してください！	dialogue:Chapter 6 - 6
+x7387b73fd15c70bf	見事な戦いぶりだ、戦士よ！その戦の才が、我の目に留まったぞ。	dialogue:Chapter 6 - 6
+x83f28c2159acfe61	仲間の運命？みんなに何をした？	dialogue:Chapter 6 - 6
+xc94ea0538d5a3e0f	貴様を待つ運命は、仲間たちと同じものだ。	dialogue:Chapter 6 - 6
+xd35c4253dda50770	これはマズそうだ…	dialogue:Chapter 6 - 6
+x057f8794f4597b71	誰かお探しかな、ちっぽけなディフェンダーよ？	dialogue:Chapter 7 - 1
+x0976dd831c9b159f	最悪のシナリオ	dialogue:Chapter 7 - 1
+x0df584392f892645	もちろん、道中で仲間のディフェンダーたちを救出してくれれば、大いに助かる。	dialogue:Chapter 7 - 1
+x147519e9d2a3a893	第7章	dialogue:Chapter 7 - 1 / code:StoryMode
+x41cc6f8206f3e2c6	このメッセージを見ているということは、最悪のシナリオが現実になったということだ。	dialogue:Chapter 7 - 1
+x6a0b18ccccc1f95e	受けて立つぜ。砂利になるまですり潰してやる、{ROKSLYDE}！	dialogue:Chapter 7 - 1
+x6af10393349458aa	{VALAZEUS}にたどり着くには、やつらを倒していくしかない。	dialogue:Chapter 7 - 1
+xa68a0a58ce39c8d7	お仲間の肉袋どもを返してほしけりゃ、取りに来てみろ。	dialogue:Chapter 7 - 1
+xe683cefa2c96cd31	我々は全員捕らえられ、幹部どもも監視下から逃げ出した。	dialogue:Chapter 7 - 1
+x151d971e4317008a	{SHADE}？？？どうやって脱出したんですか！？	dialogue:Chapter 7 - 10
+x6d86254dd732bb28	えー、教えてくださいよ。絶対おもしろい話があるでしょ。	dialogue:Chapter 7 - 10
+xb1c77e24228bf6bf	それ以上は聞くな、若いの！	dialogue:Chapter 7 - 10
+xb42c45bb8ca27abb	<shake>{BULLSEYE}！{GRIM}！ちっぽけなディフェンダーを今すぐ始末しろ！</shake>	dialogue:Chapter 7 - 10
+xbe17d6cba4e01141	<shake>ぐぬぬ！我が怪物どもの猛攻を生き延びるとは。</shake>	dialogue:Chapter 7 - 10
+xcda0d17957b346ef	<shake>どうやってこんな真似を！？</shake>	dialogue:Chapter 7 - 10
+xd1b1982ec8dc0a92	腹八分目を知らんようだな。お前ごときに食いきれる相手ではないわ！	dialogue:Chapter 7 - 11
+xe44a0e331f121aa7	おかわりをもらいに来たのか、ディフェンダー？	dialogue:Chapter 7 - 11
+x2802aa7780fb22fc	<shake>ぐぬう！</shake>{BULLSEYE}は弱かった。倒れて当然だ…	dialogue:Chapter 7 - 12
+x41fd38254903e93c	{GRIM}よ、今度こそディフェンダーを<shake>葬り去れ</shake>！	dialogue:Chapter 7 - 12
+x2e65671be0f78b3c	ここ呪われし図書館にて、ディフェンダーズの書はすでに綴られた…	dialogue:Chapter 7 - 13
+x6f5d45785b5ef0ed	その結末を見届けられぬとは、残念なことよ。	dialogue:Chapter 7 - 13
+x220158c7c1ce2a1c	本部で会おう。	dialogue:Chapter 7 - 14
+xb400ea4d218e982f	<size=1.25em><shake>ドカーン！</shake></size>やってやったぜ！	dialogue:Chapter 7 - 14
+x3dc39f6d36d2ff19	だが、今度はそう運よくはいかんぞ！	dialogue:Chapter 7 - 2
+x90b97640c00c30a2	最初にやり合ったときは、なかなかの一撃を何発か食らったが…	dialogue:Chapter 7 - 2
+x2b10478588bbef3d	見込み違いでよかったぜ。ありがとよ、若いの。	dialogue:Chapter 7 - 3
+x3deb39dcfb59ad84	作戦はどうしますか、将軍？	dialogue:Chapter 7 - 3
+x97cae80f9efae6fe	{SAVAGE_SWAMP}にいる{GIZMO}と{PROTO}から信号が届いている。まずはそこからだ。	dialogue:Chapter 7 - 3
+x99c94f98e8b86387	まさか本当に助けに来るほどイカれてるとは思わなかったぜ！	dialogue:Chapter 7 - 3
+xb82aea629fc2a712	見事な働きだ、ディフェンダー！	dialogue:Chapter 7 - 3
+x58fc3bd9ddd2c67b	またおめぇとやり合えるたぁ、うれしいねぇ。	dialogue:Chapter 7 - 4
+x8598f9810abfc842	今度こそ、ディフェンダーの皮でブーツをこしらえてやっからな、わかったか？	dialogue:Chapter 7 - 4
+x0eb6fcb2864bbf7b	助け出してくれてありがとう！	dialogue:Chapter 7 - 5
+x3f94b59401bd7c81	{PROTO}なんか、パニクって二進数でしゃべり出してさ。あれは…<waitfor=0.5>不気味だったよ。	dialogue:Chapter 7 - 5
+x6d91edec0d20f11b	いや、してたって！まさに今もしてるじゃん！	dialogue:Chapter 7 - 5
+x8a93967884b08865	プロトとギズモが本部へ帰還する	dialogue:Chapter 7 - 5
+xd5b240c960acbd2a	{TAG}と{SWAG}、両方の信号を捕捉した。	dialogue:Chapter 7 - 5
+xf76a220b97aeffd6	次の目的地は{NEPTRONIA}だ。	dialogue:Chapter 7 - 5
+x185d5dfb53f6a37e	また会ったな、ひ弱な地球人よ。手早く片付けようではないか。	dialogue:Chapter 7 - 6
+xb66fa90a5cbaa419	我が忍耐は、地球の大気よりも薄くなりつつあるぞ。	dialogue:Chapter 7 - 6
+x070a5263fb57b799	ぐすっ…こんなに誇らしいこと、今までなかったよ。	dialogue:Chapter 7 - 7
+x10ed3686bb2453bd	二人が本部へ帰還する	dialogue:Chapter 7 - 7 / dialogue:Chapter 7 - 9
+x71cfc6ad05e58b6c	二人とも助けてくれたうえに、その姿もバッチリ決まってたじゃん。	dialogue:Chapter 7 - 7
+x80162d50319ad557	次は{LOST_LANDS}行きだな。	dialogue:Chapter 7 - 7
+x80b9d5df9e238f78	あの物知り顔の前じゃ、絶対に認めないけどさ…	dialogue:Chapter 7 - 7
+x9610db602256e515	まさに二刀流ってやつだね！	dialogue:Chapter 7 - 7
+xb89f2af0d3931e94	次の任務は{PROFESSOR_VORTEX}の救出だ。	dialogue:Chapter 7 - 7
+xe939a0c23537dfb1	あのちびっこがいないと、なんか寂しいんだよね。	dialogue:Chapter 7 - 7
+x1a7fa11db554ac82	大人の対応、くだらない。	dialogue:Chapter 7 - 8
+x9695210256a4ef2f	{ROG}、心に誓った。もしまた会ったら…	dialogue:Chapter 7 - 8
+xa3602e79740d952a	{ROG}、平和選ぶ。大人の対応する…	dialogue:Chapter 7 - 8
+xa789346fb7c48562	よし、{ROG}、今から顔面つぶす。	dialogue:Chapter 7 - 8
+xb067035160b8dd57	ハッ！{ROG}、ただの冗談…	dialogue:Chapter 7 - 8
+x13eaf3d816c35c57	落ち着いてください、教授。もう怖がることはありませんよ。	dialogue:Chapter 7 - 9
+x2293ba5232657ced	こ、怖がる？私は怖がってなどいなかったぞ…	dialogue:Chapter 7 - 9
+x472094e3a638f212	ああ、ありがとう、ありがとう、本当にありがとう！	dialogue:Chapter 7 - 9
+xaf59a37c3dda0aef	あと一回でも「{ROG}、つぶす」を聞かされていたら、精神が崩壊するところだった！	dialogue:Chapter 7 - 9
+x147526e9d2a3beaa	第8章	dialogue:Chapter 8 - 1
+x221253abb9ed7d42	ヴォイドへ突入	dialogue:Chapter 8 - 1
+x2b65b8447bb85739	プレッシャーをかけるわけじゃないけど、人類の運命は文字どおりその手にかかってるからね。	dialogue:Chapter 8 - 1
+x611a5252dabdb4c9	お前ならやれる、ディフェンダー。装備を整え、準備ができたらジャンプしろ。	dialogue:Chapter 8 - 1
+x7182356fe053e58c	残念ながら、{THE VOID}に入れるのは、ふさわしいと認められた<wave>ただ一人</wave>だけなのだ。	dialogue:Chapter 8 - 1
+x7d86d4f93fee582d	やったぞ！この勝利で、{THE VOID}への道は確保された！	dialogue:Chapter 8 - 1
+x8c07d65e47e8df91	よし、{DEADTIME_DEFENDERS}。ジャンプして、この侵略に決着をつけるぞ。	dialogue:Chapter 8 - 1
+xed0c73a36852651f	{HERO}は、ひとりで{VALAZEUS}に立ち向かわねばならない。	dialogue:Chapter 8 - 1
+x46af6ec7490a604d	我はここに立つ…苛立ちながら！	dialogue:Chapter 8 - 2
+x4f220ae7aa47031d	貴様がいくら勝とうとも、<shake>地球は必ず我がヴォイドの一部となる。</shake>	dialogue:Chapter 8 - 2
+x8eab173913a8dcfd	貴様はそこに立つ、抗いながら…	dialogue:Chapter 8 - 2
+x210d8fb190d67476	<shake>ぐおおっ！なぜさっさと死なんのだ？</shake>	dialogue:Chapter 8 - 3
+x251257cea923731f	<shake>貴様のごとき取るに足らぬ存在など…</shake>	dialogue:Chapter 8 - 3
+x98c913e02aaf3714	<shake>我のごとき存在の前では、\n砕け散るはずなのだ！</shake>	dialogue:Chapter 8 - 3
+x23de64b7bd7b24c5	<size=1.5em><shake>ぐあああっ！</shake></size>	dialogue:Chapter 8 - 4
+x55bdff5980893f3b	どうした？もう口先だけの脅しも、うざったい韻踏みもおしまいか？	dialogue:Chapter 8 - 4
+x75173ced6d126554	<?shakeCamera=1.5,2,20><size=3em><shake>グオオオオッ！</shake></shake>	dialogue:Chapter 8 - 4
+x9281fce0f6a729a8	地球は立入禁止だからだよ、このブサイクなクソッタ――	dialogue:Chapter 8 - 4
+xb5f7f5bf2e0d80a6	画面揺れの演出を加え、ヴァラゼウスが変身する。	dialogue:Chapter 8 - 4
+xe63e6c0d910a227e	それが精一杯か？そこに突っ立って泣きわめくだけ？	dialogue:Chapter 8 - 4
+xeb623136e63972a0	これで、次に侵略したくてウズウズしたときは、ちょっとは考え直すだろ…	dialogue:Chapter 8 - 4
+x05e115061bffb4b2	それに{SHADE}が、自分の{VAULT}を使わせてくれるそうだ。驚いたな、相当認められたらしい！	dialogue:Chapter 8 - 5
+x17eb0ac4ebac9428	そうだそうだ！チームに二人目の{SHADE}が誕生したかもな。	dialogue:Chapter 8 - 5
+x28cd4e599418b549	自慢したけりゃ、実力で勝ち取れ。{ENDGAME}へようこそ。気を抜かず、狩りを楽しめ。	dialogue:Chapter 8 - 5
+x3a7dd038860df97f	{PORTAL NEXUS}を修理したので、これですべての次元へ行けるようになったぞ。	dialogue:Chapter 8 - 5
+x4d18b2fdefefe048	ありゃ<i>とんでもねぇ</i>戦いだったな！	dialogue:Chapter 8 - 5
+x51b561ecb268c934	エンドゲーム	dialogue:Chapter 8 - 5
+x6d5bcc0c0ece0c11	出撃中はレア度{APEX}の{LOOT}を探してみな、若いの。{AUGMENTS}って能力が付いてるらしいぜ！	dialogue:Chapter 8 - 5
+x8886e569c86d99cb	マジな話、お手本みたいな戦いっぷりだったじゃん！	dialogue:Chapter 8 - 5
+x8a17a10347d4bd1d	ヒーローの仕事に終わりはない。{BOUNTIES}を達成したら、忘れずに報告に来い。	dialogue:Chapter 8 - 5
+x9c62029c9a229fc9	よくやった、兵士。だが{VALAZEUS}は倒れただけで、まだ滅んではいない。	dialogue:Chapter 8 - 5
+xb9670fee3a97e244	おいしい{XP}を稼ぎ続ければ、{OVERLEVEL}できる。ごく一握りの<i>精鋭</i>ディフェンダーだけに許された特権だ！	dialogue:Chapter 8 - 5
+xe0d7bcd4c17610cc	{THE_DEADTIME}は食い止めたが、化け物どもはまだうじゃうじゃいる。そいつらを駆除するのはオレたちの役目だ。	dialogue:Chapter 8 - 5
+xe0ff0144a0bddb5f	ヒーローの仕事に終わりはない…	dialogue:Chapter 8 - 5
+xf0c787f870d1c951	オーグメント	keyword:{AUGMENTS}
+x59887ac521cddeb8	オーグメント	keyword:{AUGMENT}
+x89df0d57bff6f28f	ブリッツモード	keyword:{BLITZ_MODE}
+xdc8342b674b898c9	設計図	keyword:{BLUEPRINTS}
+x90c6b3057b585326	バウンティ	keyword:{BOUNTY}
+x110eb5f89754aca1	クラフト	keyword:{CRAFT}
+x6f90b032b44092cb	ダッシュ	keyword:{DASHING}
+x9797822156642d7e	デッドタイム・ディフェンダーズ	keyword:{DEADTIME_DEFENDERS}
+x90b7427ba9b031d9	デッドタイム・ディフェンダー	keyword:{DEADTIME_DEFENDER}
+x2fb910b4796d36e8	エンドゲーム	keyword:{ENDGAME}
+x6866ca9ffcc1a472	ゲームモード	keyword:{GAME_MODE}
+x7b65af7d5327b5ae	装備	keyword:{GEAR}
+xf07cc6bd365f8931	グリットレベル2	keyword:{GRIT_LEVEL_2}
+x229279459e3668f7	グリットレベル上限	keyword:{GRIT_LEVEL_CAP}
+x3b53bffbc2d45ac3	グリットレベル	keyword:{GRIT_LEVEL}
+x09276707b5bba352	本部	keyword:{HQ}
+xd935308fcc1ca914	キルバー	keyword:{KILL_BAR}
+x1241be49e2f0b74f	レベル2	keyword:{LEVEL_2}
+xf02808f00e9969a5	レベル上限	keyword:{LEVEL_CAP}
+xf51d648c9de9f3f2	レベルアップ	keyword:{LEVEL_UP}
+xbc05df13278db4a9	素材	keyword:{MATERIALS}
+xf8496b6804267eb8	メディキット	keyword:{MEDKITS}
+x3d209935fe30dd0b	メニュー	keyword:{MENUS}
+x493f7c870b28d3de	ミッション	keyword:{MISSIONS}
+xc95a3d25abb8500a	MODスロット	keyword:{MOD_SLOTS}
+xc6ba7d7f71e6ea15	ネプトロニア人	keyword:{NEPTRONIAN}
+x28d46fec8f1dbcaf	オーバーレベル	keyword:{OVERLEVEL}
+x42c49b71da0a17cb	ポータル	keyword:{PORTAL}
+xeefc7238e6a371f0	再抽選	keyword:{RE-ROLLING}
+x835496b62ffec0ff	リペアリング	keyword:{REPAIR_RINGS}
+x5c56fd2af9ae5947	レスキューモード	keyword:{RESCUE_MODE}
+x00f11d2c0edd245b	出撃	keyword:{RUNS}
+xa028e819fedb6eea	出撃	keyword:{RUN}
+x263c68b14d865758	射撃	keyword:{SHOOTING}
+x1e04a4c4755e006f	補給物資	keyword:{SUPPLY_DROP}
+x8993bf01d2ece01c	追跡	keyword:{TRACK}
+x44699aab92652801	商人レベル	keyword:{VENDOR_LEVEL}
+x9b23b1525c94f833	ヴォイド出撃	keyword:{VOID_RUNS}
+xc6bf67a73df6650d	ウォーペイント	keyword:{WAR PAINT}
+x9f300702cb64b834	ウェーブ	keyword:{WAVE}
+xbde7081ca391c0f1	武器MOD	keyword:{WEAPON_MOD}
+xa052efa0ca826d74	ウェポンスプレー	keyword:{WEAPON_SPRAY}
+x00cbf96c7c075aa7	ゾーン	keyword:{ZONE}

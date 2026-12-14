@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    検出・適用・復元のロジック（画面に依存しない部分）。
+    tools\build.ps1 がビルド時のゲームの検出に使うライブラリで、配布物ではパッチャーの exe に同じソースを取り込む。
+    Windows 10/11 に標準搭載の .NET Framework 4.8 だけで動くよう、外部パッケージには依存しない。
+  -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>DeadtimeDefendersJP.Core</AssemblyName>
+    <RootNamespace>DeadtimeDefendersJP.Core</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <!-- いずれも .NET Framework 標準のアセンブリ -->
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Runtime.Serialization" />
+  </ItemGroup>
+
+</Project>
